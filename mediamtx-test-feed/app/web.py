@@ -1,23 +1,30 @@
-import os
 import subprocess
 from pathlib import Path
 
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, abort, jsonify, render_template, request
 from werkzeug.utils import secure_filename
 
-from .publisher import Publisher
+from .streams import configured_publishers, validate_publishers
 
 
-def create_app(publisher=None):
+def create_app(publisher=None, *, publishers=None):
     app = Flask(__name__)
     app.config['MAX_CONTENT_LENGTH'] = 4096
-    publisher = publisher or Publisher(os.getenv('VIDEO_DIR', '/videos'),
-                                      os.getenv('MEDIAMTX_URL', 'rtsp://mediamtx:8554/test'))
+    if publishers is None:
+        publishers = {'birdtest': publisher} if publisher is not None else configured_publishers()
+    publishers = validate_publishers(publishers)
+    publisher = next(iter(publishers.values()))
+    app.extensions['publishers'] = publishers
     app.extensions['publisher'] = publisher
 
     @app.get('/')
     def index():
-        return render_template('index.html')
+        return render_template('index.html', streams=publishers)
+
+    def selected_publisher(stream_id):
+        if stream_id not in publishers:
+            abort(404)
+        return publishers[stream_id]
 
     @app.get('/health')
     def health():
@@ -43,7 +50,7 @@ def create_app(publisher=None):
     @app.delete('/api/videos/<filename>')
     def delete_video(filename):
         try:
-            publisher.delete(filename)
+            publisher.delete(filename, publishers.values())
             return jsonify(filename=filename)
         except ValueError as error:
             return jsonify(error=str(error)), 400
@@ -55,6 +62,10 @@ def create_app(publisher=None):
     @app.get('/api/status')
     def status():
         return jsonify(publisher.status())
+
+    @app.get('/api/streams')
+    def streams_status():
+        return jsonify(streams={key: value.status() for key, value in publishers.items()})
 
     @app.post('/api/upload')
     def upload():
@@ -90,12 +101,14 @@ def create_app(publisher=None):
                        else 'Request is too large.'), 413
 
     @app.post('/api/start')
-    def start():
+    @app.post('/api/streams/<stream_id>/start')
+    def start(stream_id=None):
+        active = selected_publisher(stream_id) if stream_id is not None else publisher
         data = request.get_json(silent=True)
         if not isinstance(data, dict):
             return jsonify(error='Expected a JSON object.'), 400
         try:
-            return jsonify(publisher.start(data.get('filename'), data.get('loop', False)))
+            return jsonify(active.start(data.get('filename'), data.get('loop', False)))
         except ValueError as error:
             return jsonify(error=str(error)), 400
         except RuntimeError as error:
@@ -104,12 +117,14 @@ def create_app(publisher=None):
             return jsonify(error='Could not stop the previous publisher. Check container logs.'), 503
 
     @app.post('/api/stop')
-    def stop():
+    @app.post('/api/streams/<stream_id>/stop')
+    def stop(stream_id=None):
+        active = selected_publisher(stream_id) if stream_id is not None else publisher
         # Requiring JSON also prevents ordinary cross-origin form submissions.
         if not request.is_json:
             return jsonify(error='Expected JSON.'), 400
         try:
-            return jsonify(publisher.stop())
+            return jsonify(active.stop())
         except (OSError, subprocess.TimeoutExpired):
             return jsonify(error='Could not stop FFmpeg. Check container logs.'), 503
 

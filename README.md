@@ -30,5 +30,5 @@ WAMF-QA helps ensure WAMF releases remain reliable, accurate, and predictable ac
 
 ## QA Tools
 
-* [MediaMTX Test Feed](mediamtx-test-feed/README.md) — publish local test videos to the fixed Frigate/WAMF RTSP test path using a small Dockerised UI.
+* [MediaMTX Test Feed](mediamtx-test-feed/README.md) — publish two independent local test feeds to fixed Frigate/WAMF RTSP paths using a small Dockerised UI.
 

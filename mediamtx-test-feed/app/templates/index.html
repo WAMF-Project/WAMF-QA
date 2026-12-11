@@ -2,29 +2,49 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WAMF-QA · Test feed</title>
+<title>WAMF-QA · Test feeds</title>
 <style>
   body { font: 16px system-ui, sans-serif; background: #f3f6f5; color: #19342b; margin: 0; }
-  main { max-width: 540px; margin: 8vh auto; padding: 32px; background: white; border-radius: 14px; }
+  main { box-sizing: border-box; width: calc(100% - 32px); max-width: 1200px; margin: 24px auto; padding: 24px; background: white; border-radius: 14px; }
+  .feeds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .feeds > section { min-width: 0; padding: 20px; border: 1px solid #dce5e0; border-radius: 10px; }
+  h2 { margin: 0 0 12px; font-size: 1.25rem; }
+  @media (max-width: 760px) {
+    .feeds { grid-template-columns: minmax(0, 1fr); }
+    main { margin: 16px auto; padding: 16px; }
+  }
   h1 { font-size: 1.8rem; margin: 8px 0; } p { line-height: 1.5; }
-  label { display: block; margin: 24px 0 8px; }
-  select { width: 100%; padding: 12px; font: inherit; }
-  button { font: inherit; padding: 10px 24px; margin: 18px 8px 18px 0; cursor: pointer; }
-  #start { background: #1c634b; color: white; border: 2px solid #1c634b; border-radius: 5px; }
+  label { display: block; margin: 16px 0 6px; }
+  select { box-sizing: border-box; width: 100%; padding: 12px; font: inherit; }
+  button { font: inherit; padding: 10px 24px; margin: 12px 8px 12px 0; cursor: pointer; }
+  .start { background: #1c634b; color: white; border: 2px solid #1c634b; border-radius: 5px; }
   button:disabled { opacity: .5; cursor: default; }
-  #status { padding: 16px; background: #edf3ef; overflow-wrap: anywhere; }
-  #error, #upload-status.error, #delete-status.error { color: #9d2920; } small { color: #52655d; }
+  .status { padding: 16px; background: #edf3ef; overflow-wrap: anywhere; }
+  .error-message, #upload-status.error, .delete-status.error { color: #9d2920; } small { color: #52655d; }
   #upload-progress { width: 80%; accent-color: #1c634b; vertical-align: middle; }
 </style>
 <main>
   <small>WAMF-QA / MEDIAMTX</small>
-  <h1>Test feed</h1>
-  <p>Choose a video to publish to the fixed Frigate test stream.</p>
-  <label for="video">Test video</label>
-  <select id="video" disabled><option>Loading videos…</option></select>
-  <small id="metadata" role="status">No video selected</small>
-  <div><button id="delete-video" disabled>Delete selected video</button>
-    <small id="delete-status" role="status"></small></div>
+  <h1>Test feeds</h1>
+  <p>Choose a video for each independent Frigate test stream.</p>
+  <div class="feeds">
+  {% for stream_id in streams %}
+  <section data-stream="{{ stream_id }}">
+    <h2>{{ stream_id }}</h2>
+    <label for="video-{{ stream_id }}">Test video</label>
+    <select class="video" id="video-{{ stream_id }}" disabled><option>Loading videos…</option></select>
+    <small class="metadata" role="status">No video selected</small>
+    <div><button class="delete-video" disabled>Delete selected video</button>
+      <small class="delete-status" role="status"></small></div>
+    <label><input class="loop" type="checkbox"> Loop video</label>
+    <small>Loop applies on Start. Start replaces only this feed.</small>
+    <div><button class="start" disabled>Start</button><button class="stop">Stop</button></div>
+    <div class="status" role="status" aria-live="polite">Checking status…</div>
+    <small class="mode">Idle</small>
+    <p class="error-message" role="alert"></p>
+  </section>
+  {% endfor %}
+  </div>
   <form id="upload-form">
     <label for="upload-file">Upload test video</label>
     <input id="upload-file" type="file" accept=".mp4,.mov,.mkv" required>
@@ -35,25 +55,9 @@
     </div>
     <small id="upload-status" role="status" aria-live="polite"></small>
   </form>
-  <label><input id="loop" type="checkbox"> Loop video</label>
-  <small>Loop applies when you press Start. Start replaces the current feed.</small>
-  <div><button id="start" disabled>Start</button><button id="stop">Stop</button></div>
-  <div id="status" role="status" aria-live="polite">Checking status…</div>
-  <small id="mode">Idle</small>
-  <p id="error" role="alert"></p>
-  <small>Files come from the mounted video directory. Reload to refresh the list.</small>
+  <small>Files share the mounted video directory. Reload to refresh the list.</small>
 </main>
 <script>
-  const video = document.querySelector('#video');
-  const start = document.querySelector('#start');
-  const stop = document.querySelector('#stop');
-  const error = document.querySelector('#error');
-  const status = document.querySelector('#status');
-  const metadata = document.querySelector('#metadata');
-  const deleteButton = document.querySelector('#delete-video');
-  let metadataRequest = 0;
-  let deleting = false;
-  let busy = false;
   async function api(path, data) {
     const response = await fetch(path, data === undefined ? {cache: 'no-store'} : {
       method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data)
@@ -62,52 +66,93 @@
     if (!response.ok) throw new Error(result.error || 'Request failed. Please retry.');
     return result;
   }
-  function show(state) {
-    document.querySelector('#mode').textContent = state.mode || 'Idle';
-    status.textContent = state.state === 'streaming'
-      ? `Streaming · ${state.filename}${state.loop ? ' · Loop on' : ''}` : 'Stopped';
-    if (state.error) error.textContent = state.error;
-  }
-  async function action(path, data) {
-    busy = true; start.disabled = true; stop.disabled = true; error.textContent = '';
-    try { show(await api(path, data)); }
-    catch (e) { error.textContent = e.message; }
-    finally { busy = false; start.disabled = !video.value; stop.disabled = false; }
-  }
-  start.onclick = () => action('/api/start', {filename: video.value, loop: document.querySelector('#loop').checked});
-  stop.onclick = () => action('/api/stop', {});
-  async function refreshMetadata() {
-    const requestId = ++metadataRequest;
-    const filename = video.value;
-    metadata.textContent = filename ? 'Loading metadata…' : 'No video selected';
-    if (!filename) return;
-    try {
-      const data = await api(`/api/videos/${encodeURIComponent(filename)}`);
-      if (requestId !== metadataRequest) return;
-      const resolution = data.width && data.height ? `${data.width}×${data.height}` : 'Unknown resolution';
-      metadata.textContent = `${resolution} · ${data.codec || 'Unknown codec'} · `
-        + `${data.fps ? data.fps.toFixed(2) : 'Unknown'} FPS · `
-        + `${data.duration ? data.duration.toFixed(1) + ' s' : 'Unknown duration'}`;
-    } catch (e) {
-      if (requestId === metadataRequest) metadata.textContent = e.message;
+  function createFeed(panel) {
+    const video = panel.querySelector('.video');
+    const start = panel.querySelector('.start');
+    const stop = panel.querySelector('.stop');
+    const error = panel.querySelector('.error-message');
+    const status = panel.querySelector('.status');
+    const metadata = panel.querySelector('.metadata');
+    const deleteButton = panel.querySelector('.delete-video');
+    const loop = panel.querySelector('.loop');
+    let metadataRequest = 0;
+    let deleting = false;
+    let busy = false;
+    let version = 0;
+    let selectionChanged = false;
+    function show(state) {
+      panel.querySelector('.mode').textContent = state.mode || 'Idle';
+      status.textContent = state.state === 'streaming'
+        ? `Streaming · ${state.filename}${state.loop ? ' · Loop on' : ''}` : 'Stopped';
+      error.textContent = state.error || '';
     }
+    async function action(path, data) {
+      version++; busy = true; start.disabled = true; stop.disabled = true; error.textContent = '';
+      try { show(await api(path, data)); }
+      catch (e) { error.textContent = e.message; }
+      finally { busy = false; start.disabled = !video.value; stop.disabled = false; }
+    }
+    start.onclick = () => action(`/api/streams/${panel.dataset.stream}/start`, {filename: video.value, loop: loop.checked});
+    stop.onclick = () => action(`/api/streams/${panel.dataset.stream}/stop`, {});
+    async function refreshMetadata() {
+      const requestId = ++metadataRequest;
+      const filename = video.value;
+      metadata.textContent = filename ? 'Loading metadata…' : 'No video selected';
+      if (!filename) return;
+      try {
+        const data = await api(`/api/videos/${encodeURIComponent(filename)}`);
+        if (requestId !== metadataRequest) return;
+        const resolution = data.width && data.height ? `${data.width}×${data.height}` : 'Unknown resolution';
+        metadata.textContent = `${resolution} · ${data.codec || 'Unknown codec'} · `
+          + `${data.fps ? data.fps.toFixed(2) : 'Unknown'} FPS · `
+          + `${data.duration ? data.duration.toFixed(1) + ' s' : 'Unknown duration'}`;
+      } catch (e) {
+        if (requestId === metadataRequest) metadata.textContent = e.message;
+      }
+    }
+    video.onchange = () => { selectionChanged = true; return refreshMetadata(); };
+    loop.onchange = () => { selectionChanged = true; };
+    function restore(state) {
+      if (selectionChanged || state.state !== 'streaming') return;
+      if (video.value !== state.filename && Array.from(video.options).some(option => option.value === state.filename)) {
+        video.value = state.filename;
+        refreshMetadata();
+      }
+      loop.checked = state.loop;
+    }
+    deleteButton.onclick = async () => {
+      const filename = video.value;
+      if (deleting || !filename || !confirm(`Delete "${filename}"? This cannot be undone.`)) return;
+      const message = panel.querySelector('.delete-status');
+      deleting = true; deleteButton.disabled = true; message.className = 'delete-status'; message.textContent = '';
+      try {
+        const response = await fetch(`/api/videos/${encodeURIComponent(filename)}`, {method: 'DELETE'});
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'Deletion failed. Please retry.');
+        message.textContent = `Deleted ${filename}.`;
+        try { await refreshVideos(); }
+        catch (e) { throw new Error(`Video deleted, but the list could not refresh: ${e.message}`); }
+      } catch (e) { message.className = 'delete-status error'; message.textContent = e.message; }
+      finally { deleting = false; deleteButton.disabled = !video.value; }
+    };
+    async function refresh(data, selected = video.value) {
+      video.replaceChildren();
+      for (const filename of data.files) {
+        const size = data.sizes?.[filename];
+        const label = Number.isFinite(size) ? `${filename} (${(size / 1000000).toFixed(1)} MB)` : filename;
+        video.add(new Option(label, filename));
+      }
+      if (!data.files.length) video.add(new Option('No videos found', ''));
+      video.value = data.files.includes(selected) ? selected : (data.files[0] || '');
+      video.disabled = !data.files.length; start.disabled = busy || !data.files.length;
+      deleteButton.disabled = deleting || !data.files.length;
+      await refreshMetadata();
+    }
+    return {show, refresh, restore, get busy() { return busy; }, get version() { return version; },
+      unavailable(message) { status.textContent = 'Status unavailable'; error.textContent = message; }};
   }
-  video.onchange = refreshMetadata;
-  deleteButton.onclick = async () => {
-    const filename = video.value;
-    if (deleting || !filename || !confirm(`Delete "${filename}"? This cannot be undone.`)) return;
-    const message = document.querySelector('#delete-status');
-    deleting = true; deleteButton.disabled = true; message.className = ''; message.textContent = '';
-    try {
-      const response = await fetch(`/api/videos/${encodeURIComponent(filename)}`, {method: 'DELETE'});
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.error || 'Deletion failed. Please retry.');
-      message.textContent = `Deleted ${filename}.`;
-      try { await refreshVideos(); }
-      catch (e) { throw new Error(`Video deleted, but the list could not refresh: ${e.message}`); }
-    } catch (e) { message.className = 'error'; message.textContent = e.message; }
-    finally { deleting = false; deleteButton.disabled = !video.value; }
-  };
+  const panels = Array.from(document.querySelectorAll('[data-stream]'));
+  const feeds = panels.map(createFeed);
   const uploadProgressRow = document.querySelector('#upload-progress-row');
   const uploadProgress = document.querySelector('#upload-progress');
   const uploadPercent = document.querySelector('#upload-percent');
@@ -160,32 +205,30 @@
     } catch (e) { resetUploadProgress(); message.className = 'error'; message.textContent = e.message; }
     finally { button.disabled = false; file.disabled = false; }
   };
-  async function poll() {
-    if (!busy) {
-      try { show(await api('/api/status')); }
-      catch (e) { status.textContent = 'Status unavailable'; error.textContent = e.message; }
+  async function refreshVideos(selected) {
+    const data = await api('/api/videos');
+    await Promise.all(feeds.map((feed, index) => feed.refresh(data, index === 0 ? selected : undefined)));
+  }
+  async function poll(initial = false) {
+    const versions = feeds.map(feed => feed.version);
+    try {
+      const data = await api('/api/streams');
+      feeds.forEach((feed, index) => {
+        if (!feed.busy && feed.version === versions[index]) {
+          const state = data.streams[panels[index].dataset.stream];
+          if (initial) feed.restore(state);
+          feed.show(state);
+        }
+      });
+    } catch (e) {
+      feeds.forEach(feed => { if (!feed.busy) feed.unavailable(e.message); });
     }
     setTimeout(poll, 1000);
   }
-  async function refreshVideos(selected = video.value) {
-    const data = await api('/api/videos');
-    video.replaceChildren();
-    for (const filename of data.files) {
-      const size = data.sizes?.[filename];
-      const label = Number.isFinite(size) ? `${filename} (${(size / 1000000).toFixed(1)} MB)` : filename;
-      video.add(new Option(label, filename));
-    }
-    if (!data.files.length) video.add(new Option('No videos found', ''));
-    video.value = data.files.includes(selected) ? selected : (data.files[0] || '');
-    video.disabled = !data.files.length; start.disabled = busy || !data.files.length;
-    deleteButton.disabled = deleting || !data.files.length;
-    await refreshMetadata();
-  }
   async function init() {
-    try {
-      await refreshVideos();
-    } catch (e) { video.replaceChildren(new Option('Videos unavailable', '')); error.textContent = e.message; }
-    poll();
+    try { await refreshVideos(); }
+    catch (e) { feeds.forEach(feed => feed.unavailable(e.message)); }
+    poll(true);
   }
   init();
 </script>

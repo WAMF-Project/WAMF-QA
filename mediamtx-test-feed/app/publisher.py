@@ -5,6 +5,7 @@ import math
 from fractions import Fraction
 import subprocess
 import threading
+from contextlib import ExitStack
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -113,15 +114,19 @@ class Publisher:
         except (OSError, subprocess.SubprocessError, ValueError, KeyError, IndexError, TypeError, AttributeError):
             raise RuntimeError('Video metadata unavailable. Check the file and FFprobe.') from None
 
-    def delete(self, filename):
-        # Serialize the active-file check and deletion with Start/Stop.
-        with self._lock:
+    def delete(self, filename, publishers=None):
+        # Lock every publisher in a stable order, so no Start can race deletion.
+        peers = sorted(set(publishers or [self]) | {self}, key=id)
+        with ExitStack() as locks:
+            for publisher in peers:
+                locks.enter_context(publisher._lock)
             path = video_path(self.directory, filename)
             if (self.directory / filename).is_symlink():
                 raise ValueError('Deleting symbolic links is not supported.')
-            self._refresh()
-            if self._process and path.samefile(self.directory / self._filename):
-                raise RuntimeError('Cannot delete the video currently being streamed. Stop it first.')
+            for publisher in peers:
+                publisher._refresh()
+                if publisher._process and path.samefile(publisher.directory / publisher._filename):
+                    raise RuntimeError('Cannot delete the video currently being streamed. Stop it first.')
             path.unlink()
 
     def _refresh(self):

@@ -139,6 +139,9 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(outside.read_bytes(), b'keep')
 
     def upload(self, filename, content=b'test video' * 1024):
+        # The test multipart encoder does not escape quoted-header backslashes.
+        # Escape them so the parser receives the intended filename on all versions.
+        filename = filename.replace('\\', '\\\\')
         return self.client.post('/api/upload', data={'file': (io.BytesIO(content), filename)})
 
     def test_upload_success(self):
