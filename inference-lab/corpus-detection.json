@@ -1,0 +1,46 @@
+{
+  "fixtures": [
+    {
+      "id": "pigeon-full",
+      "file": ".runtime-lab/corpus-s3d2a2/source02-t0840.png",
+      "sha256": "caae145aa5f30633389129b76a0b0c977db2b0b160bb405675767011ea521954",
+      "source_id": "source02",
+      "source_sha256": "a834c1a16d6354d87e85d3464d7b0a1ebb30fd080849fa04e73aa3c056b45532",
+      "requested_timestamp_seconds": 840,
+      "visual_annotation": "Large wood pigeon; visual observation",
+      "extraction": "Reused unchanged prior offline FFmpeg scout PNG, accurate seek, CPU decode, one output frame; see private scout provenance"
+    },
+    {
+      "id": "blackbird-full",
+      "file": ".runtime-lab/corpus-s3d2a2/source02-t0540.png",
+      "sha256": "e48e266aaa57ce3ca89c73922dd1d284b029ee395a35ad383842371fc41df275",
+      "source_id": "source02",
+      "source_sha256": "a834c1a16d6354d87e85d3464d7b0a1ebb30fd080849fa04e73aa3c056b45532",
+      "requested_timestamp_seconds": 540,
+      "visual_annotation": "Black bird on feeder; visual observation",
+      "extraction": "Reused unchanged prior offline FFmpeg scout PNG, accurate seek, CPU decode, one output frame; see private scout provenance"
+    },
+    {
+      "id": "magpie-near-full",
+      "file": ".runtime-lab/corpus-s3d2a2/source03-t0030.png",
+      "sha256": "264f2d5a5a96687fcce6cd091fc361dbd157319016c3cbd1229d01da251e4357",
+      "source_id": "source03",
+      "source_sha256": "0952f2e13646446ab8a9e51e2b02e7154dec553299109d8898c8cee207db4652",
+      "requested_timestamp_seconds": 30,
+      "visual_annotation": "Magpie near feeder; visual observation",
+      "extraction": "Reused unchanged prior offline FFmpeg scout PNG, accurate seek, CPU decode, one output frame; see private scout provenance"
+    },
+    {
+      "id": "multiple-magpies-full",
+      "file": ".runtime-lab/evidence/s3d2b2/multiple-birds/birdtest4-t1140.png",
+      "sha256": "e207eb8dbfe297101d4144ffd79466844c51914791c22593dd6d4054040ffaa9",
+      "source_id": "source04",
+      "source_sha256": "44812fb0557bc58134463877831d6394ff09d17400948abc9e31fc5466b7774c",
+      "requested_timestamp_seconds": 1140,
+      "visual_annotation": "Two magpies, visually verified at user-specified video/time; COCO bird class only",
+      "extraction": "Offline FFmpeg 6.1.1 CPU decode, accurate seek, first frame PNG, one output thread; copyts/showinfo timestamp verified",
+      "benchmark_group": "supplemental"
+    }
+  ],
+  "multiple_birds": "Verified two-magpie frame at birdtest4.mp4 around 19:00; supplemental to frozen 18-image paired benchmark."
+}

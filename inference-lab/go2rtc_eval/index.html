@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>QA go2rtc MSE comparison</title>
+<style>body{font:16px system-ui;margin:1.5em;background:#171b20;color:#eee}button{font:inherit;margin-right:1em;padding:.5em 1em}#player{max-width:960px}pre{white-space:pre-wrap;font-size:13px}a{color:#8dcfff}</style>
+<h1>go2rtc v1.10.0 — isolated MSE observation</h1>
+<p>One viewer. Inference stopped. Native H.264 copy/remux. Upstream player policies unchanged.</p>
+<p id="transport">Loading transport details.</p>
+<p>Received-edge distance is not source-to-screen latency. Presentation callbacks do not prove physical screen presentation.</p>
+<button id="start">Start</button><button id="stop" disabled>Stop and export</button>
+<a id="download" hidden>Download evidence again</a><div id="player"></div>
+<pre id="diagnostics">Ready. Start begins the full configured measurement after setup.</pre>
+<script type="module" src="/observer.js"></script></html>

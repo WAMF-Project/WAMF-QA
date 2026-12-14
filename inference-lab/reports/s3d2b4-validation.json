@@ -1,0 +1,220 @@
+{
+  "ordinary_passed": 35,
+  "hardware_passed": 8,
+  "combined_tests_passed": 43,
+  "rtsp_integration_passed": 6,
+  "canvas_exact_browser_passed": true,
+  "canvas_independent_browser_passed": true,
+  "static_browser_passed": true,
+  "monitor_short_validation": {
+    "samples": 3,
+    "errors": 0,
+    "automatic_exit": true
+  },
+  "preview_costs": [
+    {
+      "target_fps": 5,
+      "browser_fps": 5.011380008776152,
+      "preview_age_ms": 301.1153410272673,
+      "overlay_age_ms": 376.1434629934374,
+      "sampled_seconds": 7.08579241897678,
+      "components": {
+        "web": {
+          "cpu_percent_one_core": 29.777897449394846,
+          "pss_kib": 158324,
+          "rss_kib": 167636
+        },
+        "browser": {
+          "cpu_percent_one_core": 33.30608435098349,
+          "pss_kib": 280368,
+          "rss_kib": 524528
+        },
+        "worker": {
+          "cpu_percent_one_core": 2.2580396170158297,
+          "pss_kib": 55267,
+          "rss_kib": 64872
+        },
+        "decoder": {
+          "cpu_percent_one_core": 45.30191981638009,
+          "pss_kib": 69114,
+          "rss_kib": 80076
+        }
+      }
+    },
+    {
+      "target_fps": 10,
+      "browser_fps": 10.021064686958466,
+      "preview_age_ms": 102.79862002050504,
+      "overlay_age_ms": 304.8411159978714,
+      "sampled_seconds": 7.089008643000852,
+      "components": {
+        "web": {
+          "cpu_percent_one_core": 39.49776535770571,
+          "pss_kib": 158324,
+          "rss_kib": 167636
+        },
+        "browser": {
+          "cpu_percent_one_core": 47.53838187695372,
+          "pss_kib": 304480,
+          "rss_kib": 548668
+        },
+        "worker": {
+          "cpu_percent_one_core": 2.3980786110036005,
+          "pss_kib": 55267,
+          "rss_kib": 64872
+        },
+        "decoder": {
+          "cpu_percent_one_core": 41.89584396870996,
+          "pss_kib": 69114,
+          "rss_kib": 80076
+        }
+      }
+    },
+    {
+      "target_fps": 15,
+      "browser_fps": 14.000486973443016,
+      "preview_age_ms": 142.49420397914946,
+      "overlay_age_ms": 212.63584499480203,
+      "sampled_seconds": 7.103504583006725,
+      "components": {
+        "web": {
+          "cpu_percent_one_core": 43.218104023529754,
+          "pss_kib": 158332,
+          "rss_kib": 167644
+        },
+        "browser": {
+          "cpu_percent_one_core": 56.310233255412456,
+          "pss_kib": 341553,
+          "rss_kib": 586608
+        },
+        "worker": {
+          "cpu_percent_one_core": 2.393184913355028,
+          "pss_kib": 55266,
+          "rss_kib": 64872
+        },
+        "decoder": {
+          "cpu_percent_one_core": 36.88320278229514,
+          "pss_kib": 69501,
+          "rss_kib": 80468
+        }
+      }
+    },
+    {
+      "target_fps": 25,
+      "browser_fps": 24.528684370565582,
+      "preview_age_ms": 48.18276999681257,
+      "overlay_age_ms": 250.67340300115757,
+      "sampled_seconds": 7.107824946986511,
+      "components": {
+        "web": {
+          "cpu_percent_one_core": 46.99046508476667,
+          "pss_kib": 158333,
+          "rss_kib": 167644
+        },
+        "browser": {
+          "cpu_percent_one_core": 72.31466782505939,
+          "pss_kib": 308325,
+          "rss_kib": 553928
+        },
+        "worker": {
+          "cpu_percent_one_core": 2.5324202740293167,
+          "pss_kib": 55267,
+          "rss_kib": 64872
+        },
+        "decoder": {
+          "cpu_percent_one_core": 29.685593212232547,
+          "pss_kib": 69507,
+          "rss_kib": 80468
+        }
+      }
+    }
+  ],
+  "cpu_completed_duration_s": 615.0216521620168,
+  "cpu_processed_frames": 3056,
+  "cpu_timings": {
+    "acquisition_to_processing_ms": {
+      "median": 24.998435997986235,
+      "p95": 48.23490200215019
+    },
+    "acquisition_to_result_ms": {
+      "median": 74.53568000346422,
+      "p95": 106.05405099340715
+    },
+    "invoke_ms": {
+      "median": 26.624357500000002,
+      "p95": 35.855382
+    },
+    "postprocessing_ms": {
+      "median": 0.10678750000000001,
+      "p95": 0.136679
+    },
+    "preprocessing_ms": {
+      "median": 13.7738065,
+      "p95": 18.995963
+    },
+    "preview_encode_ms": {
+      "median": 4.666154491133057,
+      "p95": 5.6873429857660085
+    },
+    "total_ms": {
+      "median": 40.2264095,
+      "p95": 53.998681000000005
+    },
+    "worker_roundtrip_ms": {
+      "median": 43.291281996062025,
+      "p95": 58.13983699772507
+    }
+  },
+  "coral_interrupted_observation": {
+    "last_sample_seconds": 590.0076741060184,
+    "processed_frames": 2913,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 23.14677700633183,
+        "p95": 45.703301002504304
+      },
+      "acquisition_to_result_ms": {
+        "median": 58.16946298000403,
+        "p95": 87.59895997354761
+      },
+      "invoke_ms": {
+        "median": 7.044454,
+        "p95": 8.032127
+      },
+      "postprocessing_ms": {
+        "median": 0.158228,
+        "p95": 0.250889
+      },
+      "preprocessing_ms": {
+        "median": 15.371222,
+        "p95": 27.284834999999998
+      },
+      "preview_encode_ms": {
+        "median": 7.922725984826684,
+        "p95": 12.577381014125422
+      },
+      "total_ms": {
+        "median": 22.729160999999998,
+        "p95": 34.388047
+      },
+      "worker_roundtrip_ms": {
+        "median": 27.712509006960317,
+        "p95": 39.26010598661378
+      }
+    },
+    "hour_complete": false,
+    "reason": "User replaced active endurance monitoring with independent 60-second sampling"
+  },
+  "independent_monitor": {
+    "pid": 1278069,
+    "evidence": "/home/ian/WAMF-QA/WAMF-QA/.runtime-lab/evidence/s3d2b4/endurance-20261212T173820Z.jsonl",
+    "status": "/home/ian/WAMF-QA/WAMF-QA/.runtime-lab/evidence/s3d2b4/endurance-20261212T173820Z.status.json",
+    "log": "/home/ian/WAMF-QA/WAMF-QA/.runtime-lab/evidence/s3d2b4/endurance-20261212T173820Z.log",
+    "duration_seconds": 3600,
+    "interval_seconds": 60,
+    "browser_seconds": 1800
+  },
+  "endurance_analysis_pending": true,
+  "e1_record_hashes_checked": 3109,
+  "e1_record_mismatches": []
+}

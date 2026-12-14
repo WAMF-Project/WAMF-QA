@@ -1,0 +1,34 @@
+{
+  "b1": {
+    "exact_fields_except_python": {
+      "numpy": true,
+      "function_sha256": true,
+      "arithmetic_cases": true,
+      "metadata": true,
+      "thresholds": true,
+      "assertions": true
+    },
+    "all_equal": true,
+    "arithmetic_cases": 108,
+    "codes_per_case": 256,
+    "metadata_cases": 18,
+    "threshold_probes": 24,
+    "q1": "Open; previous NumPy 2 differences and validation concerns unchanged"
+  },
+  "c": {
+    "exact_fields_except_python": {
+      "numpy": true,
+      "function_sha256": true,
+      "arithmetic_cases": true,
+      "metadata": true,
+      "thresholds": true,
+      "assertions": true
+    },
+    "all_equal": true,
+    "arithmetic_cases": 108,
+    "codes_per_case": 256,
+    "metadata_cases": 18,
+    "threshold_probes": 24,
+    "q1": "Open; previous NumPy 2 differences and validation concerns unchanged"
+  }
+}

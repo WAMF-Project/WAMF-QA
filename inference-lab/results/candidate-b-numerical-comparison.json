@@ -1,0 +1,25 @@
+{
+  "primary_control": "candidate A: Python 3.12.3 / NumPy 2.5.5",
+  "candidate": "candidate B: Python 3.13.18 / NumPy 2.5.5",
+  "exact_primary_fields": {
+    "numpy": true,
+    "function_sha256": true,
+    "arithmetic_cases": true,
+    "metadata": true,
+    "thresholds": true,
+    "assertions": true
+  },
+  "arithmetic_cases": 108,
+  "codes_per_case": 256,
+  "metadata_cases": 18,
+  "threshold_probes": 24,
+  "new_python_specific_differences": [],
+  "secondary_original_baseline_changes": {
+    "function_sha256": false,
+    "arithmetic_cases": true,
+    "metadata": true,
+    "thresholds": true,
+    "assertions": false
+  },
+  "q1_status": "deferred; unchanged known NumPy 2 differences and existing validation issues"
+}

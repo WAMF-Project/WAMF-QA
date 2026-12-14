@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inference laboratory</title><link rel="stylesheet" href="/static/lab.css"><script src="/static/lab.js" defer></script><script src="/static/live.js" defer></script></head>
+<body><header><h1>Inference laboratory</h1><span>CPU / Coral · COCO object detection</span><span id="state" role="status">Loading catalogue…</span></header>
+<main><nav><button id="static-tab">Static images</button><button id="live-tab">Live RTSP</button></nav><div id="static-mode"><section class="controls" aria-label="Detection controls">
+<label>Backend<select id="backend"><option value="cpu">CPU</option><option value="coral">Coral Edge TPU</option></select></label>
+<label>Model<select id="model"></select></label>
+<label class="image-control">Test image<select id="image"></select></label>
+<label>Confidence threshold<input id="threshold" type="number" min="0" max="1" step="0.05" value="0.5"></label>
+<label class="upload">Local image<input id="upload" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<div class="actions"><button id="detect">Run detection</button><button id="compare">Compare CPU / Coral</button><button id="load" class="secondary">Load selected model</button><button id="release" class="secondary">Release models</button></div>
+<p id="availability" class="note"></p><p class="note">Objects such as “bird” are COCO classes. This does not identify bird species. Images stay on this workstation.</p>
+</section>
+<div id="error" role="alert" hidden></div>
+<section class="panels" aria-label="Detection results">
+<article class="panel" id="cpu-panel"><h2>CPU <span class="count" id="cpu-count">Ready</span></h2><div class="image-frame"><img id="cpu-image" alt="Selected source image"><svg id="cpu-overlay" aria-label="CPU detections"></svg></div><div id="cpu-timings" class="timings"></div><div id="cpu-results" class="results">Run detection or comparison.</div></article>
+<article class="panel" id="coral-panel"><h2>Coral Edge TPU <span class="count" id="coral-count">Ready</span></h2><div class="image-frame"><img id="coral-image" alt="Selected source image"><svg id="coral-overlay" aria-label="Coral detections"></svg></div><div id="coral-timings" class="timings"></div><div id="coral-results" class="results">Run detection or comparison.</div></article>
+</section>
+<details open class="diagnostics"><summary>Runtime diagnostics</summary><p id="runtime-summary"></p><pre id="diagnostics">Workers start on demand and keep their models loaded. “Release models” stops both workers.</pre></details>
+<details class="diagnostics"><summary>Complete result JSON · unrounded scores and raw outputs</summary><pre id="raw">No result yet.</pre></details>
+</div>
+<section id="live-mode" hidden>
+<div class="controls">
+<label>RTSP source<select id="live-source"><option>rtsp://bird-lab:8555/birdtest</option><option>rtsp://bird-lab:8555/birdtest2</option><option value="manual">Manual address</option></select></label>
+<label>Manual RTSP address<input id="live-address" placeholder="rtsp://host:8555/path"></label>
+<label>Backend<select id="live-backend"><option value="cpu">CPU</option><option value="coral">Coral Edge TPU</option></select></label>
+<label>Model<select id="live-model"><option value="mobiledet-coco">SSDLite MobileDet · COCO</option></select></label>
+<label>Detection FPS<input id="live-fps" type="number" min="0.2" max="30" step="0.2" value="5"></label>
+<label>Confidence threshold<input id="live-threshold" type="number" min="0" max="1" step="0.05" value="0.5"></label>
+<details class="class-picker"><summary id="class-summary">Target classes</summary><label>Search classes<input id="class-search" type="search"></label><select id="live-classes" multiple size="6" aria-label="Target classes"></select></details>
+<div><button id="classes-all">All classes</button><button id="classes-clear">Clear classes</button></div>
+<label>Preview mode<select id="preview-mode"><option value="live">Live video · approximate overlays</option><option value="inference">Inference frames · exact overlays</option></select></label>
+<label>Preview FPS<select id="preview-fps"><option>5</option><option>10</option><option selected>15</option><option>25</option></select></label>
+<label>Experimental duplicate suppression<select id="nms-mode"><option value="off">Off · model results</option><option value="on">Class-aware NMS</option></select></label>
+<label>NMS IoU<input id="nms-iou" type="number" min="0.01" max="1" step="0.05" value="0.5"></label>
+<label>Detection mode<select id="live-region-mode"><option value="full">Full frame</option><option value="region">Fixed region (drag on preview)</option></select></label>
+<div class="actions"><button id="live-start">Start detection</button><button id="live-stop">Stop detection / release model</button><button id="live-apply">Apply settings</button><button id="region-reset">Reset region</button></div>
+<p class="note">Source, backend and model require Stop/Start. Apply settings changes threshold, detection FPS, classes, region and optional suppression. Preview mode/FPS apply immediately. Live overlays are earlier detections, expire after 0.6 s and do not track animals. NMS may suppress separate overlapping animals. All classes is the default; clearing classes retains none. Static detection requires stopping live detection.</p>
+</div>
+<p id="live-state" role="status">Stopped</p><p id="live-error" role="alert"></p>
+<div class="panel"><div class="image-frame" id="live-frame"><canvas id="live-canvas" hidden aria-label="Live video or exact inference frame"></canvas><img id="live-image" hidden alt="Preview frame metadata"><svg id="live-overlay" aria-label="Live detections and region"></svg></div></div>
+<p id="live-summary" aria-live="off"></p><details><summary>Live diagnostics and raw model results</summary><pre id="live-diagnostics"></pre></details>
+</section>
+</main><footer>Local experimental tool. Independent RTSP research. No CUDA, tracking or species classification.</footer></body></html>

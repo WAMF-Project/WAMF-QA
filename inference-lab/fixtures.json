@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "description": "Deterministic synthetic PNG corpus; no camera, private media or wildlife accuracy claims.",
+  "fixtures": [
+    {"id": "black", "mode": "RGB", "size": [224, 224], "pattern": "black"},
+    {"id": "white", "mode": "RGB", "size": [224, 224], "pattern": "white"},
+    {"id": "kingfisher-gradient", "mode": "RGB", "size": [320, 120], "pattern": "gradient"},
+    {"id": "portrait-checker", "mode": "RGB", "size": [120, 320], "pattern": "checker"},
+    {"id": "grayscale", "mode": "L", "size": [257, 129], "pattern": "gray"},
+    {"id": "rgba", "mode": "RGBA", "size": [321, 123], "pattern": "rgba"}
+  ]
+}

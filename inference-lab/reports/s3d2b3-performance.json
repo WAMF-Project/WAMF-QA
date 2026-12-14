@@ -1,0 +1,538 @@
+[
+  {
+    "steady_decoded_fps": 59.996486210407106,
+    "measured_completion_fps": 4.993109921678133,
+    "name": "cpu-full",
+    "duration_s": 120.07215113198617,
+    "elapsed_including_startup_s": 126.66729386002407,
+    "processed": 602,
+    "decoded": 7231,
+    "recent_detection_fps": 4.991717453606229,
+    "session_detection_fps": 4.752608046282655,
+    "decoded_fps": 57.08655943965096,
+    "replaced": 6628,
+    "first_frame_ms": 6159.365413011983,
+    "first_detection_ms": 6274.2670950246975,
+    "timings": {
+      "invoke_ms": {
+        "median": 18.4717325,
+        "p95": 20.318491
+      },
+      "preprocessing_ms": {
+        "median": 33.2086625,
+        "p95": 36.889615
+      },
+      "postprocessing_ms": {
+        "median": 0.097586,
+        "p95": 0.129238
+      },
+      "total_ms": {
+        "median": 51.7688545,
+        "p95": 56.622482
+      }
+    },
+    "pipeline_rolling": {
+      "acquisition_to_processing_ms": {
+        "median": 8.850640006130561,
+        "p95": 19.655025011161342
+      },
+      "acquisition_to_result_ms": {
+        "median": 74.85247499425896,
+        "p95": 87.78106601675972
+      },
+      "invoke_ms": {
+        "median": 18.47088,
+        "p95": 20.318491
+      },
+      "postprocessing_ms": {
+        "median": 0.097609,
+        "p95": 0.129939
+      },
+      "preprocessing_ms": {
+        "median": 33.209169,
+        "p95": 36.939529
+      },
+      "preview_encode_ms": {
+        "median": 4.090881004231051,
+        "p95": 4.72958100726828
+      },
+      "total_ms": {
+        "median": 51.770281,
+        "p95": 56.630443
+      },
+      "worker_roundtrip_ms": {
+        "median": 62.59410400525667,
+        "p95": 68.21140000829473
+      }
+    },
+    "processes": [
+      {
+        "pid": 1151895,
+        "cpu_percent_one_core": 51.26443619063969,
+        "rss_min_kib": 87668,
+        "rss_max_kib": 87668,
+        "rss_start_kib": 87668,
+        "rss_end_kib": 87668,
+        "fd_range": [
+          4,
+          5
+        ],
+        "thread_range": [
+          4,
+          4
+        ]
+      },
+      {
+        "pid": 1151908,
+        "cpu_percent_one_core": 53.50709895454961,
+        "rss_min_kib": 83124,
+        "rss_max_kib": 92552,
+        "rss_start_kib": 83124,
+        "rss_end_kib": 89848,
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ]
+      },
+      {
+        "pid": 1151375,
+        "cpu_percent_one_core": 27.562241998089902,
+        "rss_min_kib": 71232,
+        "rss_max_kib": 75104,
+        "rss_start_kib": 71232,
+        "rss_end_kib": 75088,
+        "fd_range": [
+          8,
+          13
+        ],
+        "thread_range": [
+          4,
+          6
+        ]
+      }
+    ],
+    "decoder_pid": 1151908,
+    "temperature_c_start": 31.55,
+    "temperature_c_end": 31.8,
+    "host_load_range": [
+      0.1416015625,
+      1.8447265625
+    ],
+    "host_available_kib_range": [
+      13090260,
+      13284020
+    ],
+    "collected_samples": 600,
+    "frames_with_each_label": {
+      "bench": 600,
+      "bird": 4
+    },
+    "frames_no_retained_detection": 0
+  },
+  {
+    "steady_decoded_fps": 59.98841247672659,
+    "measured_completion_fps": 4.9924905425998904,
+    "name": "coral-full",
+    "duration_s": 120.05818199799978,
+    "elapsed_including_startup_s": 126.65104477200657,
+    "processed": 602,
+    "decoded": 7230,
+    "recent_detection_fps": 4.98789851636653,
+    "session_detection_fps": 4.753217796850413,
+    "decoded_fps": 57.085987825960935,
+    "replaced": 6627,
+    "first_frame_ms": 6140.02924200031,
+    "first_detection_ms": 6260.2879510086495,
+    "timings": {
+      "invoke_ms": {
+        "median": 6.494363,
+        "p95": 6.807917
+      },
+      "preprocessing_ms": {
+        "median": 40.365124,
+        "p95": 44.865442
+      },
+      "postprocessing_ms": {
+        "median": 0.11116300000000001,
+        "p95": 0.157623
+      },
+      "total_ms": {
+        "median": 47.0701485,
+        "p95": 51.696659
+      }
+    },
+    "pipeline_rolling": {
+      "acquisition_to_processing_ms": {
+        "median": 8.545305026927963,
+        "p95": 20.0477970065549
+      },
+      "acquisition_to_result_ms": {
+        "median": 72.33244701637886,
+        "p95": 85.61070199357346
+      },
+      "invoke_ms": {
+        "median": 6.495593,
+        "p95": 6.841957
+      },
+      "postprocessing_ms": {
+        "median": 0.111182,
+        "p95": 0.157623
+      },
+      "preprocessing_ms": {
+        "median": 40.365349,
+        "p95": 44.865442
+      },
+      "preview_encode_ms": {
+        "median": 4.501691000768915,
+        "p95": 6.055342004401609
+      },
+      "total_ms": {
+        "median": 47.140131,
+        "p95": 51.696659
+      },
+      "worker_roundtrip_ms": {
+        "median": 59.36124798608944,
+        "p95": 64.8042609973345
+      }
+    },
+    "processes": [
+      {
+        "pid": 1154634,
+        "cpu_percent_one_core": 21.13775263903232,
+        "rss_min_kib": 71652,
+        "rss_max_kib": 82324,
+        "rss_start_kib": 71652,
+        "rss_end_kib": 71652,
+        "fd_range": [
+          23,
+          24
+        ],
+        "thread_range": [
+          15,
+          15
+        ]
+      },
+      {
+        "pid": 1154660,
+        "cpu_percent_one_core": 57.1261314911284,
+        "rss_min_kib": 78316,
+        "rss_max_kib": 90764,
+        "rss_start_kib": 78316,
+        "rss_end_kib": 90764,
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ]
+      },
+      {
+        "pid": 1151375,
+        "cpu_percent_one_core": 29.809651157609697,
+        "rss_min_kib": 87172,
+        "rss_max_kib": 89588,
+        "rss_start_kib": 87172,
+        "rss_end_kib": 89584,
+        "fd_range": [
+          8,
+          13
+        ],
+        "thread_range": [
+          4,
+          6
+        ]
+      }
+    ],
+    "decoder_pid": 1154660,
+    "temperature_c_start": 32.8,
+    "temperature_c_end": 35.8,
+    "host_load_range": [
+      0.3134765625,
+      1.28369140625
+    ],
+    "host_available_kib_range": [
+      13032684,
+      13234796
+    ],
+    "collected_samples": 600,
+    "frames_with_each_label": {
+      "bench": 600,
+      "bird": 5
+    },
+    "frames_no_retained_detection": 0
+  },
+  {
+    "steady_decoded_fps": 60.00052083703597,
+    "measured_completion_fps": 4.9920045539479085,
+    "name": "cpu-region",
+    "duration_s": 120.06735129398294,
+    "elapsed_including_startup_s": 126.65782275400124,
+    "processed": 602,
+    "decoded": 7230,
+    "recent_detection_fps": 4.996186750696194,
+    "session_detection_fps": 4.752963432580261,
+    "decoded_fps": 57.08293291952705,
+    "replaced": 6627,
+    "first_frame_ms": 6157.197024003835,
+    "first_detection_ms": 6259.871542017208,
+    "timings": {
+      "invoke_ms": {
+        "median": 25.7465045,
+        "p95": 31.206976
+      },
+      "preprocessing_ms": {
+        "median": 20.6985685,
+        "p95": 22.816213
+      },
+      "postprocessing_ms": {
+        "median": 0.10941999999999999,
+        "p95": 0.138707
+      },
+      "total_ms": {
+        "median": 47.1554925,
+        "p95": 52.842456
+      }
+    },
+    "pipeline_rolling": {
+      "acquisition_to_processing_ms": {
+        "median": 8.691169001394883,
+        "p95": 19.823057984467596
+      },
+      "acquisition_to_result_ms": {
+        "median": 71.48621999658644,
+        "p95": 85.91707400046289
+      },
+      "invoke_ms": {
+        "median": 25.743762,
+        "p95": 31.206976
+      },
+      "postprocessing_ms": {
+        "median": 0.109438,
+        "p95": 0.138707
+      },
+      "preprocessing_ms": {
+        "median": 20.699731,
+        "p95": 22.83263
+      },
+      "preview_encode_ms": {
+        "median": 4.568231001030654,
+        "p95": 5.233342002611607
+      },
+      "total_ms": {
+        "median": 47.166033,
+        "p95": 52.842456
+      },
+      "worker_roundtrip_ms": {
+        "median": 58.494327997323126,
+        "p95": 64.7855170245748
+      }
+    },
+    "processes": [
+      {
+        "pid": 1157496,
+        "cpu_percent_one_core": 58.856011123382004,
+        "rss_min_kib": 84832,
+        "rss_max_kib": 84832,
+        "rss_start_kib": 84832,
+        "rss_end_kib": 84832,
+        "fd_range": [
+          4,
+          5
+        ],
+        "thread_range": [
+          4,
+          4
+        ]
+      },
+      {
+        "pid": 1157529,
+        "cpu_percent_one_core": 52.79448398261154,
+        "rss_min_kib": 83836,
+        "rss_max_kib": 88156,
+        "rss_start_kib": 83836,
+        "rss_end_kib": 88156,
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ]
+      },
+      {
+        "pid": 1151375,
+        "cpu_percent_one_core": 27.497821884815664,
+        "rss_min_kib": 100192,
+        "rss_max_kib": 100252,
+        "rss_start_kib": 100192,
+        "rss_end_kib": 100236,
+        "fd_range": [
+          8,
+          12
+        ],
+        "thread_range": [
+          4,
+          6
+        ]
+      }
+    ],
+    "decoder_pid": 1157529,
+    "temperature_c_start": 34.55,
+    "temperature_c_end": 32.8,
+    "host_load_range": [
+      0.41259765625,
+      2.7109375
+    ],
+    "host_available_kib_range": [
+      13082872,
+      13224688
+    ],
+    "collected_samples": 600,
+    "frames_with_each_label": {
+      "bench": 595,
+      "bird": 11
+    },
+    "frames_no_retained_detection": 0
+  },
+  {
+    "steady_decoded_fps": 59.99882864086991,
+    "measured_completion_fps": 4.9928345539122265,
+    "name": "coral-region",
+    "duration_s": 120.05144009500509,
+    "elapsed_including_startup_s": 126.64489972300362,
+    "processed": 602,
+    "decoded": 7230,
+    "recent_detection_fps": 4.996248052235895,
+    "session_detection_fps": 4.753448431928076,
+    "decoded_fps": 57.08875774558138,
+    "replaced": 6627,
+    "first_frame_ms": 6165.773865999654,
+    "first_detection_ms": 6278.854408010375,
+    "timings": {
+      "invoke_ms": {
+        "median": 7.730518,
+        "p95": 8.769776
+      },
+      "preprocessing_ms": {
+        "median": 20.4739955,
+        "p95": 22.794499
+      },
+      "postprocessing_ms": {
+        "median": 0.218534,
+        "p95": 0.314636
+      },
+      "total_ms": {
+        "median": 29.002868499999998,
+        "p95": 31.520607
+      }
+    },
+    "pipeline_rolling": {
+      "acquisition_to_processing_ms": {
+        "median": 9.177009982522577,
+        "p95": 20.28447698103264
+      },
+      "acquisition_to_result_ms": {
+        "median": 63.75105198821984,
+        "p95": 78.94729697727598
+      },
+      "invoke_ms": {
+        "median": 7.73965,
+        "p95": 8.774247
+      },
+      "postprocessing_ms": {
+        "median": 0.218594,
+        "p95": 0.315204
+      },
+      "preprocessing_ms": {
+        "median": 20.486055,
+        "p95": 22.806242
+      },
+      "preview_encode_ms": {
+        "median": 11.257239995757118,
+        "p95": 17.251224984647706
+      },
+      "total_ms": {
+        "median": 29.061532,
+        "p95": 31.54903
+      },
+      "worker_roundtrip_ms": {
+        "median": 42.90558898355812,
+        "p95": 48.43003599671647
+      }
+    },
+    "processes": [
+      {
+        "pid": 1160170,
+        "cpu_percent_one_core": 66.11018774589684,
+        "rss_min_kib": 83796,
+        "rss_max_kib": 90672,
+        "rss_start_kib": 83796,
+        "rss_end_kib": 90672,
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ]
+      },
+      {
+        "pid": 1160139,
+        "cpu_percent_one_core": 13.200356609706695,
+        "rss_min_kib": 80876,
+        "rss_max_kib": 80876,
+        "rss_start_kib": 80876,
+        "rss_end_kib": 80876,
+        "fd_range": [
+          23,
+          24
+        ],
+        "thread_range": [
+          15,
+          15
+        ]
+      },
+      {
+        "pid": 1151375,
+        "cpu_percent_one_core": 35.6985007240394,
+        "rss_min_kib": 111584,
+        "rss_max_kib": 111612,
+        "rss_start_kib": 111592,
+        "rss_end_kib": 111600,
+        "fd_range": [
+          8,
+          12
+        ],
+        "thread_range": [
+          4,
+          6
+        ]
+      }
+    ],
+    "decoder_pid": 1160170,
+    "temperature_c_start": 33.55,
+    "temperature_c_end": 36.55,
+    "host_load_range": [
+      0.6416015625,
+      2.77294921875
+    ],
+    "host_available_kib_range": [
+      13065040,
+      13211076
+    ],
+    "collected_samples": 600,
+    "frames_with_each_label": {
+      "bench": 596,
+      "bird": 10
+    },
+    "frames_no_retained_detection": 0
+  }
+]

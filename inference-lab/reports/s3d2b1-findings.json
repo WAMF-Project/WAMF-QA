@@ -1,0 +1,482 @@
+{
+  "scope": "Read-only original PCIe Coral feasibility; no delegate/model execution",
+  "hardware": {
+    "pci_address": "0000:03:00.0",
+    "vendor_device": "1ac1:089a",
+    "subsystem": "1ac1:089a",
+    "device": "/dev/apex_0",
+    "major_minor": "120:0",
+    "mode": "0660",
+    "owner": "root:root",
+    "exact_physical_form_factor": "Not established from PCI ID alone",
+    "kernel": "6.8.0-155-generic"
+  },
+  "driver": {
+    "apex": {
+      "version": "1.2",
+      "srcversion": "BCFB09A9C4DC598D3A05A9C",
+      "taint": "OE",
+      "refcnt": "5"
+    },
+    "gasket": {
+      "version": "1.1.4",
+      "srcversion": "584E4F871D5CD164F02B2D2",
+      "taint": "OE",
+      "refcnt": "6"
+    },
+    "secure_boot": "SecureBoot disabled\n",
+    "package": "gasket-dkms 1.0-18, DKMS gasket/1.0",
+    "installed_date": "2026-08-30"
+  },
+  "host_runtime": {
+    "path": "/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0",
+    "sha256": "686c861ec1601a1dcb81bba698ec919f1ebe07720c189baf26a8f952aa261ced",
+    "bytes": 1185264
+  },
+  "container_runtime": {
+    "ai-edge-litert": null,
+    "tflite-runtime": "2.17.1",
+    "pycoral": null,
+    "numpy": "1.26.4",
+    "dpkg": "libedgetpu1   unknown ok not-installed\nlibedgetpu1-legacy   unknown ok not-installed\nlibedgetpu1-max 16.0tf2.17.1-1.bookworm amd64 install ok installed\n",
+    "device_users": [
+      {
+        "pid": 721,
+        "comm": "frigate.detecto",
+        "fd": "8",
+        "libraries": [
+          "/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0"
+        ]
+      },
+      {
+        "pid": 721,
+        "comm": "frigate.detecto",
+        "fd": "9",
+        "libraries": [
+          "/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0"
+        ]
+      },
+      {
+        "pid": 721,
+        "comm": "frigate.detecto",
+        "fd": "10",
+        "libraries": [
+          "/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0"
+        ]
+      },
+      {
+        "pid": 721,
+        "comm": "frigate.detecto",
+        "fd": "11",
+        "libraries": [
+          "/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0"
+        ]
+      },
+      {
+        "pid": 721,
+        "comm": "frigate.detecto",
+        "fd": "30",
+        "libraries": [
+          "/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0"
+        ]
+      }
+    ],
+    "libraries": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0",
+        "sha256": "f5f9db070207e26b5829d5987693589febb4878f9b5587fb26ecd0de324416cc",
+        "bytes": 1185136,
+        "needed": [
+          "libusb-1.0.so.0",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "symbol_versions": [
+          "CXXABI_1.3",
+          "CXXABI_1.3.2",
+          "CXXABI_1.3.5",
+          "CXXABI_1.3.9",
+          "GLIBCXX_3.4",
+          "GLIBCXX_3.4.11",
+          "GLIBCXX_3.4.14",
+          "GLIBCXX_3.4.15",
+          "GLIBCXX_3.4.17",
+          "GLIBCXX_3.4.18",
+          "GLIBCXX_3.4.19",
+          "GLIBCXX_3.4.20",
+          "GLIBCXX_3.4.21",
+          "GLIBCXX_3.4.22",
+          "GLIBCXX_3.4.29",
+          "GLIBCXX_3.4.30",
+          "GLIBCXX_3.4.5",
+          "GLIBCXX_3.4.9",
+          "GLIBC_2.14",
+          "GLIBC_2.17",
+          "GLIBC_2.2.5",
+          "GLIBC_2.3",
+          "GLIBC_2.3.3",
+          "GLIBC_2.3.4",
+          "GLIBC_2.32",
+          "GLIBC_2.33",
+          "GLIBC_2.34",
+          "GLIBC_2.4",
+          "GLIBC_2.7",
+          "GLIBC_2.8"
+        ]
+      }
+    ],
+    "sysfs": {
+      "is_device_owned": "1",
+      "status": "ALIVE",
+      "temp": "36300",
+      "dev": "120:0",
+      "numa_node": "FileNotFoundError"
+    },
+    "models": [
+      {
+        "path": "/edgetpu_model.tflite",
+        "bytes": 5371304,
+        "sha256": "4a2be2bbb614e576d56dcb914fa52752bf0f13411512710d355d97faa1b35641"
+      },
+      {
+        "path": "/cpu_model.tflite",
+        "bytes": 4281768,
+        "sha256": "90bb33a634e041914cc1819aa5df99818e6c396c4d2db952c0fd7a9cffc4724f"
+      },
+      {
+        "path": "/labelmap.txt",
+        "bytes": 1054,
+        "sha256": "6884be1f4f35344c499f944a1c168a34d837f7f7578f203fba95b3ede42fac09"
+      }
+    ]
+  },
+  "selected_detector": {
+    "detectors": {
+      "coral": {
+        "type": "edgetpu",
+        "device": "pci",
+        "model": {
+          "path": "/edgetpu_model.tflite",
+          "width": 320,
+          "height": 320,
+          "input_tensor": "nhwc",
+          "input_pixel_format": "rgb",
+          "model_type": "ssd"
+        }
+      }
+    },
+    "models": []
+  },
+  "ownership": {
+    "observed_owner": "frigate-018 detector PID 721 in container namespace; host PID 829591",
+    "sysfs_owned": "1",
+    "status": "ALIVE",
+    "host_root_fd_scan": "Unavailable: sudo -n requires password; container descriptor ownership verified directly"
+  },
+  "proposed_native_asset": {
+    "name": "libedgetpu1-std_16.0tf2.19.1-1.ubuntu24.04_amd64.deb",
+    "browser_download_url": "https://github.com/feranick/libedgetpu/releases/download/16.0TF2.19.1-1/libedgetpu1-std_16.0tf2.19.1-1.ubuntu24.04_amd64.deb",
+    "size": 389316,
+    "digest": "sha256:5010e68411e22cafb135950c7322c769d4041fa5c2d2c11eaf638500fde3f357"
+  },
+  "compatibility": {
+    "litert_230": "Untested with these delegates",
+    "litert_241": "Untested with these delegates",
+    "maintainer_recommends": "LiteRT 2.0.2",
+    "local_frigate": "TFLite Runtime 2.17.1 with libedgetpu 16.0tf2.17.1-1.bookworm; not host Python evidence"
+  },
+  "local_models": {
+    "/edgetpu_model.tflite": {
+      "bytes": 5371304,
+      "sha256": "4a2be2bbb614e576d56dcb914fa52752bf0f13411512710d355d97faa1b35641",
+      "git_blob_sha1": "30f3596246495ab0fa40877a38ac15f6730adaa6",
+      "inputs": [
+        {
+          "index": 7,
+          "name": "normalized_input_image_tensor",
+          "shape": [
+            1,
+            320,
+            320,
+            3
+          ],
+          "type_code": 3,
+          "scales": [
+            0.0078125
+          ],
+          "zeros": [
+            128
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "index": 1,
+          "name": "TFLite_Detection_PostProcess",
+          "shape": [
+            1,
+            10,
+            4
+          ],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        },
+        {
+          "index": 2,
+          "name": "TFLite_Detection_PostProcess:1",
+          "shape": [
+            1,
+            10
+          ],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        },
+        {
+          "index": 3,
+          "name": "TFLite_Detection_PostProcess:2",
+          "shape": [
+            1,
+            10
+          ],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        },
+        {
+          "index": 4,
+          "name": "TFLite_Detection_PostProcess:3",
+          "shape": [
+            1
+          ],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        }
+      ],
+      "operator_codes": [
+        {
+          "builtin": 32,
+          "custom": "edgetpu-custom-op",
+          "version": 1
+        },
+        {
+          "builtin": 32,
+          "custom": "TFLite_Detection_PostProcess",
+          "version": 1
+        }
+      ],
+      "operator_count": 2
+    },
+    "/cpu_model.tflite": {
+      "bytes": 4281768,
+      "sha256": "90bb33a634e041914cc1819aa5df99818e6c396c4d2db952c0fd7a9cffc4724f",
+      "git_blob_sha1": "66f6f3a5422fa1d5bb3eb23d3170016617e02d86",
+      "inputs": [
+        {
+          "index": 328,
+          "name": "normalized_input_image_tensor",
+          "shape": [
+            1,
+            320,
+            320,
+            3
+          ],
+          "type_code": 3,
+          "scales": [
+            0.0078125
+          ],
+          "zeros": [
+            128
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "index": 320,
+          "name": "TFLite_Detection_PostProcess",
+          "shape": [],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        },
+        {
+          "index": 321,
+          "name": "TFLite_Detection_PostProcess:1",
+          "shape": [],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        },
+        {
+          "index": 322,
+          "name": "TFLite_Detection_PostProcess:2",
+          "shape": [],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        },
+        {
+          "index": 323,
+          "name": "TFLite_Detection_PostProcess:3",
+          "shape": [],
+          "type_code": 0,
+          "scales": [],
+          "zeros": []
+        }
+      ],
+      "operator_codes": [
+        {
+          "builtin": 0,
+          "custom": null,
+          "version": 1
+        },
+        {
+          "builtin": 2,
+          "custom": null,
+          "version": 1
+        },
+        {
+          "builtin": 3,
+          "custom": null,
+          "version": 1
+        },
+        {
+          "builtin": 4,
+          "custom": null,
+          "version": 1
+        },
+        {
+          "builtin": 14,
+          "custom": null,
+          "version": 1
+        },
+        {
+          "builtin": 22,
+          "custom": null,
+          "version": 1
+        },
+        {
+          "builtin": 32,
+          "custom": "TFLite_Detection_PostProcess",
+          "version": 1
+        }
+      ],
+      "operator_count": 125
+    },
+    "labels": {
+      "count": 91,
+      "bird": [
+        "15  bird"
+      ],
+      "first": [
+        "0  person",
+        "1  bicycle",
+        "2  car"
+      ],
+      "git_blob_sha1": "79fff1772330d925c25ae2d8074993f6324a0b6a"
+    }
+  },
+  "official_model_ref": "c21de4450f88a20ac5968628d375787745932a5a",
+  "official_model_tree_entries": {
+    "ssd_mobilenet_v1_coco_quant_postprocess.tflite": {
+      "path": "ssd_mobilenet_v1_coco_quant_postprocess.tflite",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "709e65460b0fbab242134224706b9b567e387fa5",
+      "size": 6935560,
+      "url": "https://api.github.com/repos/google-coral/test_data/git/blobs/709e65460b0fbab242134224706b9b567e387fa5"
+    },
+    "ssd_mobilenet_v1_coco_quant_postprocess_edgetpu.tflite": {
+      "path": "ssd_mobilenet_v1_coco_quant_postprocess_edgetpu.tflite",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0a3f9a802cad8f18e33944d12ca2406b79d3917",
+      "size": 7416696,
+      "url": "https://api.github.com/repos/google-coral/test_data/git/blobs/c0a3f9a802cad8f18e33944d12ca2406b79d3917"
+    },
+    "ssd_mobilenet_v2_coco_quant_postprocess.tflite": {
+      "path": "ssd_mobilenet_v2_coco_quant_postprocess.tflite",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a825bcdef58b2d01b4cd3326285e4442bbdae464",
+      "size": 6226008,
+      "url": "https://api.github.com/repos/google-coral/test_data/git/blobs/a825bcdef58b2d01b4cd3326285e4442bbdae464"
+    },
+    "ssd_mobilenet_v2_coco_quant_postprocess_edgetpu.tflite": {
+      "path": "ssd_mobilenet_v2_coco_quant_postprocess_edgetpu.tflite",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e45e5c7e2b0de011b923483af0fc507c177b0c28",
+      "size": 6946352,
+      "url": "https://api.github.com/repos/google-coral/test_data/git/blobs/e45e5c7e2b0de011b923483af0fc507c177b0c28"
+    },
+    "ssdlite_mobiledet_coco_qat_postprocess.tflite": {
+      "path": "ssdlite_mobiledet_coco_qat_postprocess.tflite",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66f6f3a5422fa1d5bb3eb23d3170016617e02d86",
+      "size": 4281768,
+      "url": "https://api.github.com/repos/google-coral/test_data/git/blobs/66f6f3a5422fa1d5bb3eb23d3170016617e02d86"
+    },
+    "ssdlite_mobiledet_coco_qat_postprocess_edgetpu.tflite": {
+      "path": "ssdlite_mobiledet_coco_qat_postprocess_edgetpu.tflite",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30f3596246495ab0fa40877a38ac15f6730adaa6",
+      "size": 5371304,
+      "url": "https://api.github.com/repos/google-coral/test_data/git/blobs/30f3596246495ab0fa40877a38ac15f6730adaa6"
+    }
+  },
+  "protected": {
+    "hashes_match": true,
+    "counts": {
+      "dev_source": 299,
+      "dev_environment": 5629,
+      "mediamtx_component": 20,
+      "earlier_local_files": 38627,
+      "earlier_reviewable_evidence": 111,
+      "source_videos": 5
+    },
+    "all_existing_environment_membership_unchanged": true,
+    "containers": [
+      {
+        "name": "frigate-018",
+        "stable": true,
+        "running": true,
+        "pid": 828726,
+        "started": "2026-12-11T19:18:25.589445921Z"
+      },
+      {
+        "name": "frigate-017",
+        "stable": true,
+        "running": false,
+        "pid": 0,
+        "started": "2026-12-10T17:35:47.164840827Z"
+      }
+    ],
+    "services_equal": true,
+    "feeds_stopped": true,
+    "container_count_checked": 11
+  },
+  "user_steering": "Temporary Frigate stop authorised if useful; not needed or performed in this investigation",
+  "operations": {
+    "packages_installed": 0,
+    "models_downloaded": 0,
+    "accelerator_opens_by_qa": 0,
+    "inferences_by_qa": 0,
+    "service_changes": 0,
+    "container_lifecycle_changes": 0,
+    "driver_or_permission_changes": 0
+  },
+  "limitations": [
+    "No hardware inference or delegate loading",
+    "No confirmed vendor-supported LiteRT 2.3/2.4 compatibility",
+    "Current native dependency security not fully audited",
+    "Unprivileged host access blocked by current node permissions"
+  ]
+}

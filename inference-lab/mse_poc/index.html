@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WAMF-QA · MSE experiment</title><link rel="stylesheet" href="/style.css">
+<script defer src="/append.js"></script><script defer src="/session.js"></script><script defer src="/player.js"></script></head>
+<body><main><h1>MSE preview experiment</h1>
+<p>Independent H.264 stream-copy experiment. No inference or overlays.</p>
+<button id="start">Start preview</button> <button id="stop" disabled>Stop preview</button>
+<video id="video" muted playsinline></video>
+<p>Live-edge distance measures distance from the received media edge, not source-to-screen latency.
+Presentation callbacks observe compositor submissions, not physical screen output.</p>
+<pre id="diagnostics" aria-live="off"></pre></main></body></html>

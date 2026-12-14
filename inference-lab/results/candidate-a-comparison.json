@@ -1,0 +1,2566 @@
+{
+  "schema": 1,
+  "exact_comparisons": [
+    {
+      "run": 0,
+      "environment": "baseline",
+      "fields": {
+        "black": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "white": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "kingfisher-gradient": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "portrait-checker": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "grayscale": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "rgba": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "empty-feeder-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        }
+      }
+    },
+    {
+      "run": 1,
+      "environment": "candidate",
+      "fields": {
+        "black": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "white": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "kingfisher-gradient": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "portrait-checker": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "grayscale": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "rgba": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "empty-feeder-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        }
+      }
+    },
+    {
+      "run": 2,
+      "environment": "candidate",
+      "fields": {
+        "black": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "white": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "kingfisher-gradient": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "portrait-checker": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "grayscale": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "rgba": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "empty-feeder-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        }
+      }
+    },
+    {
+      "run": 3,
+      "environment": "baseline",
+      "fields": {
+        "black": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "white": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "kingfisher-gradient": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "portrait-checker": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "grayscale": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "rgba": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "empty-feeder-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        }
+      }
+    },
+    {
+      "run": 4,
+      "environment": "baseline",
+      "fields": {
+        "black": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "white": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "kingfisher-gradient": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "portrait-checker": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "grayscale": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "rgba": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "empty-feeder-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        }
+      }
+    },
+    {
+      "run": 5,
+      "environment": "candidate",
+      "fields": {
+        "black": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "white": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "kingfisher-gradient": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "portrait-checker": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "grayscale": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "rgba": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "blue-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "great-tit-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "robin-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "magpie-crop": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        },
+        "empty-feeder-full": {
+          "fixture_sha256": true,
+          "input_tensor_sha256": true,
+          "input": true,
+          "output": true,
+          "model_sha256": true,
+          "labels": true,
+          "raw_output": true,
+          "raw_output_sha256": true,
+          "confidence_dtype": true,
+          "confidence_values": true,
+          "ranking": true,
+          "top_five_unfiltered": true,
+          "categories": true,
+          "threshold_decisions": true,
+          "interpreter_threads": true
+        }
+      }
+    }
+  ],
+  "preserved_synthetic": {
+    "black": {
+      "fixture_sha256": true,
+      "input_tensor_sha256": true,
+      "input": true,
+      "output": true,
+      "model_sha256": true,
+      "labels": true,
+      "raw_output": true,
+      "raw_output_sha256": true,
+      "confidence_dtype": true,
+      "confidence_values": true,
+      "ranking": true,
+      "top_five_unfiltered": true,
+      "categories": true,
+      "threshold_decisions": true,
+      "interpreter_threads": true
+    },
+    "white": {
+      "fixture_sha256": true,
+      "input_tensor_sha256": true,
+      "input": true,
+      "output": true,
+      "model_sha256": true,
+      "labels": true,
+      "raw_output": true,
+      "raw_output_sha256": true,
+      "confidence_dtype": true,
+      "confidence_values": true,
+      "ranking": true,
+      "top_five_unfiltered": true,
+      "categories": true,
+      "threshold_decisions": true,
+      "interpreter_threads": true
+    },
+    "kingfisher-gradient": {
+      "fixture_sha256": true,
+      "input_tensor_sha256": true,
+      "input": true,
+      "output": true,
+      "model_sha256": true,
+      "labels": true,
+      "raw_output": true,
+      "raw_output_sha256": true,
+      "confidence_dtype": true,
+      "confidence_values": true,
+      "ranking": true,
+      "top_five_unfiltered": true,
+      "categories": true,
+      "threshold_decisions": true,
+      "interpreter_threads": true
+    },
+    "portrait-checker": {
+      "fixture_sha256": true,
+      "input_tensor_sha256": true,
+      "input": true,
+      "output": true,
+      "model_sha256": true,
+      "labels": true,
+      "raw_output": true,
+      "raw_output_sha256": true,
+      "confidence_dtype": true,
+      "confidence_values": true,
+      "ranking": true,
+      "top_five_unfiltered": true,
+      "categories": true,
+      "threshold_decisions": true,
+      "interpreter_threads": true
+    },
+    "grayscale": {
+      "fixture_sha256": true,
+      "input_tensor_sha256": true,
+      "input": true,
+      "output": true,
+      "model_sha256": true,
+      "labels": true,
+      "raw_output": true,
+      "raw_output_sha256": true,
+      "confidence_dtype": true,
+      "confidence_values": true,
+      "ranking": true,
+      "top_five_unfiltered": true,
+      "categories": true,
+      "threshold_decisions": true,
+      "interpreter_threads": true
+    },
+    "rgba": {
+      "fixture_sha256": true,
+      "input_tensor_sha256": true,
+      "input": true,
+      "output": true,
+      "model_sha256": true,
+      "labels": true,
+      "raw_output": true,
+      "raw_output_sha256": true,
+      "confidence_dtype": true,
+      "confidence_values": true,
+      "ranking": true,
+      "top_five_unfiltered": true,
+      "categories": true,
+      "threshold_decisions": true,
+      "interpreter_threads": true
+    }
+  },
+  "comparison_method": "Exact integer/float JSON equality and tensor-byte SHA-256, no tolerance or rounding",
+  "benchmark": {
+    "order": [
+      "baseline",
+      "candidate",
+      "candidate",
+      "baseline",
+      "baseline",
+      "candidate"
+    ],
+    "percentile_method": "nearest rank",
+    "cpu_model": "Intel(R) Core(TM) i5-8500 CPU @ 3.00GHz",
+    "kernel": "6.8.0-155-generic",
+    "affinity_cpus": 6,
+    "run_cpu_busy_percent": [
+      25.814352192015676,
+      26.99841185812599,
+      26.245670130562214,
+      26.50012245897624,
+      25.306222439980395,
+      30.47120418848167
+    ],
+    "load_samples": [
+      [
+        0.64697265625,
+        0.54541015625,
+        0.39892578125
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.75537109375,
+        0.56982421875,
+        0.40771484375
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.85546875,
+        0.59375,
+        0.41650390625
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.8671875,
+        0.6005859375,
+        0.419921875
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.9580078125,
+        0.6240234375,
+        0.4287109375
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        0.96142578125,
+        0.63037109375,
+        0.43212890625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.205078125,
+        0.6865234375,
+        0.45166015625
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.1884765625,
+        0.69189453125,
+        0.455078125
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ],
+      [
+        1.25390625,
+        0.7138671875,
+        0.46337890625
+      ]
+    ],
+    "summary": {
+      "baseline": {
+        "metrics": {
+          "invoke_ms": {
+            "median": 3.461686,
+            "p95": 3.569511,
+            "count": 675
+          },
+          "preprocessing_ms": {
+            "median": 2.065533,
+            "p95": 26.970948,
+            "count": 675
+          },
+          "postprocessing_ms": {
+            "median": 1.181095,
+            "p95": 1.252213,
+            "count": 675
+          },
+          "end_to_end_ms": {
+            "median": 6.695798,
+            "p95": 31.659604,
+            "count": 675
+          }
+        },
+        "per_run_medians": [
+          {
+            "invoke_ms": 3.459985,
+            "preprocessing_ms": 2.061614,
+            "postprocessing_ms": 1.182757,
+            "end_to_end_ms": 6.710554
+          },
+          {
+            "invoke_ms": 3.454519,
+            "preprocessing_ms": 2.079719,
+            "postprocessing_ms": 1.17323,
+            "end_to_end_ms": 6.685507
+          },
+          {
+            "invoke_ms": 3.46746,
+            "preprocessing_ms": 2.069335,
+            "postprocessing_ms": 1.184124,
+            "end_to_end_ms": 6.74169
+          }
+        ],
+        "peak_rss_kib": {
+          "median": 71516,
+          "maximum": 85044
+        },
+        "current_rss_kib": {
+          "median": 71680
+        },
+        "per_fixture": {
+          "black": {
+            "invoke_ms": 3.438257,
+            "preprocessing_ms": 0.472678,
+            "postprocessing_ms": 1.168948,
+            "end_to_end_ms": 5.091901
+          },
+          "white": {
+            "invoke_ms": 3.437539,
+            "preprocessing_ms": 0.502099,
+            "postprocessing_ms": 1.171478,
+            "end_to_end_ms": 5.138951
+          },
+          "kingfisher-gradient": {
+            "invoke_ms": 3.448991,
+            "preprocessing_ms": 1.235778,
+            "postprocessing_ms": 1.185625,
+            "end_to_end_ms": 5.902431
+          },
+          "portrait-checker": {
+            "invoke_ms": 3.448864,
+            "preprocessing_ms": 1.106278,
+            "postprocessing_ms": 1.182757,
+            "end_to_end_ms": 5.80619
+          },
+          "grayscale": {
+            "invoke_ms": 3.448971,
+            "preprocessing_ms": 0.964768,
+            "postprocessing_ms": 1.191072,
+            "end_to_end_ms": 5.618317
+          },
+          "rgba": {
+            "invoke_ms": 3.435569,
+            "preprocessing_ms": 1.426137,
+            "postprocessing_ms": 1.187661,
+            "end_to_end_ms": 6.07258
+          },
+          "blue-tit-full": {
+            "invoke_ms": 3.513878,
+            "preprocessing_ms": 25.62292,
+            "postprocessing_ms": 1.182598,
+            "end_to_end_ms": 30.355965
+          },
+          "blue-tit-crop": {
+            "invoke_ms": 3.4399,
+            "preprocessing_ms": 1.988495,
+            "postprocessing_ms": 1.17648,
+            "end_to_end_ms": 6.618442
+          },
+          "great-tit-full": {
+            "invoke_ms": 3.492928,
+            "preprocessing_ms": 26.315594,
+            "postprocessing_ms": 1.196367,
+            "end_to_end_ms": 31.094292
+          },
+          "great-tit-crop": {
+            "invoke_ms": 3.449142,
+            "preprocessing_ms": 2.683531,
+            "postprocessing_ms": 1.170973,
+            "end_to_end_ms": 7.3273
+          },
+          "robin-full": {
+            "invoke_ms": 3.49662,
+            "preprocessing_ms": 25.95086,
+            "postprocessing_ms": 1.197662,
+            "end_to_end_ms": 30.770907
+          },
+          "robin-crop": {
+            "invoke_ms": 3.432931,
+            "preprocessing_ms": 2.120314,
+            "postprocessing_ms": 1.167454,
+            "end_to_end_ms": 6.739612
+          },
+          "magpie-full": {
+            "invoke_ms": 3.486546,
+            "preprocessing_ms": 11.562714,
+            "postprocessing_ms": 1.204926,
+            "end_to_end_ms": 16.27354
+          },
+          "magpie-crop": {
+            "invoke_ms": 3.442577,
+            "preprocessing_ms": 2.057231,
+            "postprocessing_ms": 1.176597,
+            "end_to_end_ms": 6.684723
+          },
+          "empty-feeder-full": {
+            "invoke_ms": 3.501266,
+            "preprocessing_ms": 26.00816,
+            "postprocessing_ms": 1.166737,
+            "end_to_end_ms": 30.701283
+          }
+        }
+      },
+      "candidate": {
+        "metrics": {
+          "invoke_ms": {
+            "median": 3.462767,
+            "p95": 3.593177,
+            "count": 675
+          },
+          "preprocessing_ms": {
+            "median": 2.088524,
+            "p95": 26.043658,
+            "count": 675
+          },
+          "postprocessing_ms": {
+            "median": 0.201814,
+            "p95": 0.231088,
+            "count": 675
+          },
+          "end_to_end_ms": {
+            "median": 5.766543,
+            "p95": 29.808862,
+            "count": 675
+          }
+        },
+        "per_run_medians": [
+          {
+            "invoke_ms": 3.462582,
+            "preprocessing_ms": 2.070766,
+            "postprocessing_ms": 0.201852,
+            "end_to_end_ms": 5.758722
+          },
+          {
+            "invoke_ms": 3.461042,
+            "preprocessing_ms": 2.07817,
+            "postprocessing_ms": 0.201506,
+            "end_to_end_ms": 5.75919
+          },
+          {
+            "invoke_ms": 3.464022,
+            "preprocessing_ms": 2.100454,
+            "postprocessing_ms": 0.20223,
+            "end_to_end_ms": 5.784594
+          }
+        ],
+        "peak_rss_kib": {
+          "median": 66144,
+          "maximum": 79740
+        },
+        "current_rss_kib": {
+          "median": 66300
+        },
+        "per_fixture": {
+          "black": {
+            "invoke_ms": 3.427956,
+            "preprocessing_ms": 0.499503,
+            "postprocessing_ms": 0.188291,
+            "end_to_end_ms": 4.161773
+          },
+          "white": {
+            "invoke_ms": 3.461645,
+            "preprocessing_ms": 0.548735,
+            "postprocessing_ms": 0.194219,
+            "end_to_end_ms": 4.234232
+          },
+          "kingfisher-gradient": {
+            "invoke_ms": 3.459759,
+            "preprocessing_ms": 1.286976,
+            "postprocessing_ms": 0.187934,
+            "end_to_end_ms": 4.965903
+          },
+          "portrait-checker": {
+            "invoke_ms": 3.434965,
+            "preprocessing_ms": 1.071384,
+            "postprocessing_ms": 0.189457,
+            "end_to_end_ms": 4.708768
+          },
+          "grayscale": {
+            "invoke_ms": 3.428485,
+            "preprocessing_ms": 1.001275,
+            "postprocessing_ms": 0.199618,
+            "end_to_end_ms": 4.660105
+          },
+          "rgba": {
+            "invoke_ms": 3.452636,
+            "preprocessing_ms": 1.510145,
+            "postprocessing_ms": 0.188781,
+            "end_to_end_ms": 5.177125
+          },
+          "blue-tit-full": {
+            "invoke_ms": 3.510601,
+            "preprocessing_ms": 25.471552,
+            "postprocessing_ms": 0.206395,
+            "end_to_end_ms": 29.200707
+          },
+          "blue-tit-crop": {
+            "invoke_ms": 3.453942,
+            "preprocessing_ms": 1.996345,
+            "postprocessing_ms": 0.19033,
+            "end_to_end_ms": 5.64602
+          },
+          "great-tit-full": {
+            "invoke_ms": 3.501035,
+            "preprocessing_ms": 25.628281,
+            "postprocessing_ms": 0.212846,
+            "end_to_end_ms": 29.367323
+          },
+          "great-tit-crop": {
+            "invoke_ms": 3.428988,
+            "preprocessing_ms": 2.712599,
+            "postprocessing_ms": 0.189758,
+            "end_to_end_ms": 6.352534
+          },
+          "robin-full": {
+            "invoke_ms": 3.495669,
+            "preprocessing_ms": 25.252107,
+            "postprocessing_ms": 0.21225,
+            "end_to_end_ms": 29.011389
+          },
+          "robin-crop": {
+            "invoke_ms": 3.471667,
+            "preprocessing_ms": 2.243353,
+            "postprocessing_ms": 0.203346,
+            "end_to_end_ms": 5.935916
+          },
+          "magpie-full": {
+            "invoke_ms": 3.501182,
+            "preprocessing_ms": 11.575232,
+            "postprocessing_ms": 0.21052,
+            "end_to_end_ms": 15.345361
+          },
+          "magpie-crop": {
+            "invoke_ms": 3.444679,
+            "preprocessing_ms": 2.110541,
+            "postprocessing_ms": 0.196478,
+            "end_to_end_ms": 5.758722
+          },
+          "empty-feeder-full": {
+            "invoke_ms": 3.494053,
+            "preprocessing_ms": 25.745545,
+            "postprocessing_ms": 0.21281,
+            "end_to_end_ms": 29.468039
+          }
+        }
+      }
+    }
+  },
+  "corpus": [
+    {
+      "fixture": "blue-tit-full",
+      "top": {
+        "index": 130,
+        "score": 0.40625,
+        "display_name": "Picoides pubescens",
+        "category_name": "/m/01zjfg",
+        "background": false
+      },
+      "decision": {
+        "classified": false,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "fixture": "blue-tit-crop",
+      "top": {
+        "index": 665,
+        "score": 0.796875,
+        "display_name": "Cyanistes caeruleus",
+        "category_name": "/m/01kvvt",
+        "background": false
+      },
+      "decision": {
+        "classified": true,
+        "reason": "classified"
+      }
+    },
+    {
+      "fixture": "great-tit-full",
+      "top": {
+        "index": 3,
+        "score": 0.16796875,
+        "display_name": "Cyanocitta cristata",
+        "category_name": "/m/01f8m5",
+        "background": false
+      },
+      "decision": {
+        "classified": false,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "fixture": "great-tit-crop",
+      "top": {
+        "index": 695,
+        "score": 0.9375,
+        "display_name": "Parus major",
+        "category_name": "/m/01kzcv",
+        "background": false
+      },
+      "decision": {
+        "classified": true,
+        "reason": "classified"
+      }
+    },
+    {
+      "fixture": "robin-full",
+      "top": {
+        "index": 556,
+        "score": 0.2265625,
+        "display_name": "Erithacus rubecula",
+        "category_name": "/m/0fq15",
+        "background": false
+      },
+      "decision": {
+        "classified": false,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "fixture": "robin-crop",
+      "top": {
+        "index": 556,
+        "score": 0.76953125,
+        "display_name": "Erithacus rubecula",
+        "category_name": "/m/0fq15",
+        "background": false
+      },
+      "decision": {
+        "classified": true,
+        "reason": "classified"
+      }
+    },
+    {
+      "fixture": "magpie-full",
+      "top": {
+        "index": 148,
+        "score": 0.17578125,
+        "display_name": "Quiscalus mexicanus",
+        "category_name": "/m/05fpy0",
+        "background": false
+      },
+      "decision": {
+        "classified": false,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "fixture": "magpie-crop",
+      "top": {
+        "index": 544,
+        "score": 0.3671875,
+        "display_name": "Pica pica",
+        "category_name": "/m/01btr0",
+        "background": false
+      },
+      "decision": {
+        "classified": false,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "fixture": "empty-feeder-full",
+      "top": {
+        "index": 671,
+        "score": 0.1796875,
+        "display_name": "Passer domesticus",
+        "category_name": "/m/01bwb9",
+        "background": false
+      },
+      "decision": {
+        "classified": false,
+        "reason": "below_threshold"
+      }
+    }
+  ]
+}

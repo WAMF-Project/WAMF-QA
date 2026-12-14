@@ -1,0 +1,9 @@
+{
+  "release": "16.0TF2.19.1-1",
+  "asset": "libedgetpu1-std_16.0tf2.19.1-1.ubuntu24.04_amd64.deb",
+  "url": "https://github.com/feranick/libedgetpu/releases/download/16.0TF2.19.1-1/libedgetpu1-std_16.0tf2.19.1-1.ubuntu24.04_amd64.deb",
+  "sha256": "5010e68411e22cafb135950c7322c769d4041fa5c2d2c11eaf638500fde3f357",
+  "library": ".runtime-lab/native/feranick-16.0tf2.19.1/usr/lib/x86_64-linux-gnu/libedgetpu.so.1.0",
+  "library_sha256": "3609cdf3470bc5c0e21d52ef635cb77cc48533db6243db07fa1a77eea694bdf3",
+  "package_control": " new Debian package, version 2.0.\n size 389316 bytes: control archive=868 bytes.\n     483 bytes,    15 lines      control\n     393 bytes,     5 lines      md5sums\n      29 bytes,     1 lines      shlibs\n     113 bytes,     3 lines      triggers\n Package: libedgetpu1-std\n Source: libedgetpu\n Version: 16.0tf2.19.1-1.ubuntu24.04\n Architecture: amd64\n Maintainer: Coral <coral-support@google.com>\n Installed-Size: 1209\n Depends: libc6, libgcc1, libstdc++6, libusb-1.0-0\n Conflicts: libedgetpu1, libedgetpu1-legacy\n Provides: libedgetpu1 (= 16.0tf2.19.1-1.ubuntu24.04)\n Section: misc\n Priority: optional\n Multi-Arch: same\n Homepage: https://coral.ai/\n Description: Support library for Edge TPU\n  Support library (standard speed) for the Edge TPU\n"
+}

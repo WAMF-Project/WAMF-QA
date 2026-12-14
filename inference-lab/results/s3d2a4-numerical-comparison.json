@@ -1,0 +1,17 @@
+{
+  "all_exact": true,
+  "fields_equal": [
+    "numpy",
+    "python",
+    "function_sha256",
+    "arithmetic_cases",
+    "metadata",
+    "thresholds",
+    "assertions"
+  ],
+  "arithmetic_cases": 108,
+  "codes_per_case": 256,
+  "metadata_cases": 18,
+  "threshold_probes": 24,
+  "q1": "Outstanding and unchanged; actual interpreter quantization types examined separately in API report"
+}

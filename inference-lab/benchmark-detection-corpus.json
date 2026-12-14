@@ -1,0 +1,77 @@
+{
+  "fixtures": [
+    {
+      "id": "black",
+      "sha256": "37d26bd048c8f0d37fc1f9594d6a24ca56c62e67e4e8fd1b2ea31e15ad6648cf"
+    },
+    {
+      "id": "white",
+      "sha256": "0f573a5f9735ef250a5be959f1f918591900ee98bbb7cc31d4ab3e9e76a7cda4"
+    },
+    {
+      "id": "kingfisher-gradient",
+      "sha256": "6490e3e69c372cfc0faffef70e9bc5b768055a194b6886ed1a1a558ecaf34e25"
+    },
+    {
+      "id": "portrait-checker",
+      "sha256": "2008e1d6f27f5b56dce6c7f1be72c58f6e8fbffab3e3ed911ed74a701d3a3cdb"
+    },
+    {
+      "id": "grayscale",
+      "sha256": "e37f2d4b421b6d72106f25e1c9a0cbe207db1b9b1113ff4ce218d22f2bdabe32"
+    },
+    {
+      "id": "rgba",
+      "sha256": "8d83024a1734b10beefd2e802d4f496cdbe96c3176271af977fef95c46aec9da"
+    },
+    {
+      "id": "blue-tit-full",
+      "sha256": "b01bc9707a08ad0cbf65b9b9a05d077e3caf5edff6610e423553e16b8ff05deb"
+    },
+    {
+      "id": "blue-tit-crop",
+      "sha256": "c306061b73f22d877a7682853fc23f67c701b06b2ef66f5063b50bb54f35cb39"
+    },
+    {
+      "id": "great-tit-full",
+      "sha256": "8064a9acf18761f1d08b97a689db05b5b223e3d1003c38b46c443100b7b473fa"
+    },
+    {
+      "id": "great-tit-crop",
+      "sha256": "e2f0ac05f18537e937fbc81cc773bafce0895a8331af17dc0f11ca560085bf41"
+    },
+    {
+      "id": "robin-full",
+      "sha256": "24d7c1753e2f5172adda9caffaafa4a0f49243fa9e3045ba5cc1efad7614265b"
+    },
+    {
+      "id": "robin-crop",
+      "sha256": "912a2229f20ec5bd234734cffacc5d466c26e000e1bf433ba28807d47c57a07b"
+    },
+    {
+      "id": "magpie-full",
+      "sha256": "8268d64afb5f5deebc36049ddd24c1b3750daa0a04a91490c1e6a047040fdd10"
+    },
+    {
+      "id": "magpie-crop",
+      "sha256": "41da0cb75ee6520e03fe10d0d0571d6def417f0439c615080b7a94fd9237fcad"
+    },
+    {
+      "id": "empty-feeder-full",
+      "sha256": "e9c10e5a969d0ccc8fd579d10d80c73ef218dc9ccc4bbe8b551899edf4a6941f"
+    },
+    {
+      "id": "pigeon-full",
+      "sha256": "caae145aa5f30633389129b76a0b0c977db2b0b160bb405675767011ea521954"
+    },
+    {
+      "id": "blackbird-full",
+      "sha256": "e48e266aaa57ce3ca89c73922dd1d284b029ee395a35ad383842371fc41df275"
+    },
+    {
+      "id": "magpie-near-full",
+      "sha256": "264f2d5a5a96687fcce6cd091fc361dbd157319016c3cbd1229d01da251e4357"
+    }
+  ],
+  "scope": "Frozen original 18-image benchmark; later user-specified multi-bird frame is supplemental"
+}

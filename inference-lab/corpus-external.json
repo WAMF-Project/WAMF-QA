@@ -1,0 +1,17 @@
+{
+  "fixtures": [
+    {
+      "id": "external-two-birds-cc0",
+      "file": ".runtime-lab/inference-lab/external-images/cc0-two-birds.jpg",
+      "sha256": "f9b056c9eefd8eaad62daff15827a9b709a4b463182f72ac4bfc3c337137f053",
+      "source_url": "https://www.publicdomainpictures.net/en/view-image.php?image=82286&picture=bird-feeder",
+      "download_url": "https://www.publicdomainpictures.net/pictures/90000/velka/bird-feeder.jpg",
+      "author": "Tammy Sue",
+      "licence": "CC0-1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrieved_utc": "2026-12-11T20:36:35.564112+00:00",
+      "benchmark_group": "supplemental",
+      "visual_annotation": "Two birds at feeder; publisher description, verify against image"
+    }
+  ]
+}

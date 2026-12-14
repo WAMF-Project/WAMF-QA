@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "redistribution_rights": "unverified: generated images stay Git-ignored",
+  "fixtures": [
+    {
+      "id": "blue-tit-full",
+      "file": ".runtime-lab/corpus-s3d2a2/blue-tit-full.png",
+      "sha256": "b01bc9707a08ad0cbf65b9b9a05d077e3caf5edff6610e423553e16b8ff05deb",
+      "visual_annotation": "Cyanistes caeruleus",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source01",
+      "source_sha256": "fd0fc92f9c8f0c2ce9333d847348c8559e5f1615d8c35bbf0bc74b97f18dd7ac",
+      "requested_timestamp_seconds": 240,
+      "full_frame_sha256": "b01bc9707a08ad0cbf65b9b9a05d077e3caf5edff6610e423553e16b8ff05deb",
+      "crop_xyxy": null,
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 240.033,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "blue-tit-crop",
+      "file": ".runtime-lab/corpus-s3d2a2/blue-tit-crop.png",
+      "sha256": "c306061b73f22d877a7682853fc23f67c701b06b2ef66f5063b50bb54f35cb39",
+      "visual_annotation": "Cyanistes caeruleus",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source01",
+      "source_sha256": "fd0fc92f9c8f0c2ce9333d847348c8559e5f1615d8c35bbf0bc74b97f18dd7ac",
+      "requested_timestamp_seconds": 240,
+      "full_frame_sha256": "b01bc9707a08ad0cbf65b9b9a05d077e3caf5edff6610e423553e16b8ff05deb",
+      "crop_xyxy": [
+        470,
+        150,
+        650,
+        340
+      ],
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 240.033,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "great-tit-full",
+      "file": ".runtime-lab/corpus-s3d2a2/great-tit-full.png",
+      "sha256": "8064a9acf18761f1d08b97a689db05b5b223e3d1003c38b46c443100b7b473fa",
+      "visual_annotation": "Parus major",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source01",
+      "source_sha256": "fd0fc92f9c8f0c2ce9333d847348c8559e5f1615d8c35bbf0bc74b97f18dd7ac",
+      "requested_timestamp_seconds": 300,
+      "full_frame_sha256": "8064a9acf18761f1d08b97a689db05b5b223e3d1003c38b46c443100b7b473fa",
+      "crop_xyxy": null,
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 300.033,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "great-tit-crop",
+      "file": ".runtime-lab/corpus-s3d2a2/great-tit-crop.png",
+      "sha256": "e2f0ac05f18537e937fbc81cc773bafce0895a8331af17dc0f11ca560085bf41",
+      "visual_annotation": "Parus major",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source01",
+      "source_sha256": "fd0fc92f9c8f0c2ce9333d847348c8559e5f1615d8c35bbf0bc74b97f18dd7ac",
+      "requested_timestamp_seconds": 300,
+      "full_frame_sha256": "8064a9acf18761f1d08b97a689db05b5b223e3d1003c38b46c443100b7b473fa",
+      "crop_xyxy": [
+        150,
+        160,
+        460,
+        350
+      ],
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 300.033,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "robin-full",
+      "file": ".runtime-lab/corpus-s3d2a2/robin-full.png",
+      "sha256": "24d7c1753e2f5172adda9caffaafa4a0f49243fa9e3045ba5cc1efad7614265b",
+      "visual_annotation": "Erithacus rubecula",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source02",
+      "source_sha256": "a834c1a16d6354d87e85d3464d7b0a1ebb30fd080849fa04e73aa3c056b45532",
+      "requested_timestamp_seconds": 420,
+      "full_frame_sha256": "24d7c1753e2f5172adda9caffaafa4a0f49243fa9e3045ba5cc1efad7614265b",
+      "crop_xyxy": null,
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 420.016,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "robin-crop",
+      "file": ".runtime-lab/corpus-s3d2a2/robin-crop.png",
+      "sha256": "912a2229f20ec5bd234734cffacc5d466c26e000e1bf433ba28807d47c57a07b",
+      "visual_annotation": "Erithacus rubecula",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source02",
+      "source_sha256": "a834c1a16d6354d87e85d3464d7b0a1ebb30fd080849fa04e73aa3c056b45532",
+      "requested_timestamp_seconds": 420,
+      "full_frame_sha256": "24d7c1753e2f5172adda9caffaafa4a0f49243fa9e3045ba5cc1efad7614265b",
+      "crop_xyxy": [
+        340,
+        120,
+        550,
+        310
+      ],
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 420.016,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "magpie-full",
+      "file": ".runtime-lab/corpus-s3d2a2/magpie-full.png",
+      "sha256": "8268d64afb5f5deebc36049ddd24c1b3750daa0a04a91490c1e6a047040fdd10",
+      "visual_annotation": "Pica pica",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source03",
+      "source_sha256": "0952f2e13646446ab8a9e51e2b02e7154dec553299109d8898c8cee207db4652",
+      "requested_timestamp_seconds": 120,
+      "full_frame_sha256": "8268d64afb5f5deebc36049ddd24c1b3750daa0a04a91490c1e6a047040fdd10",
+      "crop_xyxy": null,
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 120.02,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "magpie-crop",
+      "file": ".runtime-lab/corpus-s3d2a2/magpie-crop.png",
+      "sha256": "41da0cb75ee6520e03fe10d0d0571d6def417f0439c615080b7a94fd9237fcad",
+      "visual_annotation": "Pica pica",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source03",
+      "source_sha256": "0952f2e13646446ab8a9e51e2b02e7154dec553299109d8898c8cee207db4652",
+      "requested_timestamp_seconds": 120,
+      "full_frame_sha256": "8268d64afb5f5deebc36049ddd24c1b3750daa0a04a91490c1e6a047040fdd10",
+      "crop_xyxy": [
+        160,
+        0,
+        380,
+        175
+      ],
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 120.02,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    },
+    {
+      "id": "empty-feeder-full",
+      "file": ".runtime-lab/corpus-s3d2a2/empty-feeder-full.png",
+      "sha256": "e9c10e5a969d0ccc8fd579d10d80c73ef218dc9ccc4bbe8b551899edf4a6941f",
+      "visual_annotation": "empty feeder",
+      "annotation_method": "manual visual inspection; not an expert-labelled accuracy dataset",
+      "source_id": "source01",
+      "source_sha256": "fd0fc92f9c8f0c2ce9333d847348c8559e5f1615d8c35bbf0bc74b97f18dd7ac",
+      "requested_timestamp_seconds": 0,
+      "full_frame_sha256": "e9c10e5a969d0ccc8fd579d10d80c73ef218dc9ccc4bbe8b551899edf4a6941f",
+      "crop_xyxy": null,
+      "extraction": "FFmpeg 6.1.1: CPU decode, accurate input seek, first frame, PNG, one output thread; crop with Pillow 13.0.0",
+      "actual_first_frame_pts_seconds": 5.73301,
+      "pts_verification": "FFmpeg copyts/showinfo n=0; output PNG SHA-256 equals original extraction"
+    }
+  ]
+}

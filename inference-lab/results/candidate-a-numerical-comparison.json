@@ -1,0 +1,1019 @@
+{
+  "arithmetic_case_count": 108,
+  "codes_per_case": 256,
+  "python_scalar_cases_exact": 12,
+  "dtype_or_value_changes": [
+    {
+      "id": "0x1.0000000000000p-8:0:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:0:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:0:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:0:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:0:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:0:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:0:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:128:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:128:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:128:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:128:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:128:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:128:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:128:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:255:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:255:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:255:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:255:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:255:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:255:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0000000000000p-8:255:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 0.0,
+      "values_exactly_equal": true,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:0:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:0:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:0:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 9.015202522277832e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:0:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 9.015202522277832e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:0:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:0:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:0:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:128:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.722045894884786e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:128:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.722045894884786e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:128:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.470348358154297e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:128:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.470348358154297e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:128:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.722045894884786e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:128:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.722045894884786e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:128:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.722045894884786e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:255:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:255:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:255:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 9.015202522277832e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:255:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 9.015202522277832e-07,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:255:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:255:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.999999999999ap-4:255:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.1444091789769573e-06,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:0:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:0:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:0:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.9138983488082886e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": false
+    },
+    {
+      "id": "0x1.0101010101010p-8:0:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.9138983488082886e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": false
+    },
+    {
+      "id": "0x1.0101010101010p-8:0:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:0:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:0:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:128:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 3.7165249100468145e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:128:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 3.7165249100468145e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:128:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.4901161193847656e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:128:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.4901161193847656e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:128:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 3.7165249100468145e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:128:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 3.7165249100468145e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:128:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 3.7165249100468145e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:255:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:255:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:255:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.9138983488082886e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:255:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 5.9138983488082886e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:255:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:255:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.0101010101010p-8:255:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 7.433049820093629e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:0:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:0:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:0:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.9802322387695312e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:0:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.9802322387695312e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:0:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:0:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:0:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:128:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.0294189440051014e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:128:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.0294189440051014e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:128:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.4901161193847656e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:128:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 1.4901161193847656e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:128:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.0294189440051014e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:128:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.0294189440051014e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:128:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.0294189440051014e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": false,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:255:float:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:255:float:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:255:float32:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.9802322387695312e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:255:float32:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 2.9802322387695312e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:255:float64:int",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:255:float64:int32",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    },
+    {
+      "id": "0x1.00e6afcce1c58p-8:255:float64:int64",
+      "baseline_dtype": "float32",
+      "candidate_dtype": "float64",
+      "max_absolute_difference": 4.058837888010203e-08,
+      "values_exactly_equal": false,
+      "categories_exactly_equal": true,
+      "default_threshold_decision_equal": true
+    }
+  ],
+  "confidence_category_changes": 42,
+  "default_threshold_decision_changes": 2,
+  "metadata_changes": [
+    {
+      "id": "python-0.1-vs-float32-0.1",
+      "baseline": "ValidationError",
+      "candidate": "accepted"
+    },
+    {
+      "id": "one-float64-ULP-mismatch",
+      "baseline": "ValidationError",
+      "candidate": "accepted"
+    }
+  ],
+  "scalar_threshold_changes": [
+    {
+      "baseline": {
+        "threshold": 0.7,
+        "position": "center32",
+        "value": 0.699999988079071,
+        "numpy_scalar_ge": false,
+        "actual_terminal_gt": false
+      },
+      "candidate": {
+        "threshold": 0.7,
+        "position": "center32",
+        "value": 0.699999988079071,
+        "numpy_scalar_ge": true,
+        "actual_terminal_gt": false
+      }
+    },
+    {
+      "baseline": {
+        "threshold": 0.9,
+        "position": "center32",
+        "value": 0.8999999761581421,
+        "numpy_scalar_ge": false,
+        "actual_terminal_gt": false
+      },
+      "candidate": {
+        "threshold": 0.9,
+        "position": "center32",
+        "value": 0.8999999761581421,
+        "numpy_scalar_ge": true,
+        "actual_terminal_gt": false
+      }
+    }
+  ],
+  "illustrative_configurable_threshold_changes": [
+    {
+      "case": "0x1.0101010101010p-8:128:float:int32",
+      "old_confidence": 0.49803924560546875,
+      "new_confidence": 0.4980392156862745,
+      "illustrative_threshold": 0.49803923064587163,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.0101010101010p-8:128:float:int64",
+      "old_confidence": 0.49803924560546875,
+      "new_confidence": 0.4980392156862745,
+      "illustrative_threshold": 0.49803923064587163,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.0101010101010p-8:128:float32:int32",
+      "old_confidence": 0.49803924560546875,
+      "new_confidence": 0.49803924513980746,
+      "illustrative_threshold": 0.4980392453726381,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.0101010101010p-8:128:float32:int64",
+      "old_confidence": 0.49803924560546875,
+      "new_confidence": 0.49803924513980746,
+      "illustrative_threshold": 0.4980392453726381,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.0101010101010p-8:128:float64:int",
+      "old_confidence": 0.49803924560546875,
+      "new_confidence": 0.4980392156862745,
+      "illustrative_threshold": 0.49803923064587163,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.0101010101010p-8:128:float64:int32",
+      "old_confidence": 0.49803924560546875,
+      "new_confidence": 0.4980392156862745,
+      "illustrative_threshold": 0.49803923064587163,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.0101010101010p-8:128:float64:int64",
+      "old_confidence": 0.49803924560546875,
+      "new_confidence": 0.4980392156862745,
+      "illustrative_threshold": 0.49803923064587163,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:0:float:int32",
+      "old_confidence": 0.9995999932289124,
+      "new_confidence": 0.9995999999999999,
+      "illustrative_threshold": 0.9995999966144562,
+      "old_gt": false,
+      "new_gt": true,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:0:float:int64",
+      "old_confidence": 0.9995999932289124,
+      "new_confidence": 0.9995999999999999,
+      "illustrative_threshold": 0.9995999966144562,
+      "old_gt": false,
+      "new_gt": true,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:0:float32:int32",
+      "old_confidence": 0.9995999932289124,
+      "new_confidence": 0.9996000118553638,
+      "illustrative_threshold": 0.9996000025421381,
+      "old_gt": false,
+      "new_gt": true,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:0:float32:int64",
+      "old_confidence": 0.9995999932289124,
+      "new_confidence": 0.9996000118553638,
+      "illustrative_threshold": 0.9996000025421381,
+      "old_gt": false,
+      "new_gt": true,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:0:float64:int",
+      "old_confidence": 0.9995999932289124,
+      "new_confidence": 0.9995999999999999,
+      "illustrative_threshold": 0.9995999966144562,
+      "old_gt": false,
+      "new_gt": true,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:0:float64:int32",
+      "old_confidence": 0.9995999932289124,
+      "new_confidence": 0.9995999999999999,
+      "illustrative_threshold": 0.9995999966144562,
+      "old_gt": false,
+      "new_gt": true,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:0:float64:int64",
+      "old_confidence": 0.9995999932289124,
+      "new_confidence": 0.9995999999999999,
+      "illustrative_threshold": 0.9995999966144562,
+      "old_gt": false,
+      "new_gt": true,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:128:float:int32",
+      "old_confidence": 0.497840017080307,
+      "new_confidence": 0.49784,
+      "illustrative_threshold": 0.49784000854015353,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:128:float:int64",
+      "old_confidence": 0.497840017080307,
+      "new_confidence": 0.49784,
+      "illustrative_threshold": 0.49784000854015353,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:128:float32:int32",
+      "old_confidence": 0.497840017080307,
+      "new_confidence": 0.4978400059044361,
+      "illustrative_threshold": 0.49784001149237156,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:128:float32:int64",
+      "old_confidence": 0.497840017080307,
+      "new_confidence": 0.4978400059044361,
+      "illustrative_threshold": 0.49784001149237156,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:128:float64:int",
+      "old_confidence": 0.497840017080307,
+      "new_confidence": 0.49784,
+      "illustrative_threshold": 0.49784000854015353,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:128:float64:int32",
+      "old_confidence": 0.497840017080307,
+      "new_confidence": 0.49784,
+      "illustrative_threshold": 0.49784000854015353,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    },
+    {
+      "case": "0x1.00e6afcce1c58p-8:128:float64:int64",
+      "old_confidence": 0.497840017080307,
+      "new_confidence": 0.49784,
+      "illustrative_threshold": 0.49784000854015353,
+      "old_gt": true,
+      "new_gt": false,
+      "qualification": "NumPy scalar metadata and a deliberately adjacent configurable threshold; not observed with tested LiteRT Python scalars"
+    }
+  ],
+  "existing_validation_issues": [
+    {
+      "id": "none-scale",
+      "outcome": "TypeError"
+    },
+    {
+      "id": "bool-scale",
+      "outcome": "accepted"
+    }
+  ],
+  "conclusions": [
+    "Strong NumPy scalar promotion differences are expected; Python float/int cases are exact.",
+    "Two metadata consistency checks change from rejection to acceptance; not merely display changes.",
+    "One float32 ULP mismatch remains rejected; smaller mismatches can be masked.",
+    "Direct NumPy scalar threshold probes differ, but actual terminal decisions convert to Python float.",
+    "No Kingfisher behavior was changed to normalize these differences."
+  ]
+}

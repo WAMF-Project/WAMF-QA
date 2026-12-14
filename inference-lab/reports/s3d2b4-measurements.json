@@ -1,0 +1,4208 @@
+[
+  {
+    "run": "baseline-full",
+    "duration_s": 120.0042327179981,
+    "steady_after_first_detection_s": 113.78653357698931,
+    "settings": {
+      "backend": "coral",
+      "classes": null,
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "region": null,
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 569,
+    "recent_detection_fps": 4.976899666363196,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 8.634896017611027,
+        "p95": 19.438866002019495
+      },
+      "acquisition_to_result_ms": {
+        "median": 58.23449097806588,
+        "p95": 80.62368101673201
+      },
+      "invoke_ms": {
+        "median": 6.454332,
+        "p95": 6.759204
+      },
+      "postprocessing_ms": {
+        "median": 0.104723,
+        "p95": 0.138877
+      },
+      "preprocessing_ms": {
+        "median": 26.36272,
+        "p95": 44.008208
+      },
+      "preview_encode_ms": {
+        "median": 4.521299008047208,
+        "p95": 6.2029529944993556
+      },
+      "total_ms": {
+        "median": 33.064975,
+        "p95": 50.727301
+      },
+      "worker_roundtrip_ms": {
+        "median": 42.91253199335188,
+        "p95": 62.390495993895456
+      }
+    },
+    "emitted_fps_session_average": 56.92193522481873,
+    "emission_target_fps": null,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 6261,
+    "buffers": null,
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1168627
+        ],
+        "sampled_duration_s": 115.00359439299791,
+        "cpu_percent_one_core": 26.025273521209407,
+        "rss_kib": {
+          "median": 114704.0,
+          "p95": 114848,
+          "min": 114560,
+          "max": 114852
+        },
+        "peak_rss_kib": 114904,
+        "pss_kib": {
+          "median": 105370.0,
+          "p95": 105514,
+          "min": 105294,
+          "max": 108863
+        },
+        "uss_kib": {
+          "median": 100164.0,
+          "p95": 100308,
+          "min": 100152,
+          "max": 107132
+        },
+        "warmed_pss_kib": {
+          "median": 105374,
+          "p95": 105514,
+          "min": 105366,
+          "max": 105514
+        },
+        "warmed_pss_slope_kib_per_min": 133.72238239227946,
+        "rss_start_end_kib": [
+          114560,
+          114852
+        ],
+        "pss_start_end_kib": [
+          108863,
+          105514
+        ],
+        "fd_range": [
+          7,
+          10
+        ],
+        "thread_range": [
+          3,
+          5
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 105370.0,
+              "p95": 105514,
+              "min": 105294,
+              "max": 108863
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1187751
+        ],
+        "sampled_duration_s": 115.00359439299791,
+        "cpu_percent_one_core": 15.695161612356518,
+        "rss_kib": {
+          "median": 72596.0,
+          "p95": 83268,
+          "min": 8552,
+          "max": 83268
+        },
+        "peak_rss_kib": 83268,
+        "pss_kib": {
+          "median": 62900.0,
+          "p95": 73572,
+          "min": 4129,
+          "max": 73572
+        },
+        "uss_kib": {
+          "median": 57652.0,
+          "p95": 68324,
+          "min": 1864,
+          "max": 68324
+        },
+        "warmed_pss_kib": {
+          "median": 62900,
+          "p95": 73572,
+          "min": 62900,
+          "max": 73572
+        },
+        "warmed_pss_slope_kib_per_min": -8332.221009127055,
+        "rss_start_end_kib": [
+          8552,
+          72596
+        ],
+        "pss_start_end_kib": [
+          4129,
+          62900
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 62900.0,
+              "p95": 73572,
+              "min": 4129,
+              "max": 73572
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1187861
+        ],
+        "sampled_duration_s": 110.00342482700944,
+        "cpu_percent_one_core": 49.82572141385033,
+        "rss_kib": {
+          "median": 87488,
+          "p95": 87744,
+          "min": 65152,
+          "max": 87916
+        },
+        "peak_rss_kib": 87916,
+        "pss_kib": {
+          "median": 76492,
+          "p95": 76748,
+          "min": 54157,
+          "max": 76920
+        },
+        "uss_kib": {
+          "median": 74460,
+          "p95": 74716,
+          "min": 52124,
+          "max": 74888
+        },
+        "warmed_pss_kib": {
+          "median": 76492,
+          "p95": 76920,
+          "min": 76484,
+          "max": 76920
+        },
+        "warmed_pss_slope_kib_per_min": 128.24952920498558,
+        "rss_start_end_kib": [
+          65152,
+          87916
+        ],
+        "pss_start_end_kib": [
+          54157,
+          76920
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          5,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 76492,
+              "p95": 76748,
+              "min": 54157,
+              "max": 76920
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1187763,
+          1187765,
+          1187766,
+          1187782,
+          1187784,
+          1187789
+        ],
+        "sampled_duration_s": 110.00342482700944,
+        "cpu_percent_one_core": 36.2443260859371,
+        "rss_kib": {
+          "median": 1060100,
+          "p95": 1144836,
+          "min": 496952,
+          "max": 1152216
+        },
+        "peak_rss_kib": 1212552,
+        "pss_kib": {
+          "median": 815120,
+          "p95": 899488,
+          "min": 252934,
+          "max": 906868
+        },
+        "uss_kib": {
+          "median": 717668,
+          "p95": 801904,
+          "min": 155792,
+          "max": 809284
+        },
+        "warmed_pss_kib": {
+          "median": 837644,
+          "p95": 906868,
+          "min": 629797,
+          "max": 906868
+        },
+        "warmed_pss_slope_kib_per_min": 130995.41326227726,
+        "rss_start_end_kib": [
+          496952,
+          1152216
+        ],
+        "pss_start_end_kib": [
+          252934,
+          906868
+        ],
+        "fd_range": [
+          183,
+          316
+        ],
+        "thread_range": [
+          60,
+          60
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 815120,
+              "p95": 899488,
+              "min": 252934,
+              "max": 906868
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {},
+    "host_cpu_percent": 27.81000937646507,
+    "temperature_c": {
+      "median": 35.55,
+      "p95": 36.55,
+      "min": 32.55,
+      "max": 36.55
+    },
+    "device_owned_samples": 23,
+    "total_samples": 24,
+    "browser": {
+      "duration_s": 113.995,
+      "js_heap_used_kib": {
+        "median": 1250.18359375,
+        "p95": 1951.5859375,
+        "min": 718.82421875,
+        "max": 2207.13671875
+      },
+      "dom_nodes": {
+        "median": 1205.0,
+        "p95": 1894,
+        "min": 1056,
+        "max": 2081
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 4.505,
+        "p95": 4.72,
+        "min": 2.05,
+        "max": 4.73
+      },
+      "preview_age_ms": null,
+      "overlay_age_ms": null,
+      "exceptions": 0,
+      "network_ms": {
+        "median": 8.545000018784776,
+        "p95": 12.335999985225499,
+        "min": 2.082999999402091,
+        "max": 22.16799999587238
+      },
+      "bytes_per_response": {
+        "median": 249735,
+        "p95": 260305,
+        "min": 240019,
+        "max": 263500
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "cpu-endurance-final",
+    "duration_s": 615.0216521620168,
+    "steady_after_first_detection_s": 613.5626106109994,
+    "settings": {
+      "backend": "cpu",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 15,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 3056,
+    "recent_detection_fps": 4.986674306611185,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 24.998435997986235,
+        "p95": 48.23490200215019
+      },
+      "acquisition_to_result_ms": {
+        "median": 74.53568000346422,
+        "p95": 106.05405099340715
+      },
+      "invoke_ms": {
+        "median": 26.624357500000002,
+        "p95": 35.855382
+      },
+      "postprocessing_ms": {
+        "median": 0.10678750000000001,
+        "p95": 0.136679
+      },
+      "preprocessing_ms": {
+        "median": 13.7738065,
+        "p95": 18.995963
+      },
+      "preview_encode_ms": {
+        "median": 4.666154491133057,
+        "p95": 5.6873429857660085
+      },
+      "total_ms": {
+        "median": 40.2264095,
+        "p95": 53.998681000000005
+      },
+      "worker_roundtrip_ms": {
+        "median": 43.291281996062025,
+        "p95": 58.13983699772507
+      }
+    },
+    "emitted_fps_session_average": 29.94519569444508,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 15359,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 510337,
+      "live_jpegs": 2,
+      "preview_samples": 3000,
+      "preview_slot": 1,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 3000
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1228152
+        ],
+        "sampled_duration_s": 610.0214122229954,
+        "cpu_percent_one_core": 34.67583198910311,
+        "rss_kib": {
+          "median": 150604,
+          "p95": 153772,
+          "min": 148056,
+          "max": 153968
+        },
+        "peak_rss_kib": 153968,
+        "pss_kib": {
+          "median": 142682,
+          "p95": 145806,
+          "min": 140325,
+          "max": 145997
+        },
+        "uss_kib": {
+          "median": 137616,
+          "p95": 140796,
+          "min": 135276,
+          "max": 142056
+        },
+        "warmed_pss_kib": {
+          "median": 143080.0,
+          "p95": 145854,
+          "min": 140953,
+          "max": 145997
+        },
+        "warmed_pss_slope_kib_per_min": 643.8904289603933,
+        "rss_start_end_kib": [
+          148056,
+          153968
+        ],
+        "pss_start_end_kib": [
+          143645,
+          145997
+        ],
+        "fd_range": [
+          7,
+          11
+        ],
+        "thread_range": [
+          3,
+          7
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 142635.5,
+              "p95": 145676,
+              "min": 140325,
+              "max": 145910
+            }
+          },
+          {
+            "start_minute": 10,
+            "pss_kib": {
+              "median": 145961,
+              "p95": 145997,
+              "min": 145946,
+              "max": 145997
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1237846
+        ],
+        "sampled_duration_s": 610.0214122229954,
+        "cpu_percent_one_core": 50.035948555920875,
+        "rss_kib": {
+          "median": 69400,
+          "p95": 69400,
+          "min": 8708,
+          "max": 69400
+        },
+        "peak_rss_kib": 69400,
+        "pss_kib": {
+          "median": 60083,
+          "p95": 60133,
+          "min": 4236,
+          "max": 60134
+        },
+        "uss_kib": {
+          "median": 54948,
+          "p95": 54948,
+          "min": 1968,
+          "max": 54948
+        },
+        "warmed_pss_kib": {
+          "median": 60083.0,
+          "p95": 60134,
+          "min": 60047,
+          "max": 60134
+        },
+        "warmed_pss_slope_kib_per_min": -0.40912460868701345,
+        "rss_start_end_kib": [
+          8708,
+          69400
+        ],
+        "pss_start_end_kib": [
+          4236,
+          60079
+        ],
+        "fd_range": [
+          3,
+          4
+        ],
+        "thread_range": [
+          1,
+          4
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 60083.0,
+              "p95": 60133,
+              "min": 4236,
+              "max": 60134
+            }
+          },
+          {
+            "start_minute": 10,
+            "pss_kib": {
+              "median": 60079,
+              "p95": 60080,
+              "min": 60079,
+              "max": 60080
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1237945
+        ],
+        "sampled_duration_s": 605.0213444189867,
+        "cpu_percent_one_core": 34.620266199227785,
+        "rss_kib": {
+          "median": 86904.0,
+          "p95": 87076,
+          "min": 84168,
+          "max": 87076
+        },
+        "peak_rss_kib": 87076,
+        "pss_kib": {
+          "median": 76083.5,
+          "p95": 77269,
+          "min": 73260,
+          "max": 77279
+        },
+        "uss_kib": {
+          "median": 74140.0,
+          "p95": 75264,
+          "min": 71232,
+          "max": 75264
+        },
+        "warmed_pss_kib": {
+          "median": 76169.5,
+          "p95": 77279,
+          "min": 75581,
+          "max": 77279
+        },
+        "warmed_pss_slope_kib_per_min": 77.34988172047464,
+        "rss_start_end_kib": [
+          84168,
+          87076
+        ],
+        "pss_start_end_kib": [
+          73260,
+          76165
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 76001,
+              "p95": 77269,
+              "min": 73260,
+              "max": 77279
+            }
+          },
+          {
+            "start_minute": 10,
+            "pss_kib": {
+              "median": 76165,
+              "p95": 76172,
+              "min": 76165,
+              "max": 76172
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1237860,
+          1237862,
+          1237863,
+          1237879,
+          1237881,
+          1237888
+        ],
+        "sampled_duration_s": 295.0081213839876,
+        "cpu_percent_one_core": 55.62897700243027,
+        "rss_kib": {
+          "median": 1202532.0,
+          "p95": 1226460,
+          "min": 714808,
+          "max": 1228900
+        },
+        "peak_rss_kib": 1315436,
+        "pss_kib": {
+          "median": 960491.5,
+          "p95": 982205,
+          "min": 471524,
+          "max": 986639
+        },
+        "uss_kib": {
+          "median": 865490.0,
+          "p95": 887236,
+          "min": 374740,
+          "max": 891668
+        },
+        "warmed_pss_kib": {
+          "median": 967420.0,
+          "p95": 986179,
+          "min": 953585,
+          "max": 986639
+        },
+        "warmed_pss_slope_kib_per_min": 5366.37120223466,
+        "rss_start_end_kib": [
+          714808,
+          1214684
+        ],
+        "pss_start_end_kib": [
+          471524,
+          972103
+        ],
+        "fd_range": [
+          236,
+          315
+        ],
+        "thread_range": [
+          61,
+          62
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 960491.5,
+              "p95": 982205,
+              "min": 471524,
+              "max": 986639
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {
+      "live-inference": 9.325902150333645,
+      "rtsp-decoder": 7.191481821485731,
+      "preview-encoder": 14.098676151981907
+    },
+    "host_cpu_percent": 30.119960289007775,
+    "temperature_c": {
+      "median": 33.8,
+      "p95": 35.05,
+      "min": 33.3,
+      "max": 37.55
+    },
+    "device_owned_samples": 0,
+    "total_samples": 123,
+    "browser": {
+      "duration_s": 300.961,
+      "js_heap_used_kib": {
+        "median": 1235.25390625,
+        "p95": 1613.703125,
+        "min": 797.2578125,
+        "max": 1689.23046875
+      },
+      "dom_nodes": {
+        "median": 1383.0,
+        "p95": 1618,
+        "min": 1163,
+        "max": 2095
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 1,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 14.867410485815448,
+        "p95": 15.08568670047669,
+        "min": 14.067851900145225,
+        "max": 15.118529269436335
+      },
+      "preview_age_ms": {
+        "median": 93.56602352112532,
+        "p95": 144.26997100096196,
+        "min": 22.688946003327146,
+        "max": 164.1301749960985
+      },
+      "overlay_age_ms": {
+        "median": 215.0117904836079,
+        "p95": 289.60081297834404,
+        "min": 64.59006298426539,
+        "max": 312.9486149922013
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 3.661499998997897,
+        "p95": 9.14599999669008,
+        "min": 1.927000004798174,
+        "max": 26.14600001834333
+      },
+      "bytes_per_response": {
+        "median": 244721.0,
+        "p95": 254447,
+        "min": 229839,
+        "max": 259976
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "final-preview-cost-10",
+    "duration_s": 65.00164848199347,
+    "steady_after_first_detection_s": 60.33120349200908,
+    "settings": {
+      "backend": "coral",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 10,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 302,
+    "recent_detection_fps": 4.977815745460799,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 13.366180486627854,
+        "p95": 28.467231983086094
+      },
+      "acquisition_to_result_ms": {
+        "median": 50.254683490493335,
+        "p95": 68.41450498905033
+      },
+      "invoke_ms": {
+        "median": 7.0854795,
+        "p95": 8.681159
+      },
+      "postprocessing_ms": {
+        "median": 0.1611555,
+        "p95": 0.294633
+      },
+      "preprocessing_ms": {
+        "median": 12.433618,
+        "p95": 27.561939
+      },
+      "preview_encode_ms": {
+        "median": 7.767392991809174,
+        "p95": 16.114473022753373
+      },
+      "total_ms": {
+        "median": 20.329043499999997,
+        "p95": 36.665842999999995
+      },
+      "worker_roundtrip_ms": {
+        "median": 25.572917496901937,
+        "p95": 44.36923301545903
+      }
+    },
+    "emitted_fps_session_average": 27.859603393072874,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 1508,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 518459,
+      "live_jpegs": 2,
+      "preview_samples": 603,
+      "preview_slot": 1,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 302
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1228152
+        ],
+        "sampled_duration_s": 60.00121627599583,
+        "cpu_percent_one_core": 30.38271743716823,
+        "rss_kib": {
+          "median": 138148,
+          "p95": 138172,
+          "min": 120736,
+          "max": 138172
+        },
+        "peak_rss_kib": 138172,
+        "pss_kib": {
+          "median": 130219,
+          "p95": 130243,
+          "min": 116212,
+          "max": 130243
+        },
+        "uss_kib": {
+          "median": 125208,
+          "p95": 125232,
+          "min": 114492,
+          "max": 125232
+        },
+        "warmed_pss_kib": {
+          "median": 130219.0,
+          "p95": 130243,
+          "min": 130219,
+          "max": 130243
+        },
+        "warmed_pss_slope_kib_per_min": 18.0360552217696,
+        "rss_start_end_kib": [
+          120736,
+          138172
+        ],
+        "pss_start_end_kib": [
+          116212,
+          130243
+        ],
+        "fd_range": [
+          7,
+          10
+        ],
+        "thread_range": [
+          3,
+          6
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 130219,
+              "p95": 130243,
+              "min": 116212,
+              "max": 130243
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1231631
+        ],
+        "sampled_duration_s": 60.00121627599583,
+        "cpu_percent_one_core": 3.5332617096432593,
+        "rss_kib": {
+          "median": 64856,
+          "p95": 64856,
+          "min": 8576,
+          "max": 64856
+        },
+        "peak_rss_kib": 64856,
+        "pss_kib": {
+          "median": 55324,
+          "p95": 55324,
+          "min": 4202,
+          "max": 55324
+        },
+        "uss_kib": {
+          "median": 50160,
+          "p95": 50160,
+          "min": 1932,
+          "max": 50160
+        },
+        "warmed_pss_kib": {
+          "median": 55324.0,
+          "p95": 55324,
+          "min": 55324,
+          "max": 55324
+        },
+        "warmed_pss_slope_kib_per_min": 0.0,
+        "rss_start_end_kib": [
+          8576,
+          64856
+        ],
+        "pss_start_end_kib": [
+          4202,
+          55324
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 55324,
+              "p95": 55324,
+              "min": 4202,
+              "max": 55324
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1231773
+        ],
+        "sampled_duration_s": 55.00105950300349,
+        "cpu_percent_one_core": 37.89017918620636,
+        "rss_kib": {
+          "median": 80544.0,
+          "p95": 80932,
+          "min": 79628,
+          "max": 80932
+        },
+        "peak_rss_kib": 80932,
+        "pss_kib": {
+          "median": 69570.0,
+          "p95": 69958,
+          "min": 68654,
+          "max": 69958
+        },
+        "uss_kib": {
+          "median": 67536.0,
+          "p95": 67924,
+          "min": 66620,
+          "max": 67924
+        },
+        "warmed_pss_kib": {
+          "median": 69570.0,
+          "p95": 69958,
+          "min": 69174,
+          "max": 69958
+        },
+        "warmed_pss_slope_kib_per_min": 1053.362106257396,
+        "rss_start_end_kib": [
+          79628,
+          80932
+        ],
+        "pss_start_end_kib": [
+          68654,
+          69958
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 69570.0,
+              "p95": 69958,
+              "min": 68654,
+              "max": 69958
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1231644,
+          1231646,
+          1231647,
+          1231663,
+          1231665,
+          1231671
+        ],
+        "sampled_duration_s": 55.00105950300349,
+        "cpu_percent_one_core": 56.362550612878934,
+        "rss_kib": {
+          "median": 1072662.0,
+          "p95": 1155592,
+          "min": 519200,
+          "max": 1155592
+        },
+        "peak_rss_kib": 1247308,
+        "pss_kib": {
+          "median": 831605.0,
+          "p95": 914957,
+          "min": 274802,
+          "max": 914957
+        },
+        "uss_kib": {
+          "median": 736614.0,
+          "p95": 821940,
+          "min": 177612,
+          "max": 821940
+        },
+        "warmed_pss_kib": {
+          "median": 844162.0,
+          "p95": 914957,
+          "min": 665431,
+          "max": 914957
+        },
+        "warmed_pss_slope_kib_per_min": 268697.37402292714,
+        "rss_start_end_kib": [
+          519200,
+          1155592
+        ],
+        "pss_start_end_kib": [
+          274802,
+          914957
+        ],
+        "fd_range": [
+          186,
+          311
+        ],
+        "thread_range": [
+          61,
+          61
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 831605.0,
+              "p95": 914957,
+              "min": 274802,
+              "max": 914957
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {
+      "live-inference": 9.416475782775668,
+      "rtsp-decoder": 7.908938553742691,
+      "preview-encoder": 10.854336359964103
+    },
+    "host_cpu_percent": 27.379077615298087,
+    "temperature_c": {
+      "median": 37.55,
+      "p95": 37.8,
+      "min": 37.3,
+      "max": 37.8
+    },
+    "device_owned_samples": 12,
+    "total_samples": 13,
+    "browser": {
+      "duration_s": 60.262,
+      "js_heap_used_kib": {
+        "median": 1279.1875,
+        "p95": 1728.76171875,
+        "min": 746.59375,
+        "max": 1931.3828125
+      },
+      "dom_nodes": {
+        "median": 1460.5,
+        "p95": 2209,
+        "min": 1161,
+        "max": 2311
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 10.01338529070269,
+        "p95": 10.040366370895295,
+        "min": 9.18329864083829,
+        "max": 10.051075875378947
+      },
+      "preview_age_ms": {
+        "median": 131.9651545024244,
+        "p95": 205.70841599605046,
+        "min": 53.81257501919754,
+        "max": 210.01571399718523
+      },
+      "overlay_age_ms": {
+        "median": 196.9352314955322,
+        "p95": 364.6880179827567,
+        "min": 121.51459198701195,
+        "max": 373.5277779956814
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 6.148999993456528,
+        "p95": 10.849999991478398,
+        "min": 2.043999993475154,
+        "max": 22.918000002391636
+      },
+      "bytes_per_response": {
+        "median": 248947,
+        "p95": 259379,
+        "min": 234830,
+        "max": 264382
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "final-preview-cost-15",
+    "duration_s": 65.00182445702376,
+    "steady_after_first_detection_s": 59.501214678020915,
+    "settings": {
+      "backend": "coral",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 15,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 297,
+    "recent_detection_fps": 4.952513074004635,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 22.38722299807705,
+        "p95": 42.32632298953831
+      },
+      "acquisition_to_result_ms": {
+        "median": 54.9758120032493,
+        "p95": 85.80877000349574
+      },
+      "invoke_ms": {
+        "median": 7.075281,
+        "p95": 8.572446
+      },
+      "postprocessing_ms": {
+        "median": 0.159115,
+        "p95": 0.26752
+      },
+      "preprocessing_ms": {
+        "median": 9.916084,
+        "p95": 17.586264999999997
+      },
+      "preview_encode_ms": {
+        "median": 8.282578986836597,
+        "p95": 16.07555101509206
+      },
+      "total_ms": {
+        "median": 17.353935,
+        "p95": 26.516788
+      },
+      "worker_roundtrip_ms": {
+        "median": 22.179349994985387,
+        "p95": 34.842396999010816
+      }
+    },
+    "emitted_fps_session_average": 27.490257443953734,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 1489,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 498913,
+      "live_jpegs": 2,
+      "preview_samples": 891,
+      "preview_slot": 1,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 297
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1228152
+        ],
+        "sampled_duration_s": 60.001335171982646,
+        "cpu_percent_one_core": 33.16592862968859,
+        "rss_kib": {
+          "median": 141824,
+          "p95": 141836,
+          "min": 138168,
+          "max": 141836
+        },
+        "peak_rss_kib": 141836,
+        "pss_kib": {
+          "median": 133847,
+          "p95": 133859,
+          "min": 130227,
+          "max": 133859
+        },
+        "uss_kib": {
+          "median": 128792,
+          "p95": 132180,
+          "min": 125164,
+          "max": 132180
+        },
+        "warmed_pss_kib": {
+          "median": 133855.0,
+          "p95": 133859,
+          "min": 133839,
+          "max": 133859
+        },
+        "warmed_pss_slope_kib_per_min": 21.817692970797406,
+        "rss_start_end_kib": [
+          138168,
+          141836
+        ],
+        "pss_start_end_kib": [
+          133770,
+          133859
+        ],
+        "fd_range": [
+          7,
+          8
+        ],
+        "thread_range": [
+          3,
+          5
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 133847,
+              "p95": 133859,
+              "min": 130227,
+              "max": 133859
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1233051
+        ],
+        "sampled_duration_s": 60.001335171982646,
+        "cpu_percent_one_core": 3.333259158762672,
+        "rss_kib": {
+          "median": 64868,
+          "p95": 64868,
+          "min": 8640,
+          "max": 64868
+        },
+        "peak_rss_kib": 64868,
+        "pss_kib": {
+          "median": 55291,
+          "p95": 55291,
+          "min": 4240,
+          "max": 55291
+        },
+        "uss_kib": {
+          "median": 50076,
+          "p95": 50076,
+          "min": 1972,
+          "max": 50076
+        },
+        "warmed_pss_kib": {
+          "median": 55291.0,
+          "p95": 55291,
+          "min": 55291,
+          "max": 55291
+        },
+        "warmed_pss_slope_kib_per_min": 0.0,
+        "rss_start_end_kib": [
+          8640,
+          64868
+        ],
+        "pss_start_end_kib": [
+          4240,
+          55291
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 55291,
+              "p95": 55291,
+              "min": 4240,
+              "max": 55291
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1233176
+        ],
+        "sampled_duration_s": 55.0011794869788,
+        "cpu_percent_one_core": 34.653802296207736,
+        "rss_kib": {
+          "median": 80572.0,
+          "p95": 83272,
+          "min": 65320,
+          "max": 83272
+        },
+        "peak_rss_kib": 83272,
+        "pss_kib": {
+          "median": 69567.0,
+          "p95": 72267,
+          "min": 54315,
+          "max": 72267
+        },
+        "uss_kib": {
+          "median": 67512.0,
+          "p95": 70212,
+          "min": 52260,
+          "max": 70212
+        },
+        "warmed_pss_kib": {
+          "median": 69567.0,
+          "p95": 72267,
+          "min": 69227,
+          "max": 72267
+        },
+        "warmed_pss_slope_kib_per_min": 3537.3746761769125,
+        "rss_start_end_kib": [
+          65320,
+          83272
+        ],
+        "pss_start_end_kib": [
+          54315,
+          72267
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          5,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 69567.0,
+              "p95": 72267,
+              "min": 54315,
+              "max": 72267
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1233064,
+          1233066,
+          1233067,
+          1233083,
+          1233085,
+          1233092
+        ],
+        "sampled_duration_s": 55.0011794869788,
+        "cpu_percent_one_core": 66.1076732156408,
+        "rss_kib": {
+          "median": 1108200.0,
+          "p95": 1202840,
+          "min": 501028,
+          "max": 1202840
+        },
+        "peak_rss_kib": 1291500,
+        "pss_kib": {
+          "median": 865954.0,
+          "p95": 959427,
+          "min": 255391,
+          "max": 959427
+        },
+        "uss_kib": {
+          "median": 769982.0,
+          "p95": 863424,
+          "min": 156592,
+          "max": 863424
+        },
+        "warmed_pss_kib": {
+          "median": 891222.5,
+          "p95": 959427,
+          "min": 768976,
+          "max": 959427
+        },
+        "warmed_pss_slope_kib_per_min": 264732.175077575,
+        "rss_start_end_kib": [
+          501028,
+          1200516
+        ],
+        "pss_start_end_kib": [
+          255391,
+          957093
+        ],
+        "fd_range": [
+          183,
+          312
+        ],
+        "thread_range": [
+          62,
+          63
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 865954.0,
+              "p95": 959427,
+              "min": 255391,
+              "max": 959427
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {
+      "live-inference": 8.63314122119532,
+      "rtsp-decoder": 7.199845597743056,
+      "preview-encoder": 14.272421197546212
+    },
+    "host_cpu_percent": 27.76342394967423,
+    "temperature_c": {
+      "median": 37.55,
+      "p95": 38.05,
+      "min": 37.3,
+      "max": 38.05
+    },
+    "device_owned_samples": 12,
+    "total_samples": 13,
+    "browser": {
+      "duration_s": 60.318,
+      "js_heap_used_kib": {
+        "median": 1259.685546875,
+        "p95": 1704.81640625,
+        "min": 748.76953125,
+        "max": 1841.09375
+      },
+      "dom_nodes": {
+        "median": 1401.5,
+        "p95": 2097,
+        "min": 1167,
+        "max": 2204
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 14.66007206945449,
+        "p95": 15.10697370577335,
+        "min": 13.460597161070416,
+        "max": 15.146925174189638
+      },
+      "preview_age_ms": {
+        "median": 94.49179598398041,
+        "p95": 147.67476800107397,
+        "min": 21.31973199173808,
+        "max": 159.89420499792323
+      },
+      "overlay_age_ms": {
+        "median": 165.66809400054626,
+        "p95": 315.4450409945566,
+        "min": 93.39712602901272,
+        "max": 322.1543630021624
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 4.576000006636605,
+        "p95": 12.532000022474676,
+        "min": 2.054000011412427,
+        "max": 24.307999992743134
+      },
+      "bytes_per_response": {
+        "median": 247399,
+        "p95": 258178,
+        "min": 237442,
+        "max": 263872
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "final-preview-cost-25",
+    "duration_s": 65.00200165397837,
+    "steady_after_first_detection_s": 58.66081757898792,
+    "settings": {
+      "backend": "coral",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 25,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 292,
+    "recent_detection_fps": 4.953383183533143,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 21.28358899790328,
+        "p95": 38.21550100110471
+      },
+      "acquisition_to_result_ms": {
+        "median": 49.13036599464249,
+        "p95": 81.05528098531067
+      },
+      "invoke_ms": {
+        "median": 6.846049000000001,
+        "p95": 7.849744
+      },
+      "postprocessing_ms": {
+        "median": 0.1451825,
+        "p95": 0.206742
+      },
+      "preprocessing_ms": {
+        "median": 8.420777999999999,
+        "p95": 17.332651
+      },
+      "preview_encode_ms": {
+        "median": 7.36468548711855,
+        "p95": 11.295041011180729
+      },
+      "total_ms": {
+        "median": 15.5560135,
+        "p95": 25.870984
+      },
+      "worker_roundtrip_ms": {
+        "median": 19.927002998883836,
+        "p95": 36.04035498574376
+      }
+    },
+    "emitted_fps_session_average": 27.089500863684012,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 1468,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 484059,
+      "live_jpegs": 2,
+      "preview_samples": 1458,
+      "preview_slot": 0,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 292
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1228152
+        ],
+        "sampled_duration_s": 60.00129434399423,
+        "cpu_percent_one_core": 35.849226646146555,
+        "rss_kib": {
+          "median": 147992,
+          "p95": 148052,
+          "min": 141836,
+          "max": 148052
+        },
+        "peak_rss_kib": 148052,
+        "pss_kib": {
+          "median": 140068,
+          "p95": 140125,
+          "min": 133947,
+          "max": 140125
+        },
+        "uss_kib": {
+          "median": 135056,
+          "p95": 135852,
+          "min": 128936,
+          "max": 135852
+        },
+        "warmed_pss_kib": {
+          "median": 140068.0,
+          "p95": 140125,
+          "min": 140060,
+          "max": 140125
+        },
+        "warmed_pss_slope_kib_per_min": 52.653321364125574,
+        "rss_start_end_kib": [
+          141836,
+          148052
+        ],
+        "pss_start_end_kib": [
+          137439,
+          140125
+        ],
+        "fd_range": [
+          7,
+          11
+        ],
+        "thread_range": [
+          3,
+          6
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 140068,
+              "p95": 140125,
+              "min": 133947,
+              "max": 140125
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1234895
+        ],
+        "sampled_duration_s": 60.00129434399423,
+        "cpu_percent_one_core": 2.966602669927515,
+        "rss_kib": {
+          "median": 64880,
+          "p95": 64880,
+          "min": 8372,
+          "max": 64880
+        },
+        "peak_rss_kib": 64880,
+        "pss_kib": {
+          "median": 55320,
+          "p95": 55323,
+          "min": 4034,
+          "max": 55323
+        },
+        "uss_kib": {
+          "median": 50164,
+          "p95": 50164,
+          "min": 1768,
+          "max": 50164
+        },
+        "warmed_pss_kib": {
+          "median": 55320.0,
+          "p95": 55320,
+          "min": 55319,
+          "max": 55320
+        },
+        "warmed_pss_slope_kib_per_min": 1.7454139144153573,
+        "rss_start_end_kib": [
+          8372,
+          64880
+        ],
+        "pss_start_end_kib": [
+          4034,
+          55320
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 55320,
+              "p95": 55323,
+              "min": 4034,
+              "max": 55323
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1235036
+        ],
+        "sampled_duration_s": 55.001144706009654,
+        "cpu_percent_one_core": 27.417611179922037,
+        "rss_kib": {
+          "median": 80580.0,
+          "p95": 81032,
+          "min": 65232,
+          "max": 81032
+        },
+        "peak_rss_kib": 81032,
+        "pss_kib": {
+          "median": 69583.5,
+          "p95": 70039,
+          "min": 54245,
+          "max": 70039
+        },
+        "uss_kib": {
+          "median": 67556.0,
+          "p95": 68008,
+          "min": 52208,
+          "max": 68008
+        },
+        "warmed_pss_kib": {
+          "median": 69587.0,
+          "p95": 70039,
+          "min": 69192,
+          "max": 70039
+        },
+        "warmed_pss_slope_kib_per_min": 1154.0097804422553,
+        "rss_start_end_kib": [
+          65232,
+          81032
+        ],
+        "pss_start_end_kib": [
+          54245,
+          70039
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          5,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 69583.5,
+              "p95": 70039,
+              "min": 54245,
+              "max": 70039
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1234908,
+          1234910,
+          1234911,
+          1234927,
+          1234929,
+          1234932
+        ],
+        "sampled_duration_s": 55.001144706009654,
+        "cpu_percent_one_core": 78.34382398825203,
+        "rss_kib": {
+          "median": 1181664.0,
+          "p95": 1211496,
+          "min": 498868,
+          "max": 1211496
+        },
+        "peak_rss_kib": 1294120,
+        "pss_kib": {
+          "median": 937288.0,
+          "p95": 967123,
+          "min": 253959,
+          "max": 967123
+        },
+        "uss_kib": {
+          "median": 842454.0,
+          "p95": 872284,
+          "min": 157984,
+          "max": 872284
+        },
+        "warmed_pss_kib": {
+          "median": 945466.0,
+          "p95": 967123,
+          "min": 803555,
+          "max": 967123
+        },
+        "warmed_pss_slope_kib_per_min": 178861.8989157614,
+        "rss_start_end_kib": [
+          498868,
+          1207376
+        ],
+        "pss_start_end_kib": [
+          253959,
+          959401
+        ],
+        "fd_range": [
+          183,
+          311
+        ],
+        "thread_range": [
+          58,
+          59
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 937288.0,
+              "p95": 967123,
+              "min": 253959,
+              "max": 967123
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {
+      "live-inference": 7.199844682071273,
+      "rtsp-decoder": 5.672609209639043,
+      "preview-encoder": 17.83599241876891
+    },
+    "host_cpu_percent": 28.43260802598785,
+    "temperature_c": {
+      "median": 37.55,
+      "p95": 38.05,
+      "min": 37.55,
+      "max": 38.05
+    },
+    "device_owned_samples": 12,
+    "total_samples": 13,
+    "browser": {
+      "duration_s": 60.232,
+      "js_heap_used_kib": {
+        "median": 1262.322265625,
+        "p95": 1600.51953125,
+        "min": 777.03125,
+        "max": 1803.0546875
+      },
+      "dom_nodes": {
+        "median": 1381.5,
+        "p95": 1841,
+        "min": 1167,
+        "max": 2001
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 24.47534976667216,
+        "p95": 24.91660973358287,
+        "min": 23.47559140443422,
+        "max": 25.01311171175433
+      },
+      "preview_age_ms": {
+        "median": 67.14451100386214,
+        "p95": 95.51639698306099,
+        "min": 29.214623983716592,
+        "max": 105.89806998777203
+      },
+      "overlay_age_ms": {
+        "median": 164.83919949294068,
+        "p95": 248.83170900167897,
+        "min": 98.28758398024365,
+        "max": 257.07676999876276
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 3.6585000052582473,
+        "p95": 9.084999997867271,
+        "min": 1.9579999789129943,
+        "max": 23.188999999547377
+      },
+      "bytes_per_response": {
+        "median": 247161.0,
+        "p95": 257006,
+        "min": 235232,
+        "max": 263355
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "final-preview-cost-5",
+    "duration_s": 65.00212331902003,
+    "steady_after_first_detection_s": 60.160243912017904,
+    "settings": {
+      "backend": "coral",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 5,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 301,
+    "recent_detection_fps": 4.980301953417867,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 21.000612003263086,
+        "p95": 39.97739899205044
+      },
+      "acquisition_to_result_ms": {
+        "median": 57.17757600359619,
+        "p95": 86.14668200607412
+      },
+      "invoke_ms": {
+        "median": 7.793739,
+        "p95": 8.724679
+      },
+      "postprocessing_ms": {
+        "median": 0.215212,
+        "p95": 0.311147
+      },
+      "preprocessing_ms": {
+        "median": 17.345315,
+        "p95": 19.494692
+      },
+      "preview_encode_ms": {
+        "median": 9.263004001695663,
+        "p95": 16.88280500820838
+      },
+      "total_ms": {
+        "median": 25.800317999999997,
+        "p95": 28.184524000000003
+      },
+      "worker_roundtrip_ms": {
+        "median": 31.737791985506192,
+        "p95": 36.94664398790337
+      }
+    },
+    "emitted_fps_session_average": 27.797707954101988,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 1505,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 505345,
+      "live_jpegs": 2,
+      "preview_samples": 301,
+      "preview_slot": 1,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 301
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1228152
+        ],
+        "sampled_duration_s": 60.00159875699319,
+        "cpu_percent_one_core": 30.6491833233971,
+        "rss_kib": {
+          "median": 120768,
+          "p95": 120776,
+          "min": 103268,
+          "max": 120776
+        },
+        "peak_rss_kib": 120776,
+        "pss_kib": {
+          "median": 112801,
+          "p95": 112809,
+          "min": 98838,
+          "max": 112809
+        },
+        "uss_kib": {
+          "median": 107736,
+          "p95": 107744,
+          "min": 97216,
+          "max": 107744
+        },
+        "warmed_pss_kib": {
+          "median": 112803.0,
+          "p95": 112809,
+          "min": 112385,
+          "max": 112809
+        },
+        "warmed_pss_slope_kib_per_min": 493.36871400982034,
+        "rss_start_end_kib": [
+          103268,
+          120776
+        ],
+        "pss_start_end_kib": [
+          98838,
+          112809
+        ],
+        "fd_range": [
+          7,
+          9
+        ],
+        "thread_range": [
+          3,
+          5
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 112801,
+              "p95": 112809,
+              "min": 98838,
+              "max": 112809
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1230593
+        ],
+        "sampled_duration_s": 60.00159875699319,
+        "cpu_percent_one_core": 4.383216538365111,
+        "rss_kib": {
+          "median": 64968,
+          "p95": 64968,
+          "min": 8520,
+          "max": 64968
+        },
+        "peak_rss_kib": 64968,
+        "pss_kib": {
+          "median": 55369,
+          "p95": 55369,
+          "min": 4113,
+          "max": 55369
+        },
+        "uss_kib": {
+          "median": 50160,
+          "p95": 50160,
+          "min": 1848,
+          "max": 50160
+        },
+        "warmed_pss_kib": {
+          "median": 55369.0,
+          "p95": 55369,
+          "min": 55369,
+          "max": 55369
+        },
+        "warmed_pss_slope_kib_per_min": 0.0,
+        "rss_start_end_kib": [
+          8520,
+          64968
+        ],
+        "pss_start_end_kib": [
+          4113,
+          55369
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 55369,
+              "p95": 55369,
+              "min": 4113,
+              "max": 55369
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1230710
+        ],
+        "sampled_duration_s": 55.00147196499165,
+        "cpu_percent_one_core": 45.30787833434992,
+        "rss_kib": {
+          "median": 80684.0,
+          "p95": 80848,
+          "min": 79480,
+          "max": 80848
+        },
+        "peak_rss_kib": 80848,
+        "pss_kib": {
+          "median": 69739.0,
+          "p95": 69903,
+          "min": 68535,
+          "max": 69903
+        },
+        "uss_kib": {
+          "median": 67704.0,
+          "p95": 67868,
+          "min": 66500,
+          "max": 67868
+        },
+        "warmed_pss_kib": {
+          "median": 69739.0,
+          "p95": 69903,
+          "min": 69399,
+          "max": 69903
+        },
+        "warmed_pss_slope_kib_per_min": 459.0426342660685,
+        "rss_start_end_kib": [
+          79480,
+          80848
+        ],
+        "pss_start_end_kib": [
+          68535,
+          69903
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 69739.0,
+              "p95": 69903,
+              "min": 68535,
+              "max": 69903
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1230606,
+          1230608,
+          1230609,
+          1230625,
+          1230628,
+          1230631
+        ],
+        "sampled_duration_s": 55.00147196499165,
+        "cpu_percent_one_core": 34.417260709038686,
+        "rss_kib": {
+          "median": 1009052.0,
+          "p95": 1067688,
+          "min": 505620,
+          "max": 1067688
+        },
+        "peak_rss_kib": 1139360,
+        "pss_kib": {
+          "median": 766053.0,
+          "p95": 823831,
+          "min": 259752,
+          "max": 823831
+        },
+        "uss_kib": {
+          "median": 669332.0,
+          "p95": 726436,
+          "min": 159848,
+          "max": 726436
+        },
+        "warmed_pss_kib": {
+          "median": 781858.0,
+          "p95": 823831,
+          "min": 456716,
+          "max": 823831
+        },
+        "warmed_pss_slope_kib_per_min": 424408.73825765407,
+        "rss_start_end_kib": [
+          505620,
+          1067688
+        ],
+        "pss_start_end_kib": [
+          259752,
+          823831
+        ],
+        "fd_range": [
+          183,
+          312
+        ],
+        "thread_range": [
+          59,
+          60
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 766053.0,
+              "p95": 823831,
+              "min": 259752,
+              "max": 823831
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {
+      "live-inference": 12.5163331570806,
+      "rtsp-decoder": 9.199753786990795,
+      "preview-encoder": 7.945241906946595
+    },
+    "host_cpu_percent": 25.57825426304238,
+    "temperature_c": {
+      "median": 37.05,
+      "p95": 37.55,
+      "min": 35.8,
+      "max": 37.55
+    },
+    "device_owned_samples": 12,
+    "total_samples": 13,
+    "browser": {
+      "duration_s": 60.271,
+      "js_heap_used_kib": {
+        "median": 1238.05078125,
+        "p95": 1676.98046875,
+        "min": 784.45703125,
+        "max": 1867.75390625
+      },
+      "dom_nodes": {
+        "median": 1478.0,
+        "p95": 2298,
+        "min": 1173,
+        "max": 2419
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 5.003701050007507,
+        "p95": 5.016198139826523,
+        "min": 4.977394334053811,
+        "max": 5.021130591256911
+      },
+      "preview_age_ms": {
+        "median": 192.67714000830892,
+        "p95": 286.11856000940315,
+        "min": 70.95269900397398,
+        "max": 295.63815598236397
+      },
+      "overlay_age_ms": {
+        "median": 309.89382449525874,
+        "p95": 423.3307580156252,
+        "min": 94.04392903391272,
+        "max": 431.3002079993021
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 7.366499994532205,
+        "p95": 10.238999995635822,
+        "min": 2.0859999931417406,
+        "max": 19.73500000895001
+      },
+      "bytes_per_response": {
+        "median": 250497.0,
+        "p95": 262083,
+        "min": 239663,
+        "max": 264502
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "preview-cost-10",
+    "duration_s": 65.00203759400756,
+    "steady_after_first_detection_s": 60.87165956100216,
+    "settings": {
+      "backend": "coral",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 10,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 304,
+    "recent_detection_fps": 4.984586457275699,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 25.37029649829492,
+        "p95": 47.90118199889548
+      },
+      "acquisition_to_result_ms": {
+        "median": 55.65093499899376,
+        "p95": 88.55125098489225
+      },
+      "invoke_ms": {
+        "median": 6.9676965,
+        "p95": 8.549575
+      },
+      "postprocessing_ms": {
+        "median": 0.149282,
+        "p95": 0.285399
+      },
+      "preprocessing_ms": {
+        "median": 10.5403885,
+        "p95": 18.832274
+      },
+      "preview_encode_ms": {
+        "median": 7.338413983234204,
+        "p95": 13.515454018488526
+      },
+      "total_ms": {
+        "median": 17.7228645,
+        "p95": 27.020366
+      },
+      "worker_roundtrip_ms": {
+        "median": 22.4100095074391,
+        "p95": 35.31231399392709
+      }
+    },
+    "emitted_fps_session_average": 28.120802983660607,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 1523,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 505347,
+      "live_jpegs": 2,
+      "preview_samples": 608,
+      "preview_slot": 0,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 304
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1201830
+        ],
+        "sampled_duration_s": 60.00139051300357,
+        "cpu_percent_one_core": 31.99925841025127,
+        "rss_kib": {
+          "median": 167644,
+          "p95": 167652,
+          "min": 164972,
+          "max": 167652
+        },
+        "peak_rss_kib": 167652,
+        "pss_kib": {
+          "median": 156164,
+          "p95": 158999,
+          "min": 153152,
+          "max": 158999
+        },
+        "uss_kib": {
+          "median": 148916,
+          "p95": 157096,
+          "min": 147604,
+          "max": 157096
+        },
+        "warmed_pss_kib": {
+          "median": 156164.0,
+          "p95": 156172,
+          "min": 153152,
+          "max": 156172
+        },
+        "warmed_pss_slope_kib_per_min": -651.9087325867803,
+        "rss_start_end_kib": [
+          164972,
+          167652
+        ],
+        "pss_start_end_kib": [
+          158999,
+          156172
+        ],
+        "fd_range": [
+          7,
+          11
+        ],
+        "thread_range": [
+          8,
+          11
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 156164,
+              "p95": 158999,
+              "min": 153152,
+              "max": 158999
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1207079
+        ],
+        "sampled_duration_s": 60.00139051300357,
+        "cpu_percent_one_core": 3.3999212060891972,
+        "rss_kib": {
+          "median": 64932,
+          "p95": 64932,
+          "min": 8684,
+          "max": 64932
+        },
+        "peak_rss_kib": 64932,
+        "pss_kib": {
+          "median": 53248,
+          "p95": 53248,
+          "min": 4253,
+          "max": 53248
+        },
+        "uss_kib": {
+          "median": 45980,
+          "p95": 45980,
+          "min": 1988,
+          "max": 45980
+        },
+        "warmed_pss_kib": {
+          "median": 53248.0,
+          "p95": 53248,
+          "min": 50777,
+          "max": 53248
+        },
+        "warmed_pss_slope_kib_per_min": -539.1119578643054,
+        "rss_start_end_kib": [
+          8684,
+          64932
+        ],
+        "pss_start_end_kib": [
+          4253,
+          53248
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 53248,
+              "p95": 53248,
+              "min": 4253,
+              "max": 53248
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1207217
+        ],
+        "sampled_duration_s": 55.00126894499408,
+        "cpu_percent_one_core": 37.308230143784016,
+        "rss_kib": {
+          "median": 80408.0,
+          "p95": 80796,
+          "min": 79460,
+          "max": 80796
+        },
+        "peak_rss_kib": 80796,
+        "pss_kib": {
+          "median": 69403.0,
+          "p95": 69799,
+          "min": 68463,
+          "max": 69799
+        },
+        "uss_kib": {
+          "median": 67380.0,
+          "p95": 67768,
+          "min": 66432,
+          "max": 67768
+        },
+        "warmed_pss_kib": {
+          "median": 69411.0,
+          "p95": 69799,
+          "min": 69023,
+          "max": 69799
+        },
+        "warmed_pss_slope_kib_per_min": 1181.644546856714,
+        "rss_start_end_kib": [
+          79460,
+          80796
+        ],
+        "pss_start_end_kib": [
+          68463,
+          69799
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 69403.0,
+              "p95": 69799,
+              "min": 68463,
+              "max": 69799
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1207092,
+          1207094,
+          1207095,
+          1207110,
+          1207113,
+          1207116
+        ],
+        "sampled_duration_s": 55.00126894499408,
+        "cpu_percent_one_core": 54.271475136060076,
+        "rss_kib": {
+          "median": 1070622.0,
+          "p95": 1152032,
+          "min": 537716,
+          "max": 1152032
+        },
+        "peak_rss_kib": 1247200,
+        "pss_kib": {
+          "median": 829325.0,
+          "p95": 912699,
+          "min": 294474,
+          "max": 912699
+        },
+        "uss_kib": {
+          "median": 736134.0,
+          "p95": 821472,
+          "min": 198908,
+          "max": 821472
+        },
+        "warmed_pss_kib": {
+          "median": 847007.0,
+          "p95": 912699,
+          "min": 688987,
+          "max": 912699
+        },
+        "warmed_pss_slope_kib_per_min": 253600.12319244392,
+        "rss_start_end_kib": [
+          537716,
+          1152032
+        ],
+        "pss_start_end_kib": [
+          294474,
+          912699
+        ],
+        "fd_range": [
+          191,
+          311
+        ],
+        "thread_range": [
+          58,
+          59
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 829325.0,
+              "p95": 912699,
+              "min": 294474,
+              "max": 912699
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {},
+    "host_cpu_percent": 27.87507379192084,
+    "temperature_c": {
+      "median": 37.3,
+      "p95": 37.8,
+      "min": 37.05,
+      "max": 37.8
+    },
+    "device_owned_samples": 12,
+    "total_samples": 13,
+    "browser": {
+      "duration_s": 60.258,
+      "js_heap_used_kib": {
+        "median": 1296.9921875,
+        "p95": 1651.45703125,
+        "min": 758.29296875,
+        "max": 1848.19921875
+      },
+      "dom_nodes": {
+        "median": 1443.5,
+        "p95": 2181,
+        "min": 1166,
+        "max": 2283
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 9.973338412027207,
+        "p95": 10.04177377894435,
+        "min": 9.0064273140817,
+        "max": 10.053344275748872
+      },
+      "preview_age_ms": {
+        "median": 113.93879551184364,
+        "p95": 197.66877298080362,
+        "min": 50.708611976588145,
+        "max": 225.62861203029752
+      },
+      "overlay_age_ms": {
+        "median": 261.2491194974864,
+        "p95": 303.58701598481275,
+        "min": 168.25672700698487,
+        "max": 313.746378994314
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 5.5850000062491745,
+        "p95": 13.042000005953014,
+        "min": 2.0019999938085675,
+        "max": 23.45399998011999
+      },
+      "bytes_per_response": {
+        "median": 248393,
+        "p95": 259309,
+        "min": 235693,
+        "max": 264361
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "preview-cost-25-repeat",
+    "duration_s": 65.00159197000903,
+    "steady_after_first_detection_s": 63.356051415001275,
+    "settings": {
+      "backend": "coral",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 25,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 315,
+    "recent_detection_fps": 4.956387009258872,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 24.810145027004182,
+        "p95": 38.002919987775385
+      },
+      "acquisition_to_result_ms": {
+        "median": 51.292794989421964,
+        "p95": 73.43556600972079
+      },
+      "invoke_ms": {
+        "median": 6.812022,
+        "p95": 7.581379
+      },
+      "postprocessing_ms": {
+        "median": 0.141659,
+        "p95": 0.198826
+      },
+      "preprocessing_ms": {
+        "median": 8.136623,
+        "p95": 14.107358
+      },
+      "preview_encode_ms": {
+        "median": 7.271969021530822,
+        "p95": 10.773071990115568
+      },
+      "total_ms": {
+        "median": 15.261317,
+        "p95": 21.756571
+      },
+      "worker_roundtrip_ms": {
+        "median": 19.45569898816757,
+        "p95": 28.30492300563492
+      }
+    },
+    "emitted_fps_session_average": 29.26006153697403,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 1586,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 0,
+      "live_jpeg_bytes": 475109,
+      "live_jpegs": 2,
+      "preview_samples": 1574,
+      "preview_slot": 1,
+      "rgb_slot_bytes": 0,
+      "timing_samples": 315
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1201830
+        ],
+        "sampled_duration_s": 60.0012736810022,
+        "cpu_percent_one_core": 37.515870279145744,
+        "rss_kib": {
+          "median": 171960,
+          "p95": 171968,
+          "min": 169332,
+          "max": 171968
+        },
+        "peak_rss_kib": 171968,
+        "pss_kib": {
+          "median": 160476,
+          "p95": 163317,
+          "min": 160468,
+          "max": 163317
+        },
+        "uss_kib": {
+          "median": 153228,
+          "p95": 161356,
+          "min": 153220,
+          "max": 161356
+        },
+        "warmed_pss_kib": {
+          "median": 160476.0,
+          "p95": 160484,
+          "min": 160468,
+          "max": 160484
+        },
+        "warmed_pss_slope_kib_per_min": -8.727071433446513,
+        "rss_start_end_kib": [
+          169332,
+          171960
+        ],
+        "pss_start_end_kib": [
+          163317,
+          160476
+        ],
+        "fd_range": [
+          8,
+          10
+        ],
+        "thread_range": [
+          8,
+          12
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 160476,
+              "p95": 163317,
+              "min": 160468,
+              "max": 163317
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1214208
+        ],
+        "sampled_duration_s": 60.0012736810022,
+        "cpu_percent_one_core": 3.1166005074190375,
+        "rss_kib": {
+          "median": 64816,
+          "p95": 64816,
+          "min": 8932,
+          "max": 64816
+        },
+        "peak_rss_kib": 64816,
+        "pss_kib": {
+          "median": 53191,
+          "p95": 53191,
+          "min": 4493,
+          "max": 53191
+        },
+        "uss_kib": {
+          "median": 45928,
+          "p95": 45928,
+          "min": 2164,
+          "max": 45928
+        },
+        "warmed_pss_kib": {
+          "median": 53191.0,
+          "p95": 53191,
+          "min": 53191,
+          "max": 53191
+        },
+        "warmed_pss_slope_kib_per_min": 0.0,
+        "rss_start_end_kib": [
+          8932,
+          64816
+        ],
+        "pss_start_end_kib": [
+          4493,
+          53191
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 53191,
+              "p95": 53191,
+              "min": 4493,
+              "max": 53191
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1214344
+        ],
+        "sampled_duration_s": 55.00115522998385,
+        "cpu_percent_one_core": 26.817618536054027,
+        "rss_kib": {
+          "median": 78988.0,
+          "p95": 79600,
+          "min": 78040,
+          "max": 79600
+        },
+        "peak_rss_kib": 79600,
+        "pss_kib": {
+          "median": 68034.0,
+          "p95": 68646,
+          "min": 67086,
+          "max": 68646
+        },
+        "uss_kib": {
+          "median": 66016.0,
+          "p95": 66628,
+          "min": 65068,
+          "max": 66628
+        },
+        "warmed_pss_kib": {
+          "median": 68034.0,
+          "p95": 68646,
+          "min": 68034,
+          "max": 68646
+        },
+        "warmed_pss_slope_kib_per_min": 1068.1973160326588,
+        "rss_start_end_kib": [
+          78040,
+          79600
+        ],
+        "pss_start_end_kib": [
+          67086,
+          68646
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 68034.0,
+              "p95": 68646,
+              "min": 67086,
+              "max": 68646
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1214222,
+          1214224,
+          1214225,
+          1214241,
+          1214243,
+          1214248
+        ],
+        "sampled_duration_s": 55.00115522998385,
+        "cpu_percent_one_core": 78.25290181639089,
+        "rss_kib": {
+          "median": 1192390.0,
+          "p95": 1212336,
+          "min": 842568,
+          "max": 1212336
+        },
+        "peak_rss_kib": 1300756,
+        "pss_kib": {
+          "median": 947670.0,
+          "p95": 965814,
+          "min": 596372,
+          "max": 965814
+        },
+        "uss_kib": {
+          "median": 849398.0,
+          "p95": 867540,
+          "min": 498092,
+          "max": 867540
+        },
+        "warmed_pss_kib": {
+          "median": 951096.0,
+          "p95": 965814,
+          "min": 843772,
+          "max": 965814
+        },
+        "warmed_pss_slope_kib_per_min": 115158.98981122932,
+        "rss_start_end_kib": [
+          842568,
+          1204884
+        ],
+        "pss_start_end_kib": [
+          596372,
+          954760
+        ],
+        "fd_range": [
+          267,
+          312
+        ],
+        "thread_range": [
+          60,
+          61
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 947670.0,
+              "p95": 965814,
+              "min": 596372,
+              "max": 965814
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {
+      "live-inference": 7.6998365477411514,
+      "rtsp-decoder": 5.672608124236513,
+      "preview-encoder": 17.726900388239105
+    },
+    "host_cpu_percent": 29.852042817911784,
+    "temperature_c": {
+      "median": 37.55,
+      "p95": 38.05,
+      "min": 37.55,
+      "max": 38.05
+    },
+    "device_owned_samples": 12,
+    "total_samples": 13,
+    "browser": {
+      "duration_s": 60.236,
+      "js_heap_used_kib": {
+        "median": 1164.353515625,
+        "p95": 1587.3671875,
+        "min": 757.2734375,
+        "max": 1630.6875
+      },
+      "dom_nodes": {
+        "median": 1339.5,
+        "p95": 1509,
+        "min": 1168,
+        "max": 1683
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 1,
+        "min": 1,
+        "max": 1
+      },
+      "fps": {
+        "median": 24.44000520505744,
+        "p95": 24.902098604277537,
+        "min": 23.46658035286449,
+        "max": 24.94769032670435
+      },
+      "preview_age_ms": {
+        "median": 65.73068899859209,
+        "p95": 98.29949601390399,
+        "min": 29.303503970149904,
+        "max": 133.79719699942507
+      },
+      "overlay_age_ms": {
+        "median": 186.08741198456846,
+        "p95": 245.05170201929286,
+        "min": 121.13764500943944,
+        "max": 257.16434097616
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 3.5909999860450625,
+        "p95": 8.464999991701916,
+        "min": 1.967999996850267,
+        "max": 22.905000019818544
+      },
+      "bytes_per_response": {
+        "median": 245938,
+        "p95": 256473,
+        "min": 236953,
+        "max": 261404
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "preview-cost-5",
+    "duration_s": 65.00224838597933,
+    "steady_after_first_detection_s": 60.708703411975875,
+    "settings": {
+      "backend": "coral",
+      "classes": [
+        15
+      ],
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 5,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 304,
+    "recent_detection_fps": 4.982195175871028,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 20.787335015484132,
+        "p95": 43.70117298094556
+      },
+      "acquisition_to_result_ms": {
+        "median": 48.34879300324246,
+        "p95": 85.53911600029096
+      },
+      "invoke_ms": {
+        "median": 6.878909500000001,
+        "p95": 8.621689
+      },
+      "postprocessing_ms": {
+        "median": 0.1412115,
+        "p95": 0.296762
+      },
+      "preprocessing_ms": {
+        "median": 10.03537,
+        "p95": 18.331663
+      },
+      "preview_encode_ms": {
+        "median": 7.0265770045807585,
+        "p95": 14.534086978528649
+      },
+      "total_ms": {
+        "median": 17.399638000000003,
+        "p95": 27.179583
+      },
+      "worker_roundtrip_ms": {
+        "median": 21.599621511995792,
+        "p95": 35.66866600885987
+      }
+    },
+    "emitted_fps_session_average": 28.05922421658327,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 1519,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 505549,
+      "live_jpegs": 2,
+      "preview_samples": 304,
+      "preview_slot": 1,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 304
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1201830
+        ],
+        "sampled_duration_s": 60.001727022987325,
+        "cpu_percent_one_core": 26.51590344042048,
+        "rss_kib": {
+          "median": 165000,
+          "p95": 165008,
+          "min": 160416,
+          "max": 165008
+        },
+        "peak_rss_kib": 165008,
+        "pss_kib": {
+          "median": 153490,
+          "p95": 154514,
+          "min": 149100,
+          "max": 154514
+        },
+        "uss_kib": {
+          "median": 146216,
+          "p95": 152676,
+          "min": 141824,
+          "max": 152676
+        },
+        "warmed_pss_kib": {
+          "median": 153490.0,
+          "p95": 153498,
+          "min": 153482,
+          "max": 153498
+        },
+        "warmed_pss_slope_kib_per_min": 10.4724333114192,
+        "rss_start_end_kib": [
+          160416,
+          165008
+        ],
+        "pss_start_end_kib": [
+          154514,
+          153498
+        ],
+        "fd_range": [
+          7,
+          9
+        ],
+        "thread_range": [
+          8,
+          11
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 153490,
+              "p95": 154514,
+              "min": 149100,
+              "max": 154514
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1205952
+        ],
+        "sampled_duration_s": 60.001727022987325,
+        "cpu_percent_one_core": 3.366569764277144,
+        "rss_kib": {
+          "median": 64892,
+          "p95": 64892,
+          "min": 8684,
+          "max": 64892
+        },
+        "peak_rss_kib": 64892,
+        "pss_kib": {
+          "median": 53167,
+          "p95": 53168,
+          "min": 4261,
+          "max": 53168
+        },
+        "uss_kib": {
+          "median": 45864,
+          "p95": 45864,
+          "min": 1996,
+          "max": 45864
+        },
+        "warmed_pss_kib": {
+          "median": 53167.0,
+          "p95": 53167,
+          "min": 53167,
+          "max": 53167
+        },
+        "warmed_pss_slope_kib_per_min": 0.0,
+        "rss_start_end_kib": [
+          8684,
+          64892
+        ],
+        "pss_start_end_kib": [
+          4261,
+          53167
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 53167,
+              "p95": 53168,
+              "min": 4261,
+              "max": 53168
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1206066
+        ],
+        "sampled_duration_s": 55.00157098099589,
+        "cpu_percent_one_core": 44.48963832043062,
+        "rss_kib": {
+          "median": 81076.0,
+          "p95": 81160,
+          "min": 79520,
+          "max": 81160
+        },
+        "peak_rss_kib": 81160,
+        "pss_kib": {
+          "median": 70131.0,
+          "p95": 70215,
+          "min": 68575,
+          "max": 70215
+        },
+        "uss_kib": {
+          "median": 68104.0,
+          "p95": 68188,
+          "min": 66548,
+          "max": 68188
+        },
+        "warmed_pss_kib": {
+          "median": 70215.0,
+          "p95": 70215,
+          "min": 69099,
+          "max": 70215
+        },
+        "warmed_pss_slope_kib_per_min": 1458.8679513698708,
+        "rss_start_end_kib": [
+          79520,
+          81160
+        ],
+        "pss_start_end_kib": [
+          68575,
+          70215
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 70131.0,
+              "p95": 70215,
+              "min": 68575,
+              "max": 70215
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1205965,
+          1205967,
+          1205968,
+          1205984,
+          1205986,
+          1205989
+        ],
+        "sampled_duration_s": 55.00157098099589,
+        "cpu_percent_one_core": 37.562563453211965,
+        "rss_kib": {
+          "median": 1011178.0,
+          "p95": 1067028,
+          "min": 519464,
+          "max": 1067028
+        },
+        "peak_rss_kib": 1136044,
+        "pss_kib": {
+          "median": 766696.5,
+          "p95": 818286,
+          "min": 272317,
+          "max": 818286
+        },
+        "uss_kib": {
+          "median": 672692.0,
+          "p95": 723764,
+          "min": 175404,
+          "max": 723764
+        },
+        "warmed_pss_kib": {
+          "median": 781013.0,
+          "p95": 818286,
+          "min": 471646,
+          "max": 818286
+        },
+        "warmed_pss_slope_kib_per_min": 403744.6882893196,
+        "rss_start_end_kib": [
+          519464,
+          1067028
+        ],
+        "pss_start_end_kib": [
+          272317,
+          818286
+        ],
+        "fd_range": [
+          186,
+          312
+        ],
+        "thread_range": [
+          59,
+          60
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 766696.5,
+              "p95": 818286,
+              "min": 272317,
+              "max": 818286
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {},
+    "host_cpu_percent": 25.230777890352357,
+    "temperature_c": {
+      "median": 37.3,
+      "p95": 37.8,
+      "min": 37.05,
+      "max": 37.8
+    },
+    "device_owned_samples": 12,
+    "total_samples": 13,
+    "browser": {
+      "duration_s": 60.261,
+      "js_heap_used_kib": {
+        "median": 1237.33984375,
+        "p95": 1753.41796875,
+        "min": 784.3984375,
+        "max": 1903.9375
+      },
+      "dom_nodes": {
+        "median": 1493.5,
+        "p95": 2356,
+        "min": 1173,
+        "max": 2436
+      },
+      "documents": {
+        "median": 1.0,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 5.0037006585144965,
+        "p95": 5.013578441612701,
+        "min": 4.59146405092351,
+        "max": 5.013938749730228
+      },
+      "preview_age_ms": {
+        "median": 278.22505100863054,
+        "p95": 383.66650300403126,
+        "min": 60.84017102024518,
+        "max": 392.4857349980157
+      },
+      "overlay_age_ms": {
+        "median": 346.16156150365714,
+        "p95": 560.6485119762365,
+        "min": 234.41457299957983,
+        "max": 579.7149139589164
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 7.534999982453883,
+        "p95": 15.062999998917803,
+        "min": 2.0209999929647893,
+        "max": 23.071000003255904
+      },
+      "bytes_per_response": {
+        "median": 250376,
+        "p95": 260780,
+        "min": 240256,
+        "max": 264703
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  },
+  {
+    "run": "revised-full-15",
+    "duration_s": 120.00356036800076,
+    "steady_after_first_detection_s": 117.41367780099972,
+    "settings": {
+      "backend": "coral",
+      "classes": null,
+      "fps": 5,
+      "model": "mobiledet-coco",
+      "nms_iou": null,
+      "preview_fps": 15,
+      "region": null,
+      "source": "rtsp://bird-lab:8555/birdtest",
+      "threshold": 0.5
+    },
+    "processed_frames": 586,
+    "recent_detection_fps": 4.958073306773712,
+    "invocations_not_restarted": true,
+    "timings": {
+      "acquisition_to_processing_ms": {
+        "median": 21.605275498586707,
+        "p95": 43.07867799070664
+      },
+      "acquisition_to_result_ms": {
+        "median": 56.79822100501042,
+        "p95": 85.61890199780464
+      },
+      "invoke_ms": {
+        "median": 6.7415305,
+        "p95": 7.306575
+      },
+      "postprocessing_ms": {
+        "median": 0.137141,
+        "p95": 0.194951
+      },
+      "preprocessing_ms": {
+        "median": 18.950860499999997,
+        "p95": 29.163142
+      },
+      "preview_encode_ms": {
+        "median": 6.372175499564037,
+        "p95": 9.487628005445004
+      },
+      "total_ms": {
+        "median": 25.852418500000002,
+        "p95": 36.084291
+      },
+      "worker_roundtrip_ms": {
+        "median": 30.14681649801787,
+        "p95": 39.821633021347225
+      }
+    },
+    "emitted_fps_session_average": 29.373479047618957,
+    "emission_target_fps": 30,
+    "actual_h264_decode_fps": null,
+    "connection_attempts": 1,
+    "replaced": 2938,
+    "buffers": {
+      "inference_jpegs": 2,
+      "inference_slot": 1,
+      "live_jpeg_bytes": 483990,
+      "live_jpegs": 2,
+      "preview_samples": 1757,
+      "preview_slot": 1,
+      "rgb_slot_bytes": 2764800,
+      "timing_samples": 586
+    },
+    "components": {
+      "web_acquisition_encoders": {
+        "pids": [
+          1193135
+        ],
+        "sampled_duration_s": 115.00307318099658,
+        "cpu_percent_one_core": 36.73814866973616,
+        "rss_kib": {
+          "median": 100250.0,
+          "p95": 101184,
+          "min": 55512,
+          "max": 101260
+        },
+        "peak_rss_kib": 101260,
+        "pss_kib": {
+          "median": 88726.0,
+          "p95": 89718,
+          "min": 49631,
+          "max": 89786
+        },
+        "uss_kib": {
+          "median": 81466.0,
+          "p95": 82444,
+          "min": 47764,
+          "max": 82512
+        },
+        "warmed_pss_kib": {
+          "median": 88950,
+          "p95": 89786,
+          "min": 87578,
+          "max": 89786
+        },
+        "warmed_pss_slope_kib_per_min": 1155.3193294373712,
+        "rss_start_end_kib": [
+          55512,
+          101260
+        ],
+        "pss_start_end_kib": [
+          49631,
+          89786
+        ],
+        "fd_range": [
+          7,
+          10
+        ],
+        "thread_range": [
+          8,
+          11
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 88726.0,
+              "p95": 89718,
+              "min": 49631,
+              "max": 89786
+            }
+          }
+        ]
+      },
+      "inference_worker": {
+        "pids": [
+          1193170
+        ],
+        "sampled_duration_s": 115.00307318099658,
+        "cpu_percent_one_core": 2.643407620260306,
+        "rss_kib": {
+          "median": 65028.0,
+          "p95": 65028,
+          "min": 8248,
+          "max": 65028
+        },
+        "peak_rss_kib": 65028,
+        "pss_kib": {
+          "median": 53328.0,
+          "p95": 53328,
+          "min": 3923,
+          "max": 53328
+        },
+        "uss_kib": {
+          "median": 46028.0,
+          "p95": 46028,
+          "min": 1684,
+          "max": 46028
+        },
+        "warmed_pss_kib": {
+          "median": 53328,
+          "p95": 53328,
+          "min": 51802,
+          "max": 53328
+        },
+        "warmed_pss_slope_kib_per_min": 32.02048983197124,
+        "rss_start_end_kib": [
+          8248,
+          65028
+        ],
+        "pss_start_end_kib": [
+          3923,
+          53328
+        ],
+        "fd_range": [
+          3,
+          23
+        ],
+        "thread_range": [
+          1,
+          15
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 53328.0,
+              "p95": 53328,
+              "min": 3923,
+              "max": 53328
+            }
+          }
+        ]
+      },
+      "decoder": {
+        "pids": [
+          1193281
+        ],
+        "sampled_duration_s": 110.0029990329931,
+        "cpu_percent_one_core": 32.299119398866125,
+        "rss_kib": {
+          "median": 86124,
+          "p95": 86336,
+          "min": 79436,
+          "max": 86336
+        },
+        "peak_rss_kib": 86336,
+        "pss_kib": {
+          "median": 75148,
+          "p95": 75370,
+          "min": 68470,
+          "max": 75370
+        },
+        "uss_kib": {
+          "median": 73128,
+          "p95": 73340,
+          "min": 66440,
+          "max": 73340
+        },
+        "warmed_pss_kib": {
+          "median": 75361,
+          "p95": 75370,
+          "min": 71870,
+          "max": 75370
+        },
+        "warmed_pss_slope_kib_per_min": 1594.5060946680605,
+        "rss_start_end_kib": [
+          79436,
+          86336
+        ],
+        "pss_start_end_kib": [
+          68470,
+          75370
+        ],
+        "fd_range": [
+          5,
+          5
+        ],
+        "thread_range": [
+          10,
+          10
+        ],
+        "process_count_range": [
+          1,
+          1
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 75148,
+              "p95": 75370,
+              "min": 68470,
+              "max": 75370
+            }
+          }
+        ]
+      },
+      "browser": {
+        "pids": [
+          1193182,
+          1193184,
+          1193185,
+          1193201,
+          1193203,
+          1193210
+        ],
+        "sampled_duration_s": 110.0029990329931,
+        "cpu_percent_one_core": 62.82555985521078,
+        "rss_kib": {
+          "median": 1200360,
+          "p95": 1215956,
+          "min": 650632,
+          "max": 1215956
+        },
+        "peak_rss_kib": 1294660,
+        "pss_kib": {
+          "median": 952671,
+          "p95": 968027,
+          "min": 403935,
+          "max": 968027
+        },
+        "uss_kib": {
+          "median": 853192,
+          "p95": 868380,
+          "min": 304568,
+          "max": 868380
+        },
+        "warmed_pss_kib": {
+          "median": 953269,
+          "p95": 968027,
+          "min": 844883,
+          "max": 968027
+        },
+        "warmed_pss_slope_kib_per_min": 50966.47902022143,
+        "rss_start_end_kib": [
+          650632,
+          1215956
+        ],
+        "pss_start_end_kib": [
+          403935,
+          968027
+        ],
+        "fd_range": [
+          219,
+          314
+        ],
+        "thread_range": [
+          62,
+          62
+        ],
+        "process_count_range": [
+          6,
+          6
+        ],
+        "ten_minute_bins": [
+          {
+            "start_minute": 0,
+            "pss_kib": {
+              "median": 952671,
+              "p95": 968027,
+              "min": 403935,
+              "max": 968027
+            }
+          }
+        ]
+      }
+    },
+    "server_thread_cpu_percent": {},
+    "host_cpu_percent": 28.501962622297732,
+    "temperature_c": {
+      "median": 37.05,
+      "p95": 37.3,
+      "min": 36.3,
+      "max": 37.55
+    },
+    "device_owned_samples": 23,
+    "total_samples": 24,
+    "browser": {
+      "duration_s": 114.991,
+      "js_heap_used_kib": {
+        "median": 1264.07421875,
+        "p95": 1651.27734375,
+        "min": 807.99609375,
+        "max": 1949.60546875
+      },
+      "dom_nodes": {
+        "median": 1581,
+        "p95": 2490,
+        "min": 1172,
+        "max": 3110
+      },
+      "documents": {
+        "median": 1,
+        "p95": 2,
+        "min": 1,
+        "max": 2
+      },
+      "fps": {
+        "median": 14.769255670013568,
+        "p95": 15.0887216834266,
+        "min": 14.205410231988422,
+        "max": 15.107898981256007
+      },
+      "preview_age_ms": {
+        "median": 93.22600496606901,
+        "p95": 163.02070402959362,
+        "min": 43.962009005015716,
+        "max": 184.29570199619047
+      },
+      "overlay_age_ms": {
+        "median": 209.29165499075316,
+        "p95": 269.3902970086783,
+        "min": 114.920739996247,
+        "max": 351.7762290330138
+      },
+      "exceptions": 0,
+      "network_ms": {
+        "median": 4.331000003730878,
+        "p95": 11.171000020112842,
+        "min": 1.9459999748505652,
+        "max": 25.145000021439046
+      },
+      "bytes_per_response": {
+        "median": 244534,
+        "p95": 255170,
+        "min": 227456,
+        "max": 261002
+      }
+    },
+    "publishers": {
+      "streams": {
+        "birdtest": {
+          "error": null,
+          "filename": "birdtest.mp4",
+          "loop": true,
+          "mode": "Stream copy",
+          "state": "streaming"
+        },
+        "birdtest2": {
+          "error": null,
+          "filename": null,
+          "loop": false,
+          "mode": "Idle",
+          "state": "stopped"
+        }
+      }
+    },
+    "errors": []
+  }
+]

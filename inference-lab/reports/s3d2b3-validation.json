@@ -1,0 +1,435 @@
+{
+  "ordinary_passed": 27,
+  "hardware_passed": 7,
+  "rtsp_integration_passed": 6,
+  "live_browser_passed": true,
+  "static_browser_regression_passed": true,
+  "matched_tensor_pairs": 20,
+  "repeated_cycles": [
+    {
+      "cycle": 0,
+      "backend": "cpu",
+      "server_rss_kib": 70756,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    },
+    {
+      "cycle": 1,
+      "backend": "coral",
+      "server_rss_kib": 84240,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    },
+    {
+      "cycle": 2,
+      "backend": "cpu",
+      "server_rss_kib": 84460,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    },
+    {
+      "cycle": 3,
+      "backend": "coral",
+      "server_rss_kib": 84488,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    },
+    {
+      "cycle": 4,
+      "backend": "cpu",
+      "server_rss_kib": 84812,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    },
+    {
+      "cycle": 5,
+      "backend": "coral",
+      "server_rss_kib": 85144,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    },
+    {
+      "cycle": 6,
+      "backend": "cpu",
+      "server_rss_kib": 87308,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    },
+    {
+      "cycle": 7,
+      "backend": "coral",
+      "server_rss_kib": 87320,
+      "server_fds": 4,
+      "server_threads": 2,
+      "owned_after_stop": "0",
+      "decoder_after_stop": null
+    }
+  ],
+  "cold_samples": [
+    {
+      "backend": "cpu",
+      "worker_startup_ms": 347.71785300108604,
+      "model_loading": {
+        "delegate_initialization_ms": 0.0,
+        "interpreter_construction_ms": 0.563992,
+        "model_loading_ms": 19.591899,
+        "tensor_allocation_ms": 8.237829
+      },
+      "first_inference": {
+        "timing": {
+          "invoke_ms": 13.804623,
+          "postprocessing_ms": 0.127883,
+          "preprocessing_ms": 34.114974,
+          "tensor_assignment_ms": 0.253674,
+          "total_ms": 48.301154
+        },
+        "worker_roundtrip_ms": 103.45932099153288
+      }
+    },
+    {
+      "backend": "coral",
+      "worker_startup_ms": 348.8689250079915,
+      "model_loading": {
+        "delegate_initialization_ms": 7.015045,
+        "interpreter_construction_ms": 0.325201,
+        "model_loading_ms": 24.071621,
+        "tensor_allocation_ms": 3.194762
+      },
+      "first_inference": {
+        "timing": {
+          "invoke_ms": 19.123137,
+          "postprocessing_ms": 0.12115,
+          "preprocessing_ms": 29.92736,
+          "tensor_assignment_ms": 0.178073,
+          "total_ms": 49.34972
+        },
+        "worker_roundtrip_ms": 103.8651260023471
+      }
+    }
+  ],
+  "browser_preview_requests": 41,
+  "browser_preview_median_ms": 4.210999992210418,
+  "browser_preview_median_bytes": 250300,
+  "ten_fps_25_completions_ms": 2502,
+  "known_frame_observations": [
+    {
+      "clip": "birdtest",
+      "requested_source_seconds": 240.0,
+      "region": null,
+      "detections": {
+        "cpu": [
+          {
+            "label": "bench",
+            "confidence": 0.796875
+          },
+          {
+            "label": "bird",
+            "confidence": 0.31640625
+          },
+          {
+            "label": "bench",
+            "confidence": 0.3046875
+          }
+        ],
+        "coral": [
+          {
+            "label": "bench",
+            "confidence": 0.796875
+          },
+          {
+            "label": "bird",
+            "confidence": 0.31640625
+          }
+        ]
+      }
+    },
+    {
+      "clip": "birdtest",
+      "requested_source_seconds": 240.0,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "detections": {
+        "cpu": [
+          {
+            "label": "bird",
+            "confidence": 0.76953125
+          },
+          {
+            "label": "bird",
+            "confidence": 0.59765625
+          },
+          {
+            "label": "bench",
+            "confidence": 0.53515625
+          },
+          {
+            "label": "person",
+            "confidence": 0.3828125
+          },
+          {
+            "label": "bird",
+            "confidence": 0.37109375
+          },
+          {
+            "label": "bottle",
+            "confidence": 0.31640625
+          }
+        ],
+        "coral": [
+          {
+            "label": "bird",
+            "confidence": 0.76953125
+          },
+          {
+            "label": "bird",
+            "confidence": 0.609375
+          },
+          {
+            "label": "bench",
+            "confidence": 0.53515625
+          },
+          {
+            "label": "bird",
+            "confidence": 0.3828125
+          },
+          {
+            "label": "person",
+            "confidence": 0.37109375
+          },
+          {
+            "label": "bottle",
+            "confidence": 0.3046875
+          }
+        ]
+      }
+    },
+    {
+      "clip": "birdtest",
+      "requested_source_seconds": 300.0,
+      "region": null,
+      "detections": {
+        "cpu": [
+          {
+            "label": "bench",
+            "confidence": 0.7890625
+          },
+          {
+            "label": "bird",
+            "confidence": 0.4765625
+          },
+          {
+            "label": "bird",
+            "confidence": 0.37109375
+          },
+          {
+            "label": "bird",
+            "confidence": 0.3046875
+          }
+        ],
+        "coral": [
+          {
+            "label": "bench",
+            "confidence": 0.7890625
+          },
+          {
+            "label": "bird",
+            "confidence": 0.48828125
+          },
+          {
+            "label": "bird",
+            "confidence": 0.37109375
+          },
+          {
+            "label": "bird",
+            "confidence": 0.3046875
+          }
+        ]
+      }
+    },
+    {
+      "clip": "birdtest",
+      "requested_source_seconds": 300.0,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "detections": {
+        "cpu": [
+          {
+            "label": "bench",
+            "confidence": 0.6171875
+          },
+          {
+            "label": "bird",
+            "confidence": 0.51171875
+          },
+          {
+            "label": "bird",
+            "confidence": 0.390625
+          }
+        ],
+        "coral": [
+          {
+            "label": "bench",
+            "confidence": 0.6171875
+          },
+          {
+            "label": "bird",
+            "confidence": 0.5
+          },
+          {
+            "label": "bird",
+            "confidence": 0.3828125
+          }
+        ]
+      }
+    },
+    {
+      "clip": "birdtest2",
+      "requested_source_seconds": 240.0,
+      "region": null,
+      "detections": {
+        "cpu": [
+          {
+            "label": "bench",
+            "confidence": 0.76953125
+          }
+        ],
+        "coral": [
+          {
+            "label": "bench",
+            "confidence": 0.78125
+          }
+        ]
+      }
+    },
+    {
+      "clip": "birdtest2",
+      "requested_source_seconds": 240.0,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "detections": {
+        "cpu": [
+          {
+            "label": "bench",
+            "confidence": 0.6640625
+          },
+          {
+            "label": "person",
+            "confidence": 0.3359375
+          },
+          {
+            "label": "person",
+            "confidence": 0.32421875
+          }
+        ],
+        "coral": [
+          {
+            "label": "bench",
+            "confidence": 0.67578125
+          },
+          {
+            "label": "person",
+            "confidence": 0.34765625
+          },
+          {
+            "label": "person",
+            "confidence": 0.34765625
+          }
+        ]
+      }
+    },
+    {
+      "clip": "birdtest2",
+      "requested_source_seconds": 300.0,
+      "region": null,
+      "detections": {
+        "cpu": [
+          {
+            "label": "bench",
+            "confidence": 0.7890625
+          }
+        ],
+        "coral": [
+          {
+            "label": "bench",
+            "confidence": 0.7890625
+          }
+        ]
+      }
+    },
+    {
+      "clip": "birdtest2",
+      "requested_source_seconds": 300.0,
+      "region": [
+        0.25,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "detections": {
+        "cpu": [
+          {
+            "label": "bench",
+            "confidence": 0.68359375
+          },
+          {
+            "label": "person",
+            "confidence": 0.359375
+          },
+          {
+            "label": "person",
+            "confidence": 0.31640625
+          }
+        ],
+        "coral": [
+          {
+            "label": "bench",
+            "confidence": 0.6953125
+          },
+          {
+            "label": "person",
+            "confidence": 0.34765625
+          },
+          {
+            "label": "person",
+            "confidence": 0.31640625
+          }
+        ]
+      }
+    }
+  ],
+  "final": {
+    "source": "rtsp://bird-lab:8555/birdtest2",
+    "backend": "coral",
+    "fps": 5,
+    "threshold": 0.5,
+    "classes": "all",
+    "region": "full",
+    "device_owned": true
+  }
+}
