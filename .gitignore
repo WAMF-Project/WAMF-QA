@@ -1,0 +1,52 @@
+# Disposable Python experiments, binaries, caches and private local evidence.
+/.runtime-lab/
+/runtime-lab/**/__pycache__/
+/inference-lab/**/__pycache__/
+/runtime-lab/**/.pytest_cache/
+/inference-lab/**/.pytest_cache/
+
+# Conventional Python environment names, including .venv314 / venv314.
+.venv*/
+venv/
+venv3*/
+# Python/test/tool caches anywhere in this repository.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+/coverage.xml
+# Dependencies and browser-generated output, never source test scripts.
+node_modules/
+/inference-lab/test-results/
+/inference-lab/playwright-report/
+/inference-lab/.playwright/
+# Alternate private runtime/output roots; keep curated reports/results visible.
+/.runtime/
+/.tmp/
+/inference-lab/.runtime/
+/runtime-lab/.runtime/
+/inference-lab/downloads/
+/runtime-lab/downloads/
+/inference-lab/generated-media/
+/inference-lab/diagnostic-captures/
+/inference-lab/benchmark-runs/
+# Root/lab-local transient files; fixture directories remain trackable.
+/*.log
+/*.pid
+/*.sock
+/inference-lab/*.log
+/inference-lab/*.pid
+/inference-lab/*.sock
+/runtime-lab/*.log
+/runtime-lab/*.pid
+/runtime-lab/*.sock
+# Local credentials; example templates remain reviewable.
+.env
+.env.*
+!.env.example
+!.env.sample
+/.runtime-secrets/
