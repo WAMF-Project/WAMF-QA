@@ -1,0 +1,59 @@
+--- previous/cpu_baseline.py
++++ current/cpu_baseline.py
+@@ -79,7 +79,7 @@
+     from ai_edge_litert.interpreter import Interpreter
+     assert sys.version.split()[0] == job.get('python_version', '3.12.3')
+     assert np.__version__ == job.get('numpy_version', '1.26.4')
+-    assert metadata.version('ai-edge-litert') == '2.3.0'
++    assert metadata.version('ai-edge-litert') == job.get('litert_version', '2.3.0')
+     model = owned(job['model'])
+     model_bytes = model.read_bytes()
+     assert sha(model_bytes) == MODEL_SHA256
+@@ -90,7 +90,9 @@
+     assert display[BACKGROUND] == 'None' and category[BACKGROUND] == '__background__'
+     start = time.perf_counter_ns()
+     interpreter = Interpreter(model_path=str(model), num_threads=4)
++    constructed = time.perf_counter_ns()
+     interpreter.allocate_tensors()
++    allocated = time.perf_counter_ns()
+     allocation_ms = (time.perf_counter_ns() - start) / 1e6
+     inputs, outputs = interpreter.get_input_details(), interpreter.get_output_details()
+     assert len(inputs) == len(outputs) == 1
+@@ -179,7 +181,7 @@
+                                  current_rss_kib=int(next(l.split()[1] for l in Path('/proc/self/status').read_text().splitlines() if l.startswith('VmRSS:'))),
+                                  load_before=load_before, load_after=list(os.getloadavg()), cpu_count=os.cpu_count(),
+                                  affinity_cpus=len(os.sched_getaffinity(0)), quantization_parameter_types=[type(scale).__name__, type(zero).__name__]),
+-                timing_ms=dict(allocation=allocation_ms, preprocessing=preprocessing_ms, first_invoke=first_ms,
++                timing_ms=dict(construction=(constructed - start) / 1e6, tensor_allocation=(allocated - constructed) / 1e6, allocation=allocation_ms, preprocessing=preprocessing_ms, first_invoke=first_ms,
+                                warmup_invocations=4, measured_invocations=15, samples=times,
+                                median=statistics.median(times), minimum=min(times), maximum=max(times)),
+                 wamf_modules_imported=[n for n in sys.modules if n in ('speciesid', 'webui') or n.startswith('app.')])
+@@ -216,6 +218,7 @@
+     parser.add_argument('--output', type=Path)
+     parser.add_argument('--numpy-version', choices=['1.26.4', '2.5.5'], default='1.26.4')
+     parser.add_argument('--python-version', choices=['3.12.3', '3.13.18', '3.14.11'], default='3.12.3')
++    parser.add_argument('--litert-version', choices=['2.3.0', '2.4.1'], default='2.3.0')
+     parser.add_argument('--corpus', type=Path)
+     args = parser.parse_args()
+     if args.worker:
+@@ -251,14 +254,16 @@
+         name = fixture['id']
+         result = bounded(python, dict(action='infer', fixture_id=name, model=str(model),
+                                      fixture=str(owned(fixture['file'])), numpy_version=args.numpy_version,
+-                                     python_version=args.python_version, evidence_scope=output.stem))
++                                     python_version=args.python_version, litert_version=args.litert_version, evidence_scope=output.stem))
+         assert not result['wamf_modules_imported']
+         results.append(result)
+     gradient = next(r for r in results if r['fixture'] == 'kingfisher-gradient')
+-    assert gradient['categories'][0]['index'] == BACKGROUND
+-    assert gradient['categories'][0]['score'] == 0.92578125
++    gradient_matches_reference = bool(gradient['categories'] and gradient['categories'][0]['index'] == BACKGROUND and gradient['categories'][0]['score'] == 0.92578125)
++    if args.litert_version == '2.3.0':
++        assert gradient_matches_reference
+     report = dict(schema=1, scope='CPU synthetic baseline; no accuracy measurement',
+-                  environment=dict(python=args.python_version, numpy=args.numpy_version, litert='2.3.0', pillow='13.0.0'),
++                  environment=dict(python=args.python_version, numpy=args.numpy_version, litert=args.litert_version, pillow='13.0.0'),
++                  gradient_matches_reference=gradient_matches_reference,
+                   contract=dict(background_index=BACKGROUND, prefilter=0.05, maximum_results=5,
+                                 threshold_comparison='strictly greater than', num_threads=4,
+                                 preprocessing='Pillow convert RGB, direct resize with default resampling, raw uint8'),

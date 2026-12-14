@@ -1,0 +1,2885 @@
+{
+  "b": {
+    "startup": [
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 68.55685600021388,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 68.3847979962593,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.67989699437749,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.62190999870654,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.90775900299195,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 68.10221300111152,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.26598199747968,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "contexts": [
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "owner_pid": 822087,
+          "manager_identity": {
+            "pid": 822088,
+            "ppid": 822087
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822094,
+              "ppid": 822087,
+              "logical_parent_pid": 822087,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822087,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "a",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822098,
+              "ppid": 822087,
+              "logical_parent_pid": 822087,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822087,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "b",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822102,
+              "ppid": 822087,
+              "logical_parent_pid": 822087,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822087,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "c",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 3,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822106
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822109
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822114,
+            "ppid": 822087,
+            "logical_parent_pid": 822087,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822087,
+            "module_state": "parent-mutated",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": true
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822087,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822088,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822087,
+              "state": "R",
+              "role": "controller-or-worker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 319.4311850093072,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "owner_pid": 822119,
+          "manager_identity": {
+            "pid": 822132,
+            "ppid": 822119
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822138,
+              "ppid": 822119,
+              "logical_parent_pid": 822119,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822119,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "a",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822142,
+              "ppid": 822119,
+              "logical_parent_pid": 822119,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822119,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "b",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822146,
+              "ppid": 822119,
+              "logical_parent_pid": 822119,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822119,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "c",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 3,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822150
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822153
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822158,
+            "ppid": 822119,
+            "logical_parent_pid": 822119,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822119,
+            "module_state": "parent-mutated",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": true
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822119,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822132,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822119,
+              "state": "R",
+              "role": "controller-or-worker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 324.29696299368516,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "owner_pid": 822163,
+          "manager_identity": {
+            "pid": 822166,
+            "ppid": 822165
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822172,
+              "ppid": 822165,
+              "logical_parent_pid": 822163,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822165,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822176,
+              "ppid": 822165,
+              "logical_parent_pid": 822163,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822165,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822180,
+              "ppid": 822165,
+              "logical_parent_pid": 822163,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822165,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822184
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822185
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822187,
+            "ppid": 822165,
+            "logical_parent_pid": 822163,
+            "os_direct_parent": false,
+            "parent_predicate": false,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822165,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822163,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822164,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822165,
+              "state": "S",
+              "role": "forkserver"
+            },
+            {
+              "pid": 822166,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822163,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822164,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822165,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 628.3681930071907,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "owner_pid": 822273,
+          "manager_identity": {
+            "pid": 822280,
+            "ppid": 822278
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822286,
+              "ppid": 822278,
+              "logical_parent_pid": 822273,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822278,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822290,
+              "ppid": 822278,
+              "logical_parent_pid": 822273,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822278,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822294,
+              "ppid": 822278,
+              "logical_parent_pid": 822273,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822278,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822298
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822299
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822301,
+            "ppid": 822278,
+            "logical_parent_pid": 822273,
+            "os_direct_parent": false,
+            "parent_predicate": false,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822278,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822273,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822277,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822278,
+              "state": "S",
+              "role": "forkserver"
+            },
+            {
+              "pid": 822280,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822273,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822277,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822278,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 629.2705189989647,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "owner_pid": 822306,
+          "manager_identity": {
+            "pid": 822308,
+            "ppid": 822306
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822314,
+              "ppid": 822306,
+              "logical_parent_pid": 822306,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822314,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822316,
+              "ppid": 822306,
+              "logical_parent_pid": 822306,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822316,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822318,
+              "ppid": 822306,
+              "logical_parent_pid": 822306,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822318,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822320
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822321
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822328,
+            "ppid": 822306,
+            "logical_parent_pid": 822306,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822328,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822306,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822307,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822308,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822306,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822307,
+              "state": "S",
+              "role": "resource_tracker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 2419.8052200081293,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "owner_pid": 822333,
+          "manager_identity": {
+            "pid": 822355,
+            "ppid": 822333
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822362,
+              "ppid": 822333,
+              "logical_parent_pid": 822333,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822362,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822365,
+              "ppid": 822333,
+              "logical_parent_pid": 822333,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822365,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822378,
+              "ppid": 822333,
+              "logical_parent_pid": 822333,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822378,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822387
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822388
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822394,
+            "ppid": 822333,
+            "logical_parent_pid": 822333,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822394,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822333,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822354,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822355,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822333,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822354,
+              "state": "S",
+              "role": "resource_tracker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 2515.7646510051563,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "timeout": {
+      "result": null,
+      "elapsed_ms": 303.81979899539147,
+      "timed_out": true,
+      "process_reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": true
+    }
+  },
+  "b1": {
+    "startup": [
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 81.25954000570346,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.81818499439396,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.52510799560696,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 66.91914300608914,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 68.2907729933504,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 69.205231993692,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.69858401094098,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "contexts": [
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "owner_pid": 822406,
+          "manager_identity": {
+            "pid": 822407,
+            "ppid": 822406
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822413,
+              "ppid": 822406,
+              "logical_parent_pid": 822406,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822406,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "a",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822417,
+              "ppid": 822406,
+              "logical_parent_pid": 822406,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822406,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "b",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822421,
+              "ppid": 822406,
+              "logical_parent_pid": 822406,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822406,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "c",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 3,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822425
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822428
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822433,
+            "ppid": 822406,
+            "logical_parent_pid": 822406,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822406,
+            "module_state": "parent-mutated",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": true
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822406,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822407,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822406,
+              "state": "R",
+              "role": "controller-or-worker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 314.00259700603783,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "owner_pid": 822438,
+          "manager_identity": {
+            "pid": 822439,
+            "ppid": 822438
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822445,
+              "ppid": 822438,
+              "logical_parent_pid": 822438,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822438,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "a",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822449,
+              "ppid": 822438,
+              "logical_parent_pid": 822438,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822438,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "b",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822453,
+              "ppid": 822438,
+              "logical_parent_pid": 822438,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822438,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "c",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 3,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822457
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822460
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822465,
+            "ppid": 822438,
+            "logical_parent_pid": 822438,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822438,
+            "module_state": "parent-mutated",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": true
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822438,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822439,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822438,
+              "state": "R",
+              "role": "controller-or-worker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 316.515923012048,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "owner_pid": 822471,
+          "manager_identity": {
+            "pid": 822478,
+            "ppid": 822477
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822484,
+              "ppid": 822477,
+              "logical_parent_pid": 822471,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822477,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822488,
+              "ppid": 822477,
+              "logical_parent_pid": 822471,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822477,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822493,
+              "ppid": 822477,
+              "logical_parent_pid": 822471,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822477,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822497
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822498
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822500,
+            "ppid": 822477,
+            "logical_parent_pid": 822471,
+            "os_direct_parent": false,
+            "parent_predicate": false,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822477,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822471,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822476,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822477,
+              "state": "S",
+              "role": "forkserver"
+            },
+            {
+              "pid": 822478,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822471,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822476,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822477,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 626.8113279948011,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "owner_pid": 822505,
+          "manager_identity": {
+            "pid": 822508,
+            "ppid": 822507
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822514,
+              "ppid": 822507,
+              "logical_parent_pid": 822505,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822507,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822518,
+              "ppid": 822507,
+              "logical_parent_pid": 822505,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822507,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822522,
+              "ppid": 822507,
+              "logical_parent_pid": 822505,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822507,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822526
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822527
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822529,
+            "ppid": 822507,
+            "logical_parent_pid": 822505,
+            "os_direct_parent": false,
+            "parent_predicate": false,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822507,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822505,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822506,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822507,
+              "state": "S",
+              "role": "forkserver"
+            },
+            {
+              "pid": 822508,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822505,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822506,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822507,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 622.5259019993246,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "owner_pid": 822534,
+          "manager_identity": {
+            "pid": 822536,
+            "ppid": 822534
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822542,
+              "ppid": 822534,
+              "logical_parent_pid": 822534,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822542,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822555,
+              "ppid": 822534,
+              "logical_parent_pid": 822534,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822555,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822557,
+              "ppid": 822534,
+              "logical_parent_pid": 822534,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822557,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822559
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822560
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822579,
+            "ppid": 822534,
+            "logical_parent_pid": 822534,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822579,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822534,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822535,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822536,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822534,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822535,
+              "state": "S",
+              "role": "resource_tracker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 2438.5521130025154,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "owner_pid": 822591,
+          "manager_identity": {
+            "pid": 822593,
+            "ppid": 822591
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822599,
+              "ppid": 822591,
+              "logical_parent_pid": 822591,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822599,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822601,
+              "ppid": 822591,
+              "logical_parent_pid": 822591,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822601,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822605,
+              "ppid": 822591,
+              "logical_parent_pid": 822591,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822605,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822607
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822612
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822615,
+            "ppid": 822591,
+            "logical_parent_pid": 822591,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822615,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822591,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822592,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822593,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822591,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822592,
+              "state": "S",
+              "role": "resource_tracker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 2420.911410008557,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "timeout": {
+      "result": null,
+      "elapsed_ms": 303.5493140050676,
+      "timed_out": true,
+      "process_reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": true
+    }
+  },
+  "c": {
+    "startup": [
+      {
+        "result": {
+          "version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 91.27622400410473,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 74.6438189962646,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 75.53291200019885,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 74.78884799638763,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 78.3038280060282,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 76.02368699735962,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "exit": "normal"
+        },
+        "elapsed_ms": 75.81985899014398,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "contexts": [
+      {
+        "result": {
+          "python": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "available_methods": [
+            "forkserver",
+            "fork",
+            "spawn"
+          ],
+          "default_method": "forkserver",
+          "tested_method": "fork",
+          "owner_pid": 822686,
+          "manager_identity": {
+            "pid": 822687,
+            "ppid": 822686
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822693,
+              "ppid": 822686,
+              "logical_parent_pid": 822686,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822686,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "a",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822697,
+              "ppid": 822686,
+              "logical_parent_pid": 822686,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822686,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "b",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822701,
+              "ppid": 822686,
+              "logical_parent_pid": 822686,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822686,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "c",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 3,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822705
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822708
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822713,
+            "ppid": 822686,
+            "logical_parent_pid": 822686,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822686,
+            "module_state": "parent-mutated",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": true
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822686,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822687,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822686,
+              "state": "R",
+              "role": "controller-or-worker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 418.6353960103588,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "available_methods": [
+            "forkserver",
+            "fork",
+            "spawn"
+          ],
+          "default_method": "forkserver",
+          "tested_method": "fork",
+          "owner_pid": 822718,
+          "manager_identity": {
+            "pid": 822799,
+            "ppid": 822718
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822805,
+              "ppid": 822718,
+              "logical_parent_pid": 822718,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822718,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "a",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822809,
+              "ppid": 822718,
+              "logical_parent_pid": 822718,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822718,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "b",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822813,
+              "ppid": 822718,
+              "logical_parent_pid": 822718,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822718,
+              "module_state": "parent-mutated",
+              "parent_descriptor_inherited": true,
+              "descriptor_read": "c",
+              "inherited_usr1_callable": true,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 3,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822817
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822820
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822825,
+            "ppid": 822718,
+            "logical_parent_pid": 822718,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822718,
+            "module_state": "parent-mutated",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": true
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822718,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822799,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822718,
+              "state": "R",
+              "role": "controller-or-worker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 413.6320610123221,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "available_methods": [
+            "forkserver",
+            "fork",
+            "spawn"
+          ],
+          "default_method": "forkserver",
+          "tested_method": "forkserver",
+          "owner_pid": 822833,
+          "manager_identity": {
+            "pid": 822865,
+            "ppid": 822844
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822871,
+              "ppid": 822844,
+              "logical_parent_pid": 822833,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822844,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822875,
+              "ppid": 822844,
+              "logical_parent_pid": 822833,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822844,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822879,
+              "ppid": 822844,
+              "logical_parent_pid": 822833,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822844,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822883
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822884
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822886,
+            "ppid": 822844,
+            "logical_parent_pid": 822833,
+            "os_direct_parent": false,
+            "parent_predicate": false,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822844,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822833,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822843,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822844,
+              "state": "S",
+              "role": "forkserver"
+            },
+            {
+              "pid": 822865,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822833,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822843,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822844,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 812.5160229974426,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "available_methods": [
+            "forkserver",
+            "fork",
+            "spawn"
+          ],
+          "default_method": "forkserver",
+          "tested_method": "forkserver",
+          "owner_pid": 822891,
+          "manager_identity": {
+            "pid": 822894,
+            "ppid": 822893
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822900,
+              "ppid": 822893,
+              "logical_parent_pid": 822891,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822893,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822904,
+              "ppid": 822893,
+              "logical_parent_pid": 822891,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822893,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822908,
+              "ppid": 822893,
+              "logical_parent_pid": 822891,
+              "os_direct_parent": false,
+              "parent_predicate": false,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822893,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822912
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822913
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822915,
+            "ppid": 822893,
+            "logical_parent_pid": 822891,
+            "os_direct_parent": false,
+            "parent_predicate": false,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822893,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822891,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822892,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822893,
+              "state": "S",
+              "role": "forkserver"
+            },
+            {
+              "pid": 822894,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822891,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822892,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822893,
+              "state": "S",
+              "role": "forkserver"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 797.9323839972494,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "available_methods": [
+            "forkserver",
+            "fork",
+            "spawn"
+          ],
+          "default_method": "forkserver",
+          "tested_method": "spawn",
+          "owner_pid": 822920,
+          "manager_identity": {
+            "pid": 822922,
+            "ppid": 822920
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822933,
+              "ppid": 822920,
+              "logical_parent_pid": 822920,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822933,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822938,
+              "ppid": 822920,
+              "logical_parent_pid": 822920,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822938,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822940,
+              "ppid": 822920,
+              "logical_parent_pid": 822920,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822940,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822942
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822943
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 822956,
+            "ppid": 822920,
+            "logical_parent_pid": 822920,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 822956,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822920,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822921,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822922,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822920,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822921,
+              "state": "S",
+              "role": "resource_tracker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 3057.680034005898,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+          "available_methods": [
+            "forkserver",
+            "fork",
+            "spawn"
+          ],
+          "default_method": "forkserver",
+          "tested_method": "spawn",
+          "owner_pid": 822959,
+          "manager_identity": {
+            "pid": 822964,
+            "ppid": 822959
+          },
+          "manager_exitcode": 0,
+          "replacements": [
+            {
+              "pid": 822970,
+              "ppid": 822959,
+              "logical_parent_pid": 822959,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 12,
+              "import_pid": 822970,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822991,
+              "ppid": 822959,
+              "logical_parent_pid": 822959,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 17,
+              "import_pid": 822991,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            },
+            {
+              "pid": 822994,
+              "ppid": 822959,
+              "logical_parent_pid": 822959,
+              "os_direct_parent": true,
+              "parent_predicate": true,
+              "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+              "value": 22,
+              "import_pid": 822994,
+              "module_state": "import-time",
+              "parent_descriptor_inherited": false,
+              "descriptor_read": null,
+              "inherited_usr1_callable": false,
+              "exitcode": 0,
+              "reaped": true
+            }
+          ],
+          "descriptor_parent_offset": 0,
+          "signal_runs": [
+            {
+              "signal": "SIGUSR1",
+              "exitcode": 0,
+              "response": {
+                "signal": 10,
+                "pid": 822996
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGTERM",
+              "exitcode": 0,
+              "response": {
+                "signal": 15,
+                "pid": 822997
+              },
+              "reaped": true
+            },
+            {
+              "signal": "SIGKILL",
+              "exitcode": -9,
+              "response": null,
+              "reaped": true
+            }
+          ],
+          "replacement_after_sigkill": {
+            "pid": 823003,
+            "ppid": 822959,
+            "logical_parent_pid": 822959,
+            "os_direct_parent": true,
+            "parent_predicate": true,
+            "predicate_sha256": "3bdb2df045e5806d3921341c7b3ae76cb7a79925835f45b8a00b0e29917a300e",
+            "value": 27,
+            "import_pid": 823003,
+            "module_state": "import-time",
+            "parent_descriptor_inherited": false,
+            "descriptor_read": null,
+            "inherited_usr1_callable": false
+          },
+          "helpers_before_shutdown": [
+            {
+              "pid": 822959,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822963,
+              "state": "S",
+              "role": "resource_tracker"
+            },
+            {
+              "pid": 822964,
+              "state": "S",
+              "role": "controller-or-worker"
+            }
+          ],
+          "helpers_after_manager_shutdown": [
+            {
+              "pid": 822959,
+              "state": "R",
+              "role": "controller-or-worker"
+            },
+            {
+              "pid": 822963,
+              "state": "S",
+              "role": "resource_tracker"
+            }
+          ],
+          "default_unchanged": true,
+          "qualification": "Synthetic resources and selected predicate AST only; no WAMF lifecycle/native thread-fork test"
+        },
+        "elapsed_ms": 3079.711086000316,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "timeout": {
+      "result": null,
+      "elapsed_ms": 303.43257400090806,
+      "timed_out": true,
+      "process_reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": true
+    }
+  }
+}

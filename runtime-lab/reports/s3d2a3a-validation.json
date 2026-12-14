@@ -1,0 +1,72 @@
+{
+  "protected_hashes_match": true,
+  "protected_counts": {
+    "dev_source": 299,
+    "dev_environment": 5629,
+    "mediamtx_component": 20,
+    "earlier_local_files": 18774,
+    "earlier_reviewable_evidence": 37,
+    "source_videos": 5
+  },
+  "frozen_environment_file_membership_unchanged": [
+    ".runtime-lab/venvs/baseline-py312",
+    ".runtime-lab/venvs/candidate-a-py312",
+    ".runtime-lab/python/cpython-3.13.18-linux-x86_64-gnu",
+    ".runtime-lab/python/cpython-3.14.11-linux-x86_64-gnu"
+  ],
+  "dependency_versions_equal_candidate_a": true,
+  "wheel_artifact_changes": [
+    "PyYAML",
+    "ai-edge-litert",
+    "aiohttp",
+    "cffi",
+    "charset-normalizer",
+    "frozenlist",
+    "MarkupSafe",
+    "ml_dtypes",
+    "multidict",
+    "numpy",
+    "pillow",
+    "propcache",
+    "pycares",
+    "yarl"
+  ],
+  "native_imports_passed": 16,
+  "pip_check": "No broken requirements found.",
+  "controller_tests_passed": 2,
+  "ruff_version": "0.17.3",
+  "ruff_scope": "F checks",
+  "measured_invocations_per_environment": 675,
+  "independent_runs_per_environment": 3,
+  "exact_corpus_fixture_count": 15,
+  "numerical_primary_equal_except_python_version": true,
+  "q1_deferred": true,
+  "source_sha256": {
+    "runtime-lab/stage3a_prepare.py": "4c61a744e7dc4c90a5225b5c965b2b46f868addf39499e56b5ce507b4ccb2516",
+    "runtime-lab/runtime_probes.py": "06dabd5a5a907223840cc35ac37dcbb9cf8e08c97d6d165284c7597a29b7da84",
+    "inference-lab/cpu_baseline.py": "7d7d6be6b4cf615a7d34d9df6de410d226d35e1b167ebdf9a310a34d529487e2",
+    "inference-lab/compare_candidate_b.py": "78fc98cc5a87008274aec84de6b9228d3698c5a0a3f8db3354791884a7cb71d4",
+    "inference-lab/compare_numerical_b.py": "839079454543228e912061c0d3d3fb48efa63ac0cc1e879bfc792c6365a88a4d"
+  },
+  "services": {
+    "wamf.service": {
+      "state": "active",
+      "pid": 878,
+      "start_time": "2026-12-10 17:26:22 GMT",
+      "unchanged": true
+    },
+    "mediamtx.service": {
+      "state": "inactive",
+      "pid": 0,
+      "unchanged": true
+    }
+  },
+  "feeds": {
+    "birdtest": {
+      "state": "stopped"
+    },
+    "birdtest2": {
+      "state": "stopped"
+    }
+  }
+}

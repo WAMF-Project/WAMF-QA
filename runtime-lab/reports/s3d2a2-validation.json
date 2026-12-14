@@ -1,0 +1,55 @@
+{
+  "protected_hashes_match": true,
+  "protected_counts": {
+    "dev_source": 299,
+    "dev_environment": 5629,
+    "mediamtx_component": 20,
+    "qa_baseline": 4541,
+    "qa_preserved_evidence": 26,
+    "media": 5
+  },
+  "source_sha256": {
+    "runtime-lab/stage2_prepare.py": "de743c91cb548f17a66a6a16bf8083e5d9dffb344a2e3285002187fb3c9eb4cd",
+    "inference-lab/cpu_baseline.py": "456edfd606e8a8b5d8381c04069221d88184575192edb2ccd76df1a3caf188bd",
+    "inference-lab/numerical_regressions.py": "ce56b1e65427c1f5da20423e9a16af87744e69a3e61bd524167b3dd680e4c3ea",
+    "inference-lab/local_corpus.py": "d0fe14909ed4eb394507fcc46df17eadcaddec60247b7f95156d3bae8a8d7db3",
+    "inference-lab/compare_candidate_a.py": "67882a876cf1b62fce6d81449200ce99685a6266d6168fa25d90e406c06bda1a",
+    "inference-lab/compare_numerical.py": "a3038b5efb8f3aed8abcdcc8cf1323ab2f17847b0f959400a4052360aca7f4ee"
+  },
+  "installed_diff": {
+    "numpy": [
+      "1.26.4",
+      "2.5.5"
+    ]
+  },
+  "native_imports_passed": 16,
+  "pip_check": "No broken requirements found.",
+  "controller_tests_passed": 2,
+  "ruff_version": "0.17.3",
+  "ruff_checks": "F: passed",
+  "exact_fixture_comparisons": 90,
+  "measured_invocations_per_environment": 675,
+  "synthetic_baseline_preserved": true,
+  "positive_corpus_image_hashes_verified": 9,
+  "feeds": {
+    "birdtest": {
+      "state": "stopped"
+    },
+    "birdtest2": {
+      "state": "stopped"
+    }
+  },
+  "services": {
+    "wamf.service": {
+      "state": "active",
+      "pid": 878,
+      "start_time": "2026-12-10 17:26:22 GMT",
+      "unchanged": true
+    },
+    "mediamtx.service": {
+      "state": "inactive",
+      "pid": 0,
+      "unchanged": true
+    }
+  }
+}

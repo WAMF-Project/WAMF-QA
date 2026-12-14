@@ -1,0 +1,15 @@
+{
+  "tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+  "version": "2.10.1",
+  "checked_utc": "2026-12-11T18:40:47.691871+00:00",
+  "source": "PyPI advisory service",
+  "installed_distributions": 39,
+  "advisories": 0,
+  "skipped": 0,
+  "exact_inventory_coverage": true,
+  "limitations": [
+    "Published Python-package advisories only",
+    "Interpreter and OS/native libraries not audited",
+    "Unknown vulnerabilities not detected"
+  ]
+}

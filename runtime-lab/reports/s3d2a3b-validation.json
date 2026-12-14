@@ -1,0 +1,168 @@
+{
+  "protected_hashes_match": true,
+  "protected_counts": {
+    "dev_source": 299,
+    "dev_environment": 5629,
+    "mediamtx_component": 20,
+    "earlier_local_files": 23708,
+    "earlier_reviewable_evidence": 53,
+    "source_videos": 5
+  },
+  "frozen_file_membership_unchanged": [
+    "venvs/baseline-py312",
+    "venvs/candidate-a-py312",
+    "venvs/candidate-b-py313",
+    "python/cpython-3.13.18-linux-x86_64-gnu",
+    "python/cpython-3.14.11-linux-x86_64-gnu"
+  ],
+  "services_unchanged": true,
+  "feeds_stopped": true,
+  "preexisting_dev_status": "M AGENTS.md",
+  "yaml_gate": {
+    "semantic_equal": true,
+    "all_expectations_passed": true,
+    "cases": 41,
+    "dump_bytes_equal": true,
+    "compared_fields": [
+      "cases",
+      "source_function_sha256",
+      "compiled_extension",
+      "all_expectations_passed"
+    ],
+    "changes": {
+      "PyYAML": [
+        "6.0.2",
+        "6.0.4"
+      ]
+    }
+  },
+  "yaml_c_equals_b1": true,
+  "candidate_inventory_versions_equal": true,
+  "native_imports_passed_per_environment": 16,
+  "paired_measured_invocations_per_environment": 675,
+  "inference_all_exact": true,
+  "numerical": {
+    "b1": {
+      "exact_fields_except_python": {
+        "numpy": true,
+        "function_sha256": true,
+        "arithmetic_cases": true,
+        "metadata": true,
+        "thresholds": true,
+        "assertions": true
+      },
+      "all_equal": true,
+      "arithmetic_cases": 108,
+      "codes_per_case": 256,
+      "metadata_cases": 18,
+      "threshold_probes": 24,
+      "q1": "Open; previous NumPy 2 differences and validation concerns unchanged"
+    },
+    "c": {
+      "exact_fields_except_python": {
+        "numpy": true,
+        "function_sha256": true,
+        "arithmetic_cases": true,
+        "metadata": true,
+        "thresholds": true,
+        "assertions": true
+      },
+      "all_equal": true,
+      "arithmetic_cases": 108,
+      "codes_per_case": 256,
+      "metadata_cases": 18,
+      "threshold_probes": 24,
+      "q1": "Open; previous NumPy 2 differences and validation concerns unchanged"
+    }
+  },
+  "runtime": {
+    "b": {
+      "default": "fork",
+      "context_runs": 6,
+      "startup_ms": {
+        "median": 67.90775900299195,
+        "p95": 68.55685600021388,
+        "samples": 7
+      },
+      "all_groups_empty": true,
+      "timeout_reaped": true
+    },
+    "b1": {
+      "default": "fork",
+      "context_runs": 6,
+      "startup_ms": {
+        "median": 67.81818499439396,
+        "p95": 81.25954000570346,
+        "samples": 7
+      },
+      "all_groups_empty": true,
+      "timeout_reaped": true
+    },
+    "c": {
+      "default": "forkserver",
+      "context_runs": 6,
+      "startup_ms": {
+        "median": 75.81985899014398,
+        "p95": 91.27622400410473,
+        "samples": 7
+      },
+      "all_groups_empty": true,
+      "timeout_reaped": true
+    }
+  },
+  "security": {
+    "b1": {
+      "tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+      "resolved_tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+      "version": "pip-audit 2.10.1",
+      "checked_utc": "2026-12-11T19:11:24.323766+00:00",
+      "returncode": 0,
+      "inventory_count": 39,
+      "covered_count": 39,
+      "exact_inventory_coverage": true,
+      "skipped": [],
+      "advisories": []
+    },
+    "c": {
+      "tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+      "resolved_tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+      "version": "pip-audit 2.10.1",
+      "checked_utc": "2026-12-11T19:11:24.877887+00:00",
+      "returncode": 0,
+      "inventory_count": 39,
+      "covered_count": 39,
+      "exact_inventory_coverage": true,
+      "skipped": [],
+      "advisories": []
+    },
+    "limitations": [
+      "Published Python-package advisories only",
+      "Interpreter/OS/bundled native libraries not audited",
+      "Unknown vulnerabilities not detected"
+    ]
+  },
+  "q1_open": true,
+  "package_security_scope": "Known package advisories only; see security summary limitations",
+  "source_sha256": {
+    "runtime-lab/stage3b_prepare.py": "d045d4d5083c20166b003c9a23a163f4ce5761ff48d082630be02d7fc705b073",
+    "runtime-lab/yaml_regressions.py": "f5dc7aa3cb4bf8d3f07c34a4891c009763a25985d6f95289127ef6f50745533c",
+    "runtime-lab/compare_yaml.py": "7c174609999e2365d6496b775cd0b63c85628cc180069380e628c84484c4fdd4",
+    "runtime-lab/runtime_stage3b.py": "f8f41c7435c543d9e06c6ce98bd2b7c94093660a3630fac8c2fc52f12a6d5688",
+    "runtime-lab/audit_stage3b.py": "9dde240442ebf0066e351cecfc7f8bb253ca1d9a44c925fea381dc83d5d2c683",
+    "runtime-lab/summarize_stage3b.py": "5ed93bee49125d0e14b1eebae42f8a7b0462e6e2e9f7a815970f4e5dc4dab7bd",
+    "inference-lab/compare_stage3b.py": "274c404625a78fee4c71e81282228eec72ba6bd2c8cdaeab0b432fee2ee9016e",
+    "inference-lab/compare_numerical_stage3b.py": "ed791059d7017155b3c0fe81739de45bca3c4c6fc200d9dfd41d3e879213a8b4",
+    "inference-lab/cpu_baseline.py": "a5a0546b3144f7d4256c4cab2b99dd121b5a27a5b31f4894c3ba06ab5034efe3"
+  },
+  "cpu_harness_only_change": "Added 3.14.11 to existing interpreter-version CLI choices",
+  "git_exclusions_verified": true,
+  "final_checks": {
+    "ast_parsed_sources": 9,
+    "whitespace_files_checked": 12,
+    "git_scope_correct": true,
+    "local_binary_exclusion_verified": true,
+    "ruff_version": "0.17.3",
+    "ruff_checks": "F",
+    "controller_unit_checks_passed": 2
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "b1": {
+    "tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+    "resolved_tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+    "version": "pip-audit 2.10.1",
+    "checked_utc": "2026-12-11T19:11:24.323766+00:00",
+    "returncode": 0,
+    "inventory_count": 39,
+    "covered_count": 39,
+    "exact_inventory_coverage": true,
+    "skipped": [],
+    "advisories": []
+  },
+  "c": {
+    "tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+    "resolved_tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+    "version": "pip-audit 2.10.1",
+    "checked_utc": "2026-12-11T19:11:24.877887+00:00",
+    "returncode": 0,
+    "inventory_count": 39,
+    "covered_count": 39,
+    "exact_inventory_coverage": true,
+    "skipped": [],
+    "advisories": []
+  },
+  "limitations": [
+    "Published Python-package advisories only",
+    "Interpreter/OS/bundled native libraries not audited",
+    "Unknown vulnerabilities not detected"
+  ]
+}

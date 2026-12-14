@@ -1,0 +1,403 @@
+{
+  "artifacts": {
+    "files": {
+      "float-identity.tflite": {
+        "sha256": "a52434af2adacfac7fa34d95e1af1b4800f387f7f16003f4b8c9fa633660939c",
+        "size": 288
+      },
+      "empty.tflite": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      "truncated8.tflite": {
+        "sha256": "0d8e4c3d70ade9c0335427f17bce3becce439ff5020318827e2bce47158172a8",
+        "size": 8
+      },
+      "truncated1024.tflite": {
+        "sha256": "3194dfc12677ef853a856a4cb900c15b93f0ce16a9345b2f34c8e28c356e7c1c",
+        "size": 1024
+      },
+      "invalid.tflite": {
+        "sha256": "65ccab691fcb8ad79f5dc8a3aa8e6fd4ae5ce05479808ec454b5c233830ae071",
+        "size": 19
+      }
+    },
+    "warnings": []
+  },
+  "c": {
+    "missing": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "Could not open '/home/ian/WAMF-QA/WAMF-QA/.runtime-lab/evidence/s3d2a4/invalid-models/missing.tflite'.The model allocation is null/empty",
+        "warnings": []
+      }
+    },
+    "empty": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "mmap of size 0 requested.The model allocation is null/empty",
+        "warnings": []
+      }
+    },
+    "truncated8": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "The model is not a valid Flatbuffer buffer",
+        "warnings": []
+      }
+    },
+    "truncated1024": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "The model is not a valid Flatbuffer buffer",
+        "warnings": []
+      }
+    },
+    "invalid": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "The model is not a valid Flatbuffer buffer",
+        "warnings": []
+      }
+    },
+    "float-identity": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "native_identity_output": [
+          [
+            0.25
+          ]
+        ],
+        "exception": "ModelValidationError",
+        "message": "input_contract",
+        "source_sha256": {
+          "ModelValidationError": "3d7ef06af0bd7900a8462c5c5f950fd929c2cc4aeda688bc1b2d3654afb6eade",
+          "_quantization": "e1dc6e46eba08e23bb7c51d2d3ba026771a88f17ba1575e4866eed6d798d8f6f",
+          "_managed_tensors": "cbae34add6c85c5676941d999dd9d220be41541fc703621f147856861d71ca09"
+        },
+        "warnings": []
+      }
+    },
+    "no-model": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "`model_path` or `model_content` must be specified.",
+        "warnings": []
+      }
+    },
+    "both-model-sources": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "Can't both provide `model_path` and `model_content`",
+        "warnings": []
+      }
+    },
+    "threads-zero": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "num_threads should >= 1",
+        "warnings": []
+      }
+    },
+    "threads-negative": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "num_threads should >= 1",
+        "warnings": []
+      }
+    },
+    "threads-string": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "type of num_threads should be int",
+        "warnings": []
+      }
+    },
+    "threads-float": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "type of num_threads should be int",
+        "warnings": []
+      }
+    },
+    "threads-bool": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": null,
+        "accepted": true,
+        "warnings": []
+      }
+    },
+    "unknown-keyword": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "TypeError",
+        "message": "Interpreter.__init__() got an unexpected keyword argument 'unsupported_argument'",
+        "warnings": []
+      }
+    },
+    "timeout": {
+      "exitcode": -9,
+      "timed_out": true,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": true,
+      "result": null
+    }
+  },
+  "d": {
+    "missing": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "Could not open '/home/ian/WAMF-QA/WAMF-QA/.runtime-lab/evidence/s3d2a4/invalid-models/missing.tflite'.The model allocation is null/empty",
+        "warnings": []
+      }
+    },
+    "empty": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "mmap of size 0 requested.The model allocation is null/empty",
+        "warnings": []
+      }
+    },
+    "truncated8": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "The model is not a valid Flatbuffer buffer",
+        "warnings": []
+      }
+    },
+    "truncated1024": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "The model is not a valid Flatbuffer buffer",
+        "warnings": []
+      }
+    },
+    "invalid": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "The model is not a valid Flatbuffer buffer",
+        "warnings": []
+      }
+    },
+    "float-identity": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "native_identity_output": [
+          [
+            0.25
+          ]
+        ],
+        "exception": "ModelValidationError",
+        "message": "input_contract",
+        "source_sha256": {
+          "ModelValidationError": "3d7ef06af0bd7900a8462c5c5f950fd929c2cc4aeda688bc1b2d3654afb6eade",
+          "_quantization": "e1dc6e46eba08e23bb7c51d2d3ba026771a88f17ba1575e4866eed6d798d8f6f",
+          "_managed_tensors": "cbae34add6c85c5676941d999dd9d220be41541fc703621f147856861d71ca09"
+        },
+        "warnings": []
+      }
+    },
+    "no-model": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "`model_path` or `model_content` must be specified.",
+        "warnings": []
+      }
+    },
+    "both-model-sources": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "Can't both provide `model_path` and `model_content`",
+        "warnings": []
+      }
+    },
+    "threads-zero": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "num_threads should >= 1",
+        "warnings": []
+      }
+    },
+    "threads-negative": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "num_threads should >= 1",
+        "warnings": []
+      }
+    },
+    "threads-string": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "type of num_threads should be int",
+        "warnings": []
+      }
+    },
+    "threads-float": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "ValueError",
+        "message": "type of num_threads should be int",
+        "warnings": []
+      }
+    },
+    "threads-bool": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": null,
+        "accepted": true,
+        "warnings": []
+      }
+    },
+    "unknown-keyword": {
+      "exitcode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false,
+      "result": {
+        "exception": "TypeError",
+        "message": "Interpreter.__init__() got an unexpected keyword argument 'unsupported_argument'",
+        "warnings": []
+      }
+    },
+    "timeout": {
+      "exitcode": -9,
+      "timed_out": true,
+      "reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": true,
+      "result": null
+    }
+  }
+}

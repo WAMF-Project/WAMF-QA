@@ -1,0 +1,51 @@
+{
+  "protected_source_and_environment_hashes_match": true,
+  "tracked_dev_files": 299,
+  "dev_environment_files": 5629,
+  "mediamtx_component_files": 20,
+  "baseline_runtime_pins": 38,
+  "installed_with_pip": 39,
+  "dependency_check": "No broken requirements found.",
+  "native_import_checks": 16,
+  "controller_tests_passed": 2,
+  "fixtures": 6,
+  "invocations_per_fixture_per_run": 19,
+  "independent_runs": 2,
+  "non_timing_results_identical": true,
+  "source_snapshots": {
+    "production_manifest": {
+      "qa_sha256": "433e5ea811b09f6a1904d6885c15d8518c9c5f50e6ae90875eab6dd96f9c784d",
+      "dev_sha256": "433e5ea811b09f6a1904d6885c15d8518c9c5f50e6ae90875eab6dd96f9c784d"
+    },
+    "bootstrap_script": {
+      "qa_sha256": "2576ca40e4fcf4bee5afc990b0f49e312a7f4c9ac2e66dfd4a8dc78a1e0aeb9d",
+      "dev_sha256": "2576ca40e4fcf4bee5afc990b0f49e312a7f4c9ac2e66dfd4a8dc78a1e0aeb9d"
+    },
+    "tooling_constraints": {
+      "qa_sha256": "0bec0d3939ed6259c380cc884e784aa0ac4d4d4305a495a2b8867e35cf1e2ac3",
+      "dev_sha256": "0bec0d3939ed6259c380cc884e784aa0ac4d4d4305a495a2b8867e35cf1e2ac3"
+    }
+  },
+  "feed_status": {
+    "birdtest": {
+      "state": "stopped"
+    },
+    "birdtest2": {
+      "state": "stopped"
+    }
+  },
+  "services": {
+    "wamf.service": {
+      "before_pid": 878,
+      "after_pid": 878,
+      "state": "active",
+      "start_time_unchanged": "2026-12-10 17:26:22 GMT"
+    },
+    "mediamtx.service": {
+      "before_pid": 0,
+      "after_pid": 0,
+      "state": "inactive"
+    }
+  },
+  "scope": "No application execution, candidate dependencies, OpenVINO, Coral, CUDA, service actions, commits or pushes."
+}

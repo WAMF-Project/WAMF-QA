@@ -1,0 +1,18 @@
+{
+  "tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+  "version": "2.10.1",
+  "source": "PyPI advisory service",
+  "checked_utc": "2026-12-11T18:22:59.691391+00:00",
+  "installed_distributions": 39,
+  "advisories": 0,
+  "skipped": 0,
+  "inventory_exact_match": true,
+  "pip_wheel_sha256": "fd7f4dfa8190e014013b9f08f3e973f4e4c26ffd179a204895533a7254813a70",
+  "pip_installed_files_matching": 452,
+  "limitations": [
+    "Known published Python-package advisories only",
+    "No OS/native-library SBOM audit",
+    "No unknown-vulnerability detection",
+    "--no-deps used with complete installed closure; no resolver or package installation by audit"
+  ]
+}

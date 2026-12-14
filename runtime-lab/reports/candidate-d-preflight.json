@@ -1,0 +1,139 @@
+{
+  "name": "ai-edge-litert",
+  "version": "2.4.1",
+  "requires_python": null,
+  "provides_extra": [
+    "npu-intel",
+    "npu-sdk",
+    "model-utils"
+  ],
+  "requirements": [
+    {
+      "requirement": "backports.strenum",
+      "name": "backports.strenum",
+      "active_without_extras": true,
+      "installed": "1.2.8",
+      "satisfied": true
+    },
+    {
+      "requirement": "flatbuffers",
+      "name": "flatbuffers",
+      "active_without_extras": true,
+      "installed": "25.12.19",
+      "satisfied": true
+    },
+    {
+      "requirement": "numpy>=1.23.2",
+      "name": "numpy",
+      "active_without_extras": true,
+      "installed": "2.5.5",
+      "satisfied": true
+    },
+    {
+      "requirement": "tqdm",
+      "name": "tqdm",
+      "active_without_extras": true,
+      "installed": "4.70.1",
+      "satisfied": true
+    },
+    {
+      "requirement": "typing-extensions",
+      "name": "typing-extensions",
+      "active_without_extras": true,
+      "installed": "4.16.0",
+      "satisfied": true
+    },
+    {
+      "requirement": "protobuf",
+      "name": "protobuf",
+      "active_without_extras": true,
+      "installed": "7.36.2",
+      "satisfied": true
+    },
+    {
+      "requirement": "ml_dtypes",
+      "name": "ml_dtypes",
+      "active_without_extras": true,
+      "installed": "0.5.4",
+      "satisfied": true
+    },
+    {
+      "requirement": "ai-edge-litert-sdk-intel-nightly; extra == \"npu-intel\"",
+      "name": "ai-edge-litert-sdk-intel-nightly",
+      "active_without_extras": false,
+      "installed": null,
+      "satisfied": true
+    },
+    {
+      "requirement": "ai-edge-litert-sdk-intel-nightly; extra == \"npu-sdk\"",
+      "name": "ai-edge-litert-sdk-intel-nightly",
+      "active_without_extras": false,
+      "installed": null,
+      "satisfied": true
+    },
+    {
+      "requirement": "ai-edge-litert-sdk-qualcomm~=0.2.0; (sys_platform != \"win32\" or platform_machine != \"ARM64\") and extra == \"npu-sdk\"",
+      "name": "ai-edge-litert-sdk-qualcomm",
+      "active_without_extras": false,
+      "installed": null,
+      "satisfied": true
+    },
+    {
+      "requirement": "ai-edge-litert-sdk-qualcomm>=2.4.0; (sys_platform == \"win32\" and platform_machine == \"ARM64\") and extra == \"npu-sdk\"",
+      "name": "ai-edge-litert-sdk-qualcomm",
+      "active_without_extras": false,
+      "installed": null,
+      "satisfied": true
+    },
+    {
+      "requirement": "ai-edge-litert-sdk-mediatek~=0.2.0; extra == \"npu-sdk\"",
+      "name": "ai-edge-litert-sdk-mediatek",
+      "active_without_extras": false,
+      "installed": null,
+      "satisfied": true
+    },
+    {
+      "requirement": "lark; extra == \"model-utils\"",
+      "name": "lark",
+      "active_without_extras": false,
+      "installed": null,
+      "satisfied": true
+    },
+    {
+      "requirement": "xdsl==0.28.0; extra == \"model-utils\"",
+      "name": "xdsl",
+      "active_without_extras": false,
+      "installed": null,
+      "satisfied": true
+    }
+  ],
+  "closure_valid": true,
+  "control_requires_dist": [
+    "backports.strenum",
+    "flatbuffers",
+    "numpy>=1.23.2",
+    "tqdm",
+    "typing-extensions",
+    "protobuf",
+    "ml_dtypes",
+    "ai-edge-litert-sdk-intel-nightly; extra == \"npu-intel\"",
+    "ai-edge-litert-sdk-intel-nightly; extra == \"npu-sdk\"",
+    "ai-edge-litert-sdk-qualcomm~=0.2.0; extra == \"npu-sdk\"",
+    "ai-edge-litert-sdk-mediatek~=0.2.0; extra == \"npu-sdk\"",
+    "lark; extra == \"model-utils\"",
+    "xdsl==0.28.0; extra == \"model-utils\""
+  ],
+  "wheel": {
+    "filename": "ai_edge_litert-2.4.1-cp314-cp314-manylinux_2_27_x86_64.whl",
+    "sha256": "19716ebfd236841370fd150039d1a4e704699ce415e87f3449c4c12627edd67c",
+    "url": "https://files.pythonhosted.org/packages/d1/ad/5b879afbca7b2999adb51ca4a18f68c0c9b2cef1425ae55bbcb91f5f48e9/ai_edge_litert-2.4.1-cp314-cp314-manylinux_2_27_x86_64.whl",
+    "size_bytes": 21128640
+  },
+  "project_urls": {
+    "Homepage": "https://developers.google.com/edge/litert"
+  },
+  "licence": null,
+  "wheel_licence_expression": null,
+  "optional_extras_enabled": false,
+  "installed_environment_created": false
+}

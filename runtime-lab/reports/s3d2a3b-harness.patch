@@ -1,0 +1,11 @@
+--- previous/cpu_baseline.py
++++ current/cpu_baseline.py
+@@ -215,7 +215,7 @@
+     parser.add_argument('--python', type=Path)
+     parser.add_argument('--output', type=Path)
+     parser.add_argument('--numpy-version', choices=['1.26.4', '2.5.5'], default='1.26.4')
+-    parser.add_argument('--python-version', choices=['3.12.3', '3.13.18'], default='3.12.3')
++    parser.add_argument('--python-version', choices=['3.12.3', '3.13.18', '3.14.11'], default='3.12.3')
+     parser.add_argument('--corpus', type=Path)
+     args = parser.parse_args()
+     if args.worker:

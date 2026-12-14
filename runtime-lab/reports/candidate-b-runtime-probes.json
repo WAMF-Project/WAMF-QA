@@ -1,0 +1,580 @@
+{
+  "candidate-a": {
+    "startup_shutdown": [
+      {
+        "result": {
+          "version": "3.12.3",
+          "exit": "normal"
+        },
+        "elapsed_ms": 17.90637099475134,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.12.3",
+          "exit": "normal"
+        },
+        "elapsed_ms": 18.03973400092218,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.12.3",
+          "exit": "normal"
+        },
+        "elapsed_ms": 18.14243099943269,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.12.3",
+          "exit": "normal"
+        },
+        "elapsed_ms": 18.047769990516827,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.12.3",
+          "exit": "normal"
+        },
+        "elapsed_ms": 18.16487399628386,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "native_imports": {
+      "result": {
+        "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+        "build": [
+          "main",
+          "Nov 25 2026 18:13:16"
+        ],
+        "compiler": "GCC 13.3.0",
+        "machine": "x86_64",
+        "libc": [
+          "glibc",
+          "2.39"
+        ],
+        "cache_tag": "cpython-312",
+        "gil_disabled": false,
+        "installed": {
+          "ai-edge-litert": "2.3.0",
+          "aiodns": "4.0.4",
+          "aiohappyeyeballs": "2.7.1",
+          "aiohttp": "3.14.5",
+          "aiosignal": "1.4.0",
+          "APScheduler": "3.11.3",
+          "attrs": "26.1.0",
+          "backports.strenum": "1.2.8",
+          "blinker": "1.9.0",
+          "certifi": "2026.10.23",
+          "cffi": "2.1.1",
+          "charset-normalizer": "3.5.1",
+          "click": "8.5.0",
+          "Flask": "3.1.3",
+          "flatbuffers": "25.12.19",
+          "frozenlist": "1.8.0",
+          "idna": "3.20",
+          "itsdangerous": "2.2.0",
+          "Jinja2": "3.1.6",
+          "MarkupSafe": "3.0.3",
+          "ml_dtypes": "0.5.4",
+          "multidict": "7.2.1",
+          "numpy": "2.5.5",
+          "paho-mqtt": "2.1.0",
+          "pillow": "13.0.0",
+          "pip": "26.2.2",
+          "propcache": "0.5.4",
+          "protobuf": "7.36.2",
+          "pycares": "5.2.1",
+          "pycparser": "3.12",
+          "PyYAML": "6.0.2",
+          "requests": "2.34.2",
+          "tqdm": "4.70.1",
+          "typing_extensions": "4.16.0",
+          "tzdata": "2026.5",
+          "tzlocal": "5.4.4",
+          "urllib3": "2.8.0",
+          "Werkzeug": "3.1.9",
+          "yarl": "1.25.1"
+        },
+        "native_imports": {
+          "numpy": "passed",
+          "PIL.Image": "passed",
+          "yaml._yaml": "passed",
+          "aiohttp._http_parser": "passed",
+          "cffi": "passed",
+          "_cffi_backend": "passed",
+          "pycares": "passed",
+          "markupsafe._speedups": "passed",
+          "ml_dtypes._ml_dtypes_ext": "passed",
+          "google._upb._message": "passed",
+          "frozenlist._frozenlist": "passed",
+          "multidict._multidict": "passed",
+          "propcache._helpers_c": "passed",
+          "yarl._quoting_c": "passed",
+          "charset_normalizer.md": "passed",
+          "ai_edge_litert.interpreter": "passed"
+        },
+        "wamf_modules_imported": []
+      },
+      "elapsed_ms": 333.16434601147193,
+      "timed_out": false,
+      "process_reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false
+    },
+    "context_runs": [
+      {
+        "result": {
+          "python": "3.12.3",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 65.14478000462987,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.12.3",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 64.91660501342267,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.12.3",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 176.50682100793347,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.12.3",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 175.50756000855472,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.12.3",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": false,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 148.45673499803524,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.12.3",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": false,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 145.98590700188652,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "timeout": {
+      "result": null,
+      "elapsed_ms": 302.4156229948858,
+      "timed_out": true,
+      "process_reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": true
+    }
+  },
+  "candidate-b": {
+    "startup_shutdown": [
+      {
+        "result": {
+          "version": "3.13.18",
+          "exit": "normal"
+        },
+        "elapsed_ms": 68.15921999805141,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18",
+          "exit": "normal"
+        },
+        "elapsed_ms": 68.03892200696282,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.9088939941721,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18",
+          "exit": "normal"
+        },
+        "elapsed_ms": 68.29233000462409,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "version": "3.13.18",
+          "exit": "normal"
+        },
+        "elapsed_ms": 67.98718200298026,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "native_imports": {
+      "result": {
+        "python": "3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]",
+        "build": [
+          "main",
+          "Dec  1 2026 15:54:21"
+        ],
+        "compiler": "Clang 23.1.3 ",
+        "machine": "x86_64",
+        "libc": [
+          "glibc",
+          "2.39"
+        ],
+        "cache_tag": "cpython-313",
+        "gil_disabled": false,
+        "installed": {
+          "ai-edge-litert": "2.3.0",
+          "aiodns": "4.0.4",
+          "aiohappyeyeballs": "2.7.1",
+          "aiohttp": "3.14.5",
+          "aiosignal": "1.4.0",
+          "APScheduler": "3.11.3",
+          "attrs": "26.1.0",
+          "backports.strenum": "1.2.8",
+          "blinker": "1.9.0",
+          "certifi": "2026.10.23",
+          "cffi": "2.1.1",
+          "charset-normalizer": "3.5.1",
+          "click": "8.5.0",
+          "Flask": "3.1.3",
+          "flatbuffers": "25.12.19",
+          "frozenlist": "1.8.0",
+          "idna": "3.20",
+          "itsdangerous": "2.2.0",
+          "Jinja2": "3.1.6",
+          "MarkupSafe": "3.0.3",
+          "ml_dtypes": "0.5.4",
+          "multidict": "7.2.1",
+          "numpy": "2.5.5",
+          "paho-mqtt": "2.1.0",
+          "pillow": "13.0.0",
+          "pip": "26.2.2",
+          "propcache": "0.5.4",
+          "protobuf": "7.36.2",
+          "pycares": "5.2.1",
+          "pycparser": "3.12",
+          "PyYAML": "6.0.2",
+          "requests": "2.34.2",
+          "tqdm": "4.70.1",
+          "typing_extensions": "4.16.0",
+          "tzdata": "2026.5",
+          "tzlocal": "5.4.4",
+          "urllib3": "2.8.0",
+          "Werkzeug": "3.1.9",
+          "yarl": "1.25.1"
+        },
+        "native_imports": {
+          "numpy": "passed",
+          "PIL.Image": "passed",
+          "yaml._yaml": "passed",
+          "aiohttp._http_parser": "passed",
+          "cffi": "passed",
+          "_cffi_backend": "passed",
+          "pycares": "passed",
+          "markupsafe._speedups": "passed",
+          "ml_dtypes._ml_dtypes_ext": "passed",
+          "google._upb._message": "passed",
+          "frozenlist._frozenlist": "passed",
+          "multidict._multidict": "passed",
+          "propcache._helpers_c": "passed",
+          "yarl._quoting_c": "passed",
+          "charset_normalizer.md": "passed",
+          "ai_edge_litert.interpreter": "passed"
+        },
+        "wamf_modules_imported": []
+      },
+      "elapsed_ms": 673.7667810084531,
+      "timed_out": false,
+      "process_reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": false
+    },
+    "context_runs": [
+      {
+        "result": {
+          "python": "3.13.18",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 245.11206899478566,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "fork",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 263.32062599249184,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 802.4445890041534,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "spawn",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": true,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 773.6920690076659,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": false,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 535.5543569894508,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      },
+      {
+        "result": {
+          "python": "3.13.18",
+          "available_methods": [
+            "fork",
+            "spawn",
+            "forkserver"
+          ],
+          "default_method": "fork",
+          "tested_method": "forkserver",
+          "default_unchanged": true,
+          "manager_store_roundtrip": true,
+          "worker_exitcode": 0,
+          "manager_exitcode": 0,
+          "worker_parent_is_controller": false,
+          "qualification": "Synthetic standard-library manager/worker only; no WAMF lifecycle or native-thread fork claim"
+        },
+        "elapsed_ms": 521.7349029990146,
+        "timed_out": false,
+        "process_reaped": true,
+        "owned_group_empty": true,
+        "ready_before_timeout": false
+      }
+    ],
+    "timeout": {
+      "result": null,
+      "elapsed_ms": 303.5545939928852,
+      "timed_out": true,
+      "process_reaped": true,
+      "owned_group_empty": true,
+      "ready_before_timeout": true
+    }
+  }
+}

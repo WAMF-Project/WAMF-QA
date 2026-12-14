@@ -1,0 +1,22 @@
+{
+  "available": true,
+  "catalog_sha256": "1dea79841cd7d767515c928ed5010ec49df57bef37aaa894f70b44eaa45d1cab",
+  "size_bytes": 3621418,
+  "labels": {
+    "probability-labels-en.txt": {
+      "sha256": "9931977128c4df7b8f01741509d907f0792bb8687eae1b5eca5068dafe5f3df2",
+      "count": 965
+    },
+    "probability-labels.txt": {
+      "sha256": "24b64c5ed5cff98055d06e9705012c53c232a4aaf2e5cef821ac62282fac012d",
+      "count": 965
+    }
+  },
+  "associated_hashes": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "544d39eb819f54ba146f31740c27e05e7bd5840fd803525a33aca0774a39056a",
+    "inat_bird_labels.txt": "a16108dfe3f8daff015b87a97ab6a17e717b9b1bccd719f6d8f747746d7b9277"
+  },
+  "local_copy_sha256": "1dea79841cd7d767515c928ed5010ec49df57bef37aaa894f70b44eaa45d1cab",
+  "source": "Existing DEV managed model artifact; read-only; copied into private QA evidence; no download"
+}

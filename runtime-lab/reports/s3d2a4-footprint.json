@@ -1,0 +1,4041 @@
+{
+  "c": {
+    "installed": {
+      "ai-edge-litert": "2.3.0",
+      "aiodns": "4.0.4",
+      "aiohappyeyeballs": "2.7.1",
+      "aiohttp": "3.14.5",
+      "aiosignal": "1.4.0",
+      "APScheduler": "3.11.3",
+      "attrs": "26.1.0",
+      "backports.strenum": "1.2.8",
+      "blinker": "1.9.0",
+      "certifi": "2026.10.23",
+      "cffi": "2.1.1",
+      "charset-normalizer": "3.5.1",
+      "click": "8.5.0",
+      "Flask": "3.1.3",
+      "flatbuffers": "25.12.19",
+      "frozenlist": "1.8.0",
+      "idna": "3.20",
+      "itsdangerous": "2.2.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "ml_dtypes": "0.5.4",
+      "multidict": "7.2.1",
+      "numpy": "2.5.5",
+      "paho-mqtt": "2.1.0",
+      "pillow": "13.0.0",
+      "pip": "26.2.2",
+      "propcache": "0.5.4",
+      "protobuf": "7.36.2",
+      "pycares": "5.2.1",
+      "pycparser": "3.12",
+      "PyYAML": "6.0.4",
+      "requests": "2.34.2",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.5",
+      "tzlocal": "5.4.4",
+      "urllib3": "2.8.0",
+      "Werkzeug": "3.1.9",
+      "yarl": "1.25.1"
+    },
+    "wheel": {
+      "name": "ai-edge-litert",
+      "version": "2.3.0",
+      "filename": "ai_edge_litert-2.3.0-cp314-cp314-manylinux_2_27_x86_64.whl",
+      "sha256": "695f5164b66ebdb0a3bbb4edc4d7024e87c65a0e417d48d0a2db2503bc01b78d",
+      "url": "https://files.pythonhosted.org/packages/38/58/087131ec133c1b69eaf393fdcedc11a128296c94d7d31f7638edfe9ef76d/ai_edge_litert-2.3.0-cp314-cp314-manylinux_2_27_x86_64.whl",
+      "size_bytes": 21781596
+    },
+    "all_application_wheels_bytes": 56371925,
+    "venv_regular_file_bytes": 217833686,
+    "venv_regular_files": 4677,
+    "package_file_bytes": 61446931,
+    "package_files": 169,
+    "native_shared_libraries": [
+      {
+        "path": "PIL/_avif.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 97873,
+        "sha256": "e5a30b964816159559d639be5b35aba6ec312c3c2e5232a379af3002fab93db0",
+        "needed": [
+          "libavif-c6062d5f.so.16.4.2",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imaging.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 3486065,
+        "sha256": "ab913e97d2dd06360033e26a2af3a28fd7d8980f6b103c1d498ec119b35a3ba2",
+        "needed": [
+          "libtiff-20b7e810.so.6.3.0",
+          "libjpeg-6dc8d115.so.62.4.0",
+          "libopenjp2-e530e1bf.so.2.5.4",
+          "libz.so.1",
+          "libxcb-9065bb12.so.1.1.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingcms.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 163721,
+        "sha256": "bb9a2459261d5eb238af21feda5f5ae10aeadfc1525cbb50c2d34865dae1f33e",
+        "needed": [
+          "liblcms2-88eaba2f.so.2.0.19",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingft.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 345257,
+        "sha256": "dbd7d3f53e94b1503de8b2111f613593489aac7458867814a8d2b608973ae21b",
+        "needed": [
+          "libfreetype-57f805ba.so.6.20.6",
+          "libharfbuzz-fb49c9fc.so.0.61450.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingmath.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 142464,
+        "sha256": "c48c80c879ac57373af368c4dc4d2c1e8dd6a4e31844abeb745134a8dc0ae14d",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingmorph.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 39536,
+        "sha256": "9e79386a8b4b38c1c38c045d346f512af1c70c7f5dc6b4e7f20c150fd4e530f9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingtk.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 47456,
+        "sha256": "cf6031c484aab36ec3af1dd3fd2432631f60c59d4a1972001bfbd44cdae6c38b",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_webp.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 106505,
+        "sha256": "a43dc8018f754a58ed5348c1285a83a18ded63f3fbba7aa75e495b18c4e58b8f",
+        "needed": [
+          "libwebp-51b0b3f7.so.7.2.0",
+          "libwebpmux-8fb1c9f6.so.3.1.2",
+          "libwebpdemux-9fe2abcc.so.2.0.17",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "_cffi_backend.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 344680,
+        "sha256": "7d1eff7fbb874ee72228fd426103da2b9eef528979156077bdec736d5b4f61a2",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_analyzer_wrapper.so",
+        "bytes": 3808,
+        "sha256": "498eb72efe2d4afd7fddfd31c12daceb38339532894ee586f2c7f138e5bd1c45",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_compiled_model_wrapper.so",
+        "bytes": 3832,
+        "sha256": "e7850e7d3a6cb74d9a2a542992d866141405452fa7ad776136b2ca6a4b654681",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_converter.so",
+        "bytes": 3792,
+        "sha256": "58e77bee50e68646a366ac46b37b9dd6b1c78f04bd9a71e25e4bd07a409f3898",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_environment_wrapper.so",
+        "bytes": 3832,
+        "sha256": "be4aaca1cf9a0f47061fb85dd0aeb9226bdae7d28de7abf648583a7c0a585363",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_interpreter_wrapper.so",
+        "bytes": 3848,
+        "sha256": "ea37b7b4b7a18184a92a610ac269deb4b2064cb748642837fefa2435033df66f",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_tensor_buffer_wrapper.so",
+        "bytes": 3832,
+        "sha256": "5be556b0ff0590272487485ddfd4a98dbaa7d167ee767986f2c02fd5da67206c",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_modify_model_interface.so",
+        "bytes": 3856,
+        "sha256": "66aaa77d019b98709d3fc04b9ae22a3a6777049df29c0458f1a3b14115958dbe",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_string_util.so",
+        "bytes": 3784,
+        "sha256": "1c3917a8f1b62dd8f0c8b2be9dd73eba5c30392dbf5b2f61eeb081a4d8ff14c7",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_calibration_wrapper.so",
+        "bytes": 3896,
+        "sha256": "e57cb20cbe2aee001fc3bd58c41685dd36e832078fc13cb01b048b64f036150b",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_metrics_wrapper.so",
+        "bytes": 3872,
+        "sha256": "c29ac0b156985e7bfc99c3bed5339458249c7a65335801b94289c43b9e896877",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tfl_calibration.so",
+        "bytes": 3760,
+        "sha256": "6e041036dbfed599f69a09d0d06af615d6a22875125b68f48384afbfba5a478c",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/format_converter_wrapper_pybind11.so",
+        "bytes": 3872,
+        "sha256": "c81748237364b1b65a9facb7790423f509fffa6c822d661795b636ce951854d1",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/libLiteRt.so",
+        "bytes": 8039424,
+        "sha256": "eec47eb35e2924b3166015887e652a58edc9af823ae38e02bf83bef2548300bb",
+        "needed": [
+          "libdl.so.2",
+          "librt.so.1",
+          "libm.so.6",
+          "libpthread.so.0",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libLiteRt.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libLiteRtWebGpuAccelerator.so",
+        "bytes": 18942000,
+        "sha256": "b67f193ae6eb8ad3a15349f54aba696c97d6f981c92bc2eb1096cbe9e2835b25",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libdl.so.2",
+          "librt.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": [
+          "libLiteRtWebGpuAccelerator.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libpywrap_litert_common.so",
+        "bytes": 18342128,
+        "sha256": "7f56b644b92d0ec5516b50489c254d93427438419ffe11dcf5f2213a58f17d53",
+        "needed": [
+          "libpthread.so.0",
+          "libm.so.6",
+          "libdl.so.2",
+          "librt.so.1",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libpywrap_litert_common.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/pywrap_genai_ops.so",
+        "bytes": 3792,
+        "sha256": "d761874d53a263d813db785f09ad4c11ca07e8d94ae461d9c946299575b00aed",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/google_tensor/compiler/libLiteRtCompilerPlugin_google_tensor.so",
+        "bytes": 2020376,
+        "sha256": "610b44378a14675042ec856b8a9d4cfb3ae8dcd79d3965b490059591186ac3f3",
+        "needed": [
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libm.so.6",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so",
+        "bytes": 568848,
+        "sha256": "734a3bd889cb20a1a41b665cfe5531238733c2a799d92b11df682d7362354995",
+        "needed": [
+          "libopenvino.so.2631",
+          "libopenvino_tensorflow_lite_frontend.so.2631",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so",
+        "bytes": 178456,
+        "sha256": "f8297a0f6392d3e298b52502ee3dd6806260056146e45c19a5f56ab7a9d2b893",
+        "needed": [
+          "libopenvino.so.2631",
+          "libopenvino_tensorflow_lite_frontend.so.2631",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtDispatch_IntelOpenvino.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/vendors/mediatek/compiler/libLiteRtCompilerPlugin_MediaTek.so",
+        "bytes": 498880,
+        "sha256": "97fed9b869b5f26c33aee937d9fc6c2275ddd09476c398db488437c17e5e04b4",
+        "needed": [
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/qualcomm/compiler/libLiteRtCompilerPlugin_Qualcomm.so",
+        "bytes": 971824,
+        "sha256": "107f9b80ab64005f223fd299b1801ee62c17760711a7e150f5fdd4ade311389b",
+        "needed": [
+          "libQnnHtp.so",
+          "libQnnIr.so",
+          "libQnnLpai.so",
+          "libQnnSaver.so",
+          "libQnnSystem.so",
+          "libdl.so.2",
+          "libstdc++.so.6",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtCompilerPlugin_Qualcomm.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/vendors/samsung/compiler/libLiteRtCompilerPlugin_Samsung.so",
+        "bytes": 352576,
+        "sha256": "a5755e1618cd426e77c59541d89299031b7731d8315a30c7957f115146f5a584",
+        "needed": [
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "aiohttp/_http_parser.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 3291096,
+        "sha256": "43e0a932991dff75d17f74aa595e39a6f5856965d155db09dd1aa38417d4d97c",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "aiohttp/_http_writer.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 461928,
+        "sha256": "b1917794573d2eb254dc6cfb20ee38a671914bb448568bbefa89349f3b4da87d",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "aiohttp/_websocket/mask.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 247480,
+        "sha256": "bddaf95c761eccf4bd7e51f66ae0d98fb063c1661126d7bffa6f215b96802efd",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "aiohttp/_websocket/reader_c.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 1917256,
+        "sha256": "8337ce90ee1736d292098a2c8f4d7914a3e19072dc784fb69261f4a941d8f47a",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "charset_normalizer/cd.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 169392,
+        "sha256": "b4afb77a913613aff30e2398dd49b5dacd3ed723c94f0045319b13db1b1fa27c",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "charset_normalizer/md.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 321864,
+        "sha256": "5bb3ff98144ed00c184318f43bbb81f8c54e125df133d7622df8b3f35d1a0ba0",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "frozenlist/_frozenlist.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 749088,
+        "sha256": "59e7b44dbf18210a85031319361cd367465b9070123e7fc5361d3c1188301284",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "google/_upb/_message.abi3.so",
+        "bytes": 421992,
+        "sha256": "4ac1622d643ff188f4f355cc89a439f6881c397d766911e1246f9f4a215d051d",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "markupsafe/_speedups.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 44168,
+        "sha256": "42f5ffea884b792945916750154d1f91f94b6a1e72f1c87367379af5e45696c9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ml_dtypes/_ml_dtypes_ext.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 24919024,
+        "sha256": "4478862ed085b0f8fea31acbbd9a830b77ae2fcf181cae2f492a4860868146dd",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "multidict/_multidict.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 1522152,
+        "sha256": "435f42b1ce9f65823bbc7e3653815905f7f1beef43033780245d8895b5d16fa0",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "multidict/_testcapi.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 111472,
+        "sha256": "b68cc01dc4a64620c1f003d7bafd7eb1b529d5731920c1d98ec6ca1cc70f5a13",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 146928,
+        "sha256": "9cbc1a776be88753f0246de3809bae0c2189ef479842ccfa589468d3bbd7ccec",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 10609009,
+        "sha256": "a40ba28cc14cf8a78a8e7059ed448288993f5d00f3f4cbba5e061b0e298ff53c",
+        "needed": [
+          "libscipy_openblas64_-4b78795a.so",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 16800,
+        "sha256": "d85a607996dfc3d9122e744fbaa9158c8599250c62a822ef682b7df546932918",
+        "needed": [],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 65880,
+        "sha256": "1f91e9fc732ea6fed2993dcd2341c171ad2c050197ff94a093bcc156398eb327",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 1506088,
+        "sha256": "960099423675044f8294150315f1c134181c7c6dfc4e6e71c27dbde8e5532fbc",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 16928,
+        "sha256": "d88d9d823659e514409efedd99b84015254368bf0f866618b6f8739ef2e56f9a",
+        "needed": [],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 50344,
+        "sha256": "7a82aba0d604c531d616669d365c90fdaf1190e16b984608a2b37d86cd11ecfb",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 539312,
+        "sha256": "8532d109d939ca5e9d500f7b0d051728aa3d18266dd14cf925b42ab561da7e20",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 233137,
+        "sha256": "fe062c0e0b2320beadef5903d1b0d1b23f475581a211cd9f4a8824c81f080151",
+        "needed": [
+          "libscipy_openblas64_-4b78795a.so",
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 28225,
+        "sha256": "b00fae1a5ebeea56af9c2b698af016b149b45adfe986e9c070f2a3306dd3c1b1",
+        "needed": [
+          "libscipy_openblas64_-4b78795a.so"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 312704,
+        "sha256": "1b737b953b4f00f9557cf5618c8ef91a06a16cede31e5cbedaad64ae424ae412",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 263192,
+        "sha256": "d8bf0e7803924d6b988f09794dd86b0a22c317be7f8bab96bd51e6bb3e62b198",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 850240,
+        "sha256": "57d701ab96290cd4b444e8be331950ef5e48d9e60590cc28a0e1ff8c274bc22c",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 139480,
+        "sha256": "6c787605a76304d2873cd209422ed1d85be41fc3b9425418fa4536821bf83c44",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 155264,
+        "sha256": "2d9c7a967ec7bbc59c6be87cf14bfdd2f72ffccbfb5194a5705a388dfb45cbeb",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 131504,
+        "sha256": "e506e0c8b48a681c71b70896440106a82590dda70910ba16ccbc0660d01bf506",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 96264,
+        "sha256": "d5a6dab329c20913a221c62f06da3c7ef7058984080f4c075e9560b7e127de54",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 245288,
+        "sha256": "97c09a0762d3cc65bba26c07b63bf4d710d5916c897ed9b9daf5fd7ff0034bf0",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 670864,
+        "sha256": "aa11e67a340edd107aece4356dd84d18208858c6838d6c42672df44e481a15b0",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy.libs/libscipy_openblas64_-4b78795a.so",
+        "bytes": 23848649,
+        "sha256": "ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": [
+          "libscipy_openblas64_-4b78795a.so"
+        ]
+      },
+      {
+        "path": "pillow.libs/libXau-154567c4.so.6.0.0",
+        "bytes": 2100545,
+        "sha256": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libXau-154567c4.so.6.0.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libavif-c6062d5f.so.16.4.2",
+        "bytes": 4918457,
+        "sha256": "d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a",
+        "needed": [
+          "libdl.so.2",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libavif-c6062d5f.so.16.4.2"
+        ]
+      },
+      {
+        "path": "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+        "bytes": 146089,
+        "sha256": "72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libbrotlicommon-53534446.so.1.2.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+        "bytes": 68105,
+        "sha256": "1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c",
+        "needed": [
+          "libm.so.6",
+          "libbrotlicommon-53534446.so.1.2.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libbrotlidec-7e5462ba.so.1.2.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+        "bytes": 1179825,
+        "sha256": "5be086dea47fd1c3fadd431ee79fe0b5e5a0c6c38e78f1db55cf2dad17dea430",
+        "needed": [
+          "libpng16-1d1ba958.so.16.58.0",
+          "libz.so.1",
+          "libm.so.6",
+          "libharfbuzz-fb49c9fc.so.0.61450.0",
+          "libbrotlidec-7e5462ba.so.1.2.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libfreetype-57f805ba.so.6.20.6"
+        ]
+      },
+      {
+        "path": "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+        "bytes": 1529553,
+        "sha256": "4a30b9e3a12a72691b70b14945f3e8adaa8c2bc191bd8b706aae6ed0f0fa9fc0",
+        "needed": [
+          "libm.so.6",
+          "libfreetype-57f805ba.so.6.20.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libharfbuzz-fb49c9fc.so.0.61450.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+        "bytes": 859489,
+        "sha256": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libjpeg-6dc8d115.so.62.4.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+        "bytes": 422689,
+        "sha256": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "liblcms2-88eaba2f.so.2.0.19"
+        ]
+      },
+      {
+        "path": "pillow.libs/liblzma-de26b416.so.5.8.4",
+        "bytes": 202625,
+        "sha256": "ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "liblzma-de26b416.so.5.8.4"
+        ]
+      },
+      {
+        "path": "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+        "bytes": 476905,
+        "sha256": "eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libopenjp2-e530e1bf.so.2.5.4"
+        ]
+      },
+      {
+        "path": "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+        "bytes": 226481,
+        "sha256": "38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f",
+        "needed": [
+          "libz.so.1",
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libpng16-1d1ba958.so.16.58.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+        "bytes": 47841,
+        "sha256": "8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libsharpyuv-0066295b.so.0.1.2"
+        ]
+      },
+      {
+        "path": "pillow.libs/libtiff-20b7e810.so.6.3.0",
+        "bytes": 617449,
+        "sha256": "729883f61144533eb3215d405e4daad528a68f89e9a1fccf51e9862819f30020",
+        "needed": [
+          "libzstd-40ad5e7e.so.1.5.7",
+          "liblzma-de26b416.so.5.8.4",
+          "libjpeg-6dc8d115.so.62.4.0",
+          "libz.so.1",
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libtiff-20b7e810.so.6.3.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+        "bytes": 745233,
+        "sha256": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259",
+        "needed": [
+          "libsharpyuv-0066295b.so.0.1.2",
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libwebp-51b0b3f7.so.7.2.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+        "bytes": 35985,
+        "sha256": "5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7",
+        "needed": [
+          "libwebp-51b0b3f7.so.7.2.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libwebpdemux-9fe2abcc.so.2.0.17"
+        ]
+      },
+      {
+        "path": "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+        "bytes": 65921,
+        "sha256": "6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820",
+        "needed": [
+          "libm.so.6",
+          "libwebp-51b0b3f7.so.7.2.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libwebpmux-8fb1c9f6.so.3.1.2"
+        ]
+      },
+      {
+        "path": "pillow.libs/libxcb-9065bb12.so.1.1.0",
+        "bytes": 228569,
+        "sha256": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+        "needed": [
+          "libXau-154567c4.so.6.0.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libxcb-9065bb12.so.1.1.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+        "bytes": 815025,
+        "sha256": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libzstd-40ad5e7e.so.1.5.7"
+        ]
+      },
+      {
+        "path": "propcache/_helpers_c.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 764432,
+        "sha256": "5597b4d70b86e3d96f0a4791b67b09f4b3cb6c1ddd61e18227f31bcb7aeb39d9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "pycares/_cares.abi3.so",
+        "bytes": 608048,
+        "sha256": "ee1ee8983ed4d33a8c2763f096e4470e17138398a8875c329b49b7188839bf73",
+        "needed": [
+          "librt.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "yaml/_yaml.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 2710216,
+        "sha256": "e7986a5c714204676cc5da24bdcb8de7761370adf704898fd31c84898eea6735",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "yarl/_quoting_c.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 124968,
+        "sha256": "72ed9594427686b8c0aae3c168772255aeb5d28ca85c8688023ffa3a0ba57a6d",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      }
+    ],
+    "litert_native_libraries": [
+      {
+        "path": "ai_edge_litert/_pywrap_analyzer_wrapper.so",
+        "bytes": 3808,
+        "sha256": "498eb72efe2d4afd7fddfd31c12daceb38339532894ee586f2c7f138e5bd1c45",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_compiled_model_wrapper.so",
+        "bytes": 3832,
+        "sha256": "e7850e7d3a6cb74d9a2a542992d866141405452fa7ad776136b2ca6a4b654681",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_converter.so",
+        "bytes": 3792,
+        "sha256": "58e77bee50e68646a366ac46b37b9dd6b1c78f04bd9a71e25e4bd07a409f3898",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_environment_wrapper.so",
+        "bytes": 3832,
+        "sha256": "be4aaca1cf9a0f47061fb85dd0aeb9226bdae7d28de7abf648583a7c0a585363",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_interpreter_wrapper.so",
+        "bytes": 3848,
+        "sha256": "ea37b7b4b7a18184a92a610ac269deb4b2064cb748642837fefa2435033df66f",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_tensor_buffer_wrapper.so",
+        "bytes": 3832,
+        "sha256": "5be556b0ff0590272487485ddfd4a98dbaa7d167ee767986f2c02fd5da67206c",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_modify_model_interface.so",
+        "bytes": 3856,
+        "sha256": "66aaa77d019b98709d3fc04b9ae22a3a6777049df29c0458f1a3b14115958dbe",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_string_util.so",
+        "bytes": 3784,
+        "sha256": "1c3917a8f1b62dd8f0c8b2be9dd73eba5c30392dbf5b2f61eeb081a4d8ff14c7",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_calibration_wrapper.so",
+        "bytes": 3896,
+        "sha256": "e57cb20cbe2aee001fc3bd58c41685dd36e832078fc13cb01b048b64f036150b",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_metrics_wrapper.so",
+        "bytes": 3872,
+        "sha256": "c29ac0b156985e7bfc99c3bed5339458249c7a65335801b94289c43b9e896877",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tfl_calibration.so",
+        "bytes": 3760,
+        "sha256": "6e041036dbfed599f69a09d0d06af615d6a22875125b68f48384afbfba5a478c",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/format_converter_wrapper_pybind11.so",
+        "bytes": 3872,
+        "sha256": "c81748237364b1b65a9facb7790423f509fffa6c822d661795b636ce951854d1",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/libLiteRt.so",
+        "bytes": 8039424,
+        "sha256": "eec47eb35e2924b3166015887e652a58edc9af823ae38e02bf83bef2548300bb",
+        "needed": [
+          "libdl.so.2",
+          "librt.so.1",
+          "libm.so.6",
+          "libpthread.so.0",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libLiteRt.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libLiteRtWebGpuAccelerator.so",
+        "bytes": 18942000,
+        "sha256": "b67f193ae6eb8ad3a15349f54aba696c97d6f981c92bc2eb1096cbe9e2835b25",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libdl.so.2",
+          "librt.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": [
+          "libLiteRtWebGpuAccelerator.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libpywrap_litert_common.so",
+        "bytes": 18342128,
+        "sha256": "7f56b644b92d0ec5516b50489c254d93427438419ffe11dcf5f2213a58f17d53",
+        "needed": [
+          "libpthread.so.0",
+          "libm.so.6",
+          "libdl.so.2",
+          "librt.so.1",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libpywrap_litert_common.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/pywrap_genai_ops.so",
+        "bytes": 3792,
+        "sha256": "d761874d53a263d813db785f09ad4c11ca07e8d94ae461d9c946299575b00aed",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/google_tensor/compiler/libLiteRtCompilerPlugin_google_tensor.so",
+        "bytes": 2020376,
+        "sha256": "610b44378a14675042ec856b8a9d4cfb3ae8dcd79d3965b490059591186ac3f3",
+        "needed": [
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libm.so.6",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so",
+        "bytes": 568848,
+        "sha256": "734a3bd889cb20a1a41b665cfe5531238733c2a799d92b11df682d7362354995",
+        "needed": [
+          "libopenvino.so.2631",
+          "libopenvino_tensorflow_lite_frontend.so.2631",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so",
+        "bytes": 178456,
+        "sha256": "f8297a0f6392d3e298b52502ee3dd6806260056146e45c19a5f56ab7a9d2b893",
+        "needed": [
+          "libopenvino.so.2631",
+          "libopenvino_tensorflow_lite_frontend.so.2631",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtDispatch_IntelOpenvino.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/vendors/mediatek/compiler/libLiteRtCompilerPlugin_MediaTek.so",
+        "bytes": 498880,
+        "sha256": "97fed9b869b5f26c33aee937d9fc6c2275ddd09476c398db488437c17e5e04b4",
+        "needed": [
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/qualcomm/compiler/libLiteRtCompilerPlugin_Qualcomm.so",
+        "bytes": 971824,
+        "sha256": "107f9b80ab64005f223fd299b1801ee62c17760711a7e150f5fdd4ade311389b",
+        "needed": [
+          "libQnnHtp.so",
+          "libQnnIr.so",
+          "libQnnLpai.so",
+          "libQnnSaver.so",
+          "libQnnSystem.so",
+          "libdl.so.2",
+          "libstdc++.so.6",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtCompilerPlugin_Qualcomm.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/vendors/samsung/compiler/libLiteRtCompilerPlugin_Samsung.so",
+        "bytes": 352576,
+        "sha256": "a5755e1618cd426e77c59541d89299031b7731d8315a30c7957f115146f5a584",
+        "needed": [
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      }
+    ],
+    "wheel_members": [
+      {
+        "path": "ai_edge_litert/__init__.py",
+        "uncompressed_bytes": 2836,
+        "compressed_bytes": 1101
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_analyzer_wrapper.so",
+        "uncompressed_bytes": 3808,
+        "compressed_bytes": 1181
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_compiled_model_wrapper.so",
+        "uncompressed_bytes": 3832,
+        "compressed_bytes": 1184
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_converter.so",
+        "uncompressed_bytes": 3792,
+        "compressed_bytes": 1179
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_environment_wrapper.so",
+        "uncompressed_bytes": 3832,
+        "compressed_bytes": 1181
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_interpreter_wrapper.so",
+        "uncompressed_bytes": 3848,
+        "compressed_bytes": 1187
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_tensor_buffer_wrapper.so",
+        "uncompressed_bytes": 3832,
+        "compressed_bytes": 1183
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_modify_model_interface.so",
+        "uncompressed_bytes": 3856,
+        "compressed_bytes": 1197
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_string_util.so",
+        "uncompressed_bytes": 3784,
+        "compressed_bytes": 1179
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_calibration_wrapper.so",
+        "uncompressed_bytes": 3896,
+        "compressed_bytes": 1192
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_metrics_wrapper.so",
+        "uncompressed_bytes": 3872,
+        "compressed_bytes": 1188
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tfl_calibration.so",
+        "uncompressed_bytes": 3760,
+        "compressed_bytes": 1183
+      },
+      {
+        "path": "ai_edge_litert/any_pb2.py",
+        "uncompressed_bytes": 1703,
+        "compressed_bytes": 716
+      },
+      {
+        "path": "ai_edge_litert/api_pb2.py",
+        "uncompressed_bytes": 2935,
+        "compressed_bytes": 1004
+      },
+      {
+        "path": "ai_edge_litert/compiled_model.py",
+        "uncompressed_bytes": 14589,
+        "compressed_bytes": 3405
+      },
+      {
+        "path": "ai_edge_litert/cpu_kernel_mode.py",
+        "uncompressed_bytes": 933,
+        "compressed_bytes": 568
+      },
+      {
+        "path": "ai_edge_litert/cpu_options.py",
+        "uncompressed_bytes": 2401,
+        "compressed_bytes": 1071
+      },
+      {
+        "path": "ai_edge_litert/descriptor_pb2.py",
+        "uncompressed_bytes": 355639,
+        "compressed_bytes": 17039
+      },
+      {
+        "path": "ai_edge_litert/duration_pb2.py",
+        "uncompressed_bytes": 1783,
+        "compressed_bytes": 727
+      },
+      {
+        "path": "ai_edge_litert/empty_pb2.py",
+        "uncompressed_bytes": 1669,
+        "compressed_bytes": 691
+      },
+      {
+        "path": "ai_edge_litert/environment.py",
+        "uncompressed_bytes": 8963,
+        "compressed_bytes": 2740
+      },
+      {
+        "path": "ai_edge_litert/field_mask_pb2.py",
+        "uncompressed_bytes": 1756,
+        "compressed_bytes": 732
+      },
+      {
+        "path": "ai_edge_litert/format_converter_wrapper_pybind11.so",
+        "uncompressed_bytes": 3872,
+        "compressed_bytes": 1196
+      },
+      {
+        "path": "ai_edge_litert/gpu_options.py",
+        "uncompressed_bytes": 1633,
+        "compressed_bytes": 715
+      },
+      {
+        "path": "ai_edge_litert/hardware_accelerator.py",
+        "uncompressed_bytes": 2556,
+        "compressed_bytes": 1063
+      },
+      {
+        "path": "ai_edge_litert/intel_openvino_options.py",
+        "uncompressed_bytes": 2509,
+        "compressed_bytes": 1088
+      },
+      {
+        "path": "ai_edge_litert/interpreter.py",
+        "uncompressed_bytes": 42408,
+        "compressed_bytes": 11241
+      },
+      {
+        "path": "ai_edge_litert/libLiteRt.so",
+        "uncompressed_bytes": 8039424,
+        "compressed_bytes": 3182214
+      },
+      {
+        "path": "ai_edge_litert/libLiteRtWebGpuAccelerator.so",
+        "uncompressed_bytes": 18942000,
+        "compressed_bytes": 7168513
+      },
+      {
+        "path": "ai_edge_litert/libpywrap_litert_common.so",
+        "uncompressed_bytes": 18342128,
+        "compressed_bytes": 6025550
+      },
+      {
+        "path": "ai_edge_litert/metrics_interface.py",
+        "uncompressed_bytes": 1542,
+        "compressed_bytes": 604
+      },
+      {
+        "path": "ai_edge_litert/metrics_portable.py",
+        "uncompressed_bytes": 2039,
+        "compressed_bytes": 848
+      },
+      {
+        "path": "ai_edge_litert/model_runtime_info_pb2.py",
+        "uncompressed_bytes": 6490,
+        "compressed_bytes": 1761
+      },
+      {
+        "path": "ai_edge_litert/option_utils.py",
+        "uncompressed_bytes": 1061,
+        "compressed_bytes": 550
+      },
+      {
+        "path": "ai_edge_litert/options.py",
+        "uncompressed_bytes": 6969,
+        "compressed_bytes": 1802
+      },
+      {
+        "path": "ai_edge_litert/plugin_pb2.py",
+        "uncompressed_bytes": 3514,
+        "compressed_bytes": 1174
+      },
+      {
+        "path": "ai_edge_litert/profiling_info_pb2.py",
+        "uncompressed_bytes": 3579,
+        "compressed_bytes": 1140
+      },
+      {
+        "path": "ai_edge_litert/pywrap_genai_ops.so",
+        "uncompressed_bytes": 3792,
+        "compressed_bytes": 1179
+      },
+      {
+        "path": "ai_edge_litert/qualcomm_options.py",
+        "uncompressed_bytes": 5750,
+        "compressed_bytes": 1731
+      },
+      {
+        "path": "ai_edge_litert/schema_py_generated.py",
+        "uncompressed_bytes": 687424,
+        "compressed_bytes": 52639
+      },
+      {
+        "path": "ai_edge_litert/source_context_pb2.py",
+        "uncompressed_bytes": 1775,
+        "compressed_bytes": 721
+      },
+      {
+        "path": "ai_edge_litert/struct_pb2.py",
+        "uncompressed_bytes": 2955,
+        "compressed_bytes": 1035
+      },
+      {
+        "path": "ai_edge_litert/tensor_buffer.py",
+        "uncompressed_bytes": 8164,
+        "compressed_bytes": 2745
+      },
+      {
+        "path": "ai_edge_litert/timestamp_pb2.py",
+        "uncompressed_bytes": 1793,
+        "compressed_bytes": 733
+      },
+      {
+        "path": "ai_edge_litert/type_pb2.py",
+        "uncompressed_bytes": 5065,
+        "compressed_bytes": 1510
+      },
+      {
+        "path": "ai_edge_litert/wrappers_pb2.py",
+        "uncompressed_bytes": 2955,
+        "compressed_bytes": 920
+      },
+      {
+        "path": "ai_edge_litert/aot/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/aot_compile.py",
+        "uncompressed_bytes": 5644,
+        "compressed_bytes": 1952
+      },
+      {
+        "path": "ai_edge_litert/aot/prepare_for_npu.py",
+        "uncompressed_bytes": 5578,
+        "compressed_bytes": 1788
+      },
+      {
+        "path": "ai_edge_litert/aot/ai_pack/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/ai_pack/export_lib.py",
+        "uncompressed_bytes": 12560,
+        "compressed_bytes": 2891
+      },
+      {
+        "path": "ai_edge_litert/aot/core/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/core/aot_types.py",
+        "uncompressed_bytes": 10547,
+        "compressed_bytes": 3259
+      },
+      {
+        "path": "ai_edge_litert/aot/core/apply_plugin.py",
+        "uncompressed_bytes": 5358,
+        "compressed_bytes": 1952
+      },
+      {
+        "path": "ai_edge_litert/aot/core/common.py",
+        "uncompressed_bytes": 3759,
+        "compressed_bytes": 1463
+      },
+      {
+        "path": "ai_edge_litert/aot/core/components.py",
+        "uncompressed_bytes": 2468,
+        "compressed_bytes": 925
+      },
+      {
+        "path": "ai_edge_litert/aot/core/mlir_transforms.py",
+        "uncompressed_bytes": 1301,
+        "compressed_bytes": 611
+      },
+      {
+        "path": "ai_edge_litert/aot/core/tflxx_util.py",
+        "uncompressed_bytes": 1020,
+        "compressed_bytes": 572
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/__init__.py",
+        "uncompressed_bytes": 1104,
+        "compressed_bytes": 513
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/fallback_backend.py",
+        "uncompressed_bytes": 3464,
+        "compressed_bytes": 1187
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/import_vendor.py",
+        "uncompressed_bytes": 3522,
+        "compressed_bytes": 1311
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/example/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/example/example_backend.py",
+        "uncompressed_bytes": 4392,
+        "compressed_bytes": 1361
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/google_tensor/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/google_tensor/google_tensor_backend.py",
+        "uncompressed_bytes": 5416,
+        "compressed_bytes": 1784
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/google_tensor/target.py",
+        "uncompressed_bytes": 2441,
+        "compressed_bytes": 1025
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/intel_openvino/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/intel_openvino/intel_openvino_backend.py",
+        "uncompressed_bytes": 6933,
+        "compressed_bytes": 2182
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/intel_openvino/target.py",
+        "uncompressed_bytes": 2349,
+        "compressed_bytes": 1016
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/mediatek/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/mediatek/mediatek_backend.py",
+        "uncompressed_bytes": 6288,
+        "compressed_bytes": 2022
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/mediatek/target.py",
+        "uncompressed_bytes": 2630,
+        "compressed_bytes": 892
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/qualcomm/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/qualcomm/qualcomm_backend.py",
+        "uncompressed_bytes": 4928,
+        "compressed_bytes": 1650
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/qualcomm/target.py",
+        "uncompressed_bytes": 1864,
+        "compressed_bytes": 686
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/samsung/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/samsung/samsung_backend.py",
+        "uncompressed_bytes": 4888,
+        "compressed_bytes": 1674
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/samsung/target.py",
+        "uncompressed_bytes": 2330,
+        "compressed_bytes": 952
+      },
+      {
+        "path": "ai_edge_litert/tflite/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/converter_flags_pb2.py",
+        "uncompressed_bytes": 6975,
+        "compressed_bytes": 2275
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/model_flags_pb2.py",
+        "uncompressed_bytes": 4474,
+        "compressed_bytes": 1516
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/types_pb2.py",
+        "uncompressed_bytes": 1907,
+        "compressed_bytes": 804
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/debug/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/debug/debug_options_pb2.py",
+        "uncompressed_bytes": 1866,
+        "compressed_bytes": 792
+      },
+      {
+        "path": "ai_edge_litert/tools/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tools/apply_plugin_main",
+        "uncompressed_bytes": 8334440,
+        "compressed_bytes": 3302270
+      },
+      {
+        "path": "ai_edge_litert/tools/benchmark_litert_model.py",
+        "uncompressed_bytes": 16250,
+        "compressed_bytes": 4550
+      },
+      {
+        "path": "ai_edge_litert/tools/flatbuffer_utils.py",
+        "uncompressed_bytes": 23591,
+        "compressed_bytes": 6862
+      },
+      {
+        "path": "ai_edge_litert/tools/mmap_utils.py",
+        "uncompressed_bytes": 8114,
+        "compressed_bytes": 2633
+      },
+      {
+        "path": "ai_edge_litert/vendors/google_tensor/compiler/libLiteRtCompilerPlugin_google_tensor.so",
+        "uncompressed_bytes": 2020376,
+        "compressed_bytes": 873505
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so",
+        "uncompressed_bytes": 568848,
+        "compressed_bytes": 218734
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so",
+        "uncompressed_bytes": 178456,
+        "compressed_bytes": 80535
+      },
+      {
+        "path": "ai_edge_litert/vendors/mediatek/compiler/libLiteRtCompilerPlugin_MediaTek.so",
+        "uncompressed_bytes": 498880,
+        "compressed_bytes": 207430
+      },
+      {
+        "path": "ai_edge_litert/vendors/qualcomm/compiler/libLiteRtCompilerPlugin_Qualcomm.so",
+        "uncompressed_bytes": 971824,
+        "compressed_bytes": 376888
+      },
+      {
+        "path": "ai_edge_litert/vendors/samsung/compiler/libLiteRtCompilerPlugin_Samsung.so",
+        "uncompressed_bytes": 352576,
+        "compressed_bytes": 137675
+      },
+      {
+        "path": "ai_edge_litert-2.3.0.dist-info/licenses/LICENSE",
+        "uncompressed_bytes": 11357,
+        "compressed_bytes": 3948
+      },
+      {
+        "path": "ai_edge_litert-2.3.0.dist-info/METADATA",
+        "uncompressed_bytes": 2246,
+        "compressed_bytes": 806
+      },
+      {
+        "path": "ai_edge_litert-2.3.0.dist-info/WHEEL",
+        "uncompressed_bytes": 113,
+        "compressed_bytes": 110
+      },
+      {
+        "path": "ai_edge_litert-2.3.0.dist-info/entry_points.txt",
+        "uncompressed_bytes": 86,
+        "compressed_bytes": 71
+      },
+      {
+        "path": "ai_edge_litert-2.3.0.dist-info/top_level.txt",
+        "uncompressed_bytes": 15,
+        "compressed_bytes": 17
+      },
+      {
+        "path": "ai_edge_litert-2.3.0.dist-info/RECORD",
+        "uncompressed_bytes": 10117,
+        "compressed_bytes": 4479
+      }
+    ],
+    "licence_files": [
+      {
+        "path": "ai_edge_litert-2.3.0.dist-info/licenses/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "bytes": 11357,
+        "apache_2_text": true
+      }
+    ],
+    "interpreter_source_sha256": "e52a1fbfaa10a8fd66192f05f5a764b5585de14f7e8d0790fbb61c94a4cac05a",
+    "delegate_source_mentions_external_plugin_entrypoints": true,
+    "compiled_model_source_mentions_gpu": true,
+    "scope": "Static readelf/filesystem/ZIP inspection only; no accelerator imports, loading or devices"
+  },
+  "d": {
+    "installed": {
+      "ai-edge-litert": "2.4.1",
+      "aiodns": "4.0.4",
+      "aiohappyeyeballs": "2.7.1",
+      "aiohttp": "3.14.5",
+      "aiosignal": "1.4.0",
+      "APScheduler": "3.11.3",
+      "attrs": "26.1.0",
+      "backports.strenum": "1.2.8",
+      "blinker": "1.9.0",
+      "certifi": "2026.10.23",
+      "cffi": "2.1.1",
+      "charset-normalizer": "3.5.1",
+      "click": "8.5.0",
+      "Flask": "3.1.3",
+      "flatbuffers": "25.12.19",
+      "frozenlist": "1.8.0",
+      "idna": "3.20",
+      "itsdangerous": "2.2.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "ml_dtypes": "0.5.4",
+      "multidict": "7.2.1",
+      "numpy": "2.5.5",
+      "paho-mqtt": "2.1.0",
+      "pillow": "13.0.0",
+      "pip": "26.2.2",
+      "propcache": "0.5.4",
+      "protobuf": "7.36.2",
+      "pycares": "5.2.1",
+      "pycparser": "3.12",
+      "PyYAML": "6.0.4",
+      "requests": "2.34.2",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.5",
+      "tzlocal": "5.4.4",
+      "urllib3": "2.8.0",
+      "Werkzeug": "3.1.9",
+      "yarl": "1.25.1"
+    },
+    "wheel": {
+      "name": "ai-edge-litert",
+      "version": "2.4.1",
+      "filename": "ai_edge_litert-2.4.1-cp314-cp314-manylinux_2_27_x86_64.whl",
+      "sha256": "19716ebfd236841370fd150039d1a4e704699ce415e87f3449c4c12627edd67c",
+      "url": "https://files.pythonhosted.org/packages/d1/ad/5b879afbca7b2999adb51ca4a18f68c0c9b2cef1425ae55bbcb91f5f48e9/ai_edge_litert-2.4.1-cp314-cp314-manylinux_2_27_x86_64.whl",
+      "size_bytes": 21128640
+    },
+    "all_application_wheels_bytes": 55718969,
+    "venv_regular_file_bytes": 213970425,
+    "venv_regular_files": 4685,
+    "package_file_bytes": 57582263,
+    "package_files": 177,
+    "native_shared_libraries": [
+      {
+        "path": "PIL/_avif.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 97873,
+        "sha256": "e5a30b964816159559d639be5b35aba6ec312c3c2e5232a379af3002fab93db0",
+        "needed": [
+          "libavif-c6062d5f.so.16.4.2",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imaging.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 3486065,
+        "sha256": "ab913e97d2dd06360033e26a2af3a28fd7d8980f6b103c1d498ec119b35a3ba2",
+        "needed": [
+          "libtiff-20b7e810.so.6.3.0",
+          "libjpeg-6dc8d115.so.62.4.0",
+          "libopenjp2-e530e1bf.so.2.5.4",
+          "libz.so.1",
+          "libxcb-9065bb12.so.1.1.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingcms.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 163721,
+        "sha256": "bb9a2459261d5eb238af21feda5f5ae10aeadfc1525cbb50c2d34865dae1f33e",
+        "needed": [
+          "liblcms2-88eaba2f.so.2.0.19",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingft.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 345257,
+        "sha256": "dbd7d3f53e94b1503de8b2111f613593489aac7458867814a8d2b608973ae21b",
+        "needed": [
+          "libfreetype-57f805ba.so.6.20.6",
+          "libharfbuzz-fb49c9fc.so.0.61450.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingmath.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 142464,
+        "sha256": "c48c80c879ac57373af368c4dc4d2c1e8dd6a4e31844abeb745134a8dc0ae14d",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingmorph.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 39536,
+        "sha256": "9e79386a8b4b38c1c38c045d346f512af1c70c7f5dc6b4e7f20c150fd4e530f9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_imagingtk.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 47456,
+        "sha256": "cf6031c484aab36ec3af1dd3fd2432631f60c59d4a1972001bfbd44cdae6c38b",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "PIL/_webp.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 106505,
+        "sha256": "a43dc8018f754a58ed5348c1285a83a18ded63f3fbba7aa75e495b18c4e58b8f",
+        "needed": [
+          "libwebp-51b0b3f7.so.7.2.0",
+          "libwebpmux-8fb1c9f6.so.3.1.2",
+          "libwebpdemux-9fe2abcc.so.2.0.17",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "_cffi_backend.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 344680,
+        "sha256": "7d1eff7fbb874ee72228fd426103da2b9eef528979156077bdec736d5b4f61a2",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_analyzer_wrapper.so",
+        "bytes": 3808,
+        "sha256": "20691497120071b918921521c121ab3fe1079f09c0e0de3672868ac9a22692b6",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_compiled_model_wrapper.so",
+        "bytes": 3832,
+        "sha256": "2166333b33d34a5c8f0d08f135688f765edf7281acfabce2cb534cdd956ba010",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_converter.so",
+        "bytes": 3792,
+        "sha256": "58e77bee50e68646a366ac46b37b9dd6b1c78f04bd9a71e25e4bd07a409f3898",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_environment_wrapper.so",
+        "bytes": 3832,
+        "sha256": "a44e6deb73b44603790df13c52b4677e961919ba0f0d2d5942e4de6a933f7e23",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_interpreter_wrapper.so",
+        "bytes": 3848,
+        "sha256": "b8436ca29c4c38c551e44624267c072027daef310f2709ea2908c53d8559d953",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_model.so",
+        "bytes": 3768,
+        "sha256": "001e8c41ca1c293f9765a9a78a6bfbd2884cead265377709306fd6120a11115c",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_tensor_buffer_wrapper.so",
+        "bytes": 3832,
+        "sha256": "c58b4cbf399c522a90dd0b7fec214fe9d6191afd6611e5c074649b204fc15a6b",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_modify_model_interface.so",
+        "bytes": 3856,
+        "sha256": "8865f5d4fa8bac0cfcc5d594340ffc00760a037e2ce3cf55a5e0cfdf0dcb0440",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_string_util.so",
+        "bytes": 3784,
+        "sha256": "ae7ca712c85a2fa9f57813e33f4508568d629551cdd70d724af15bbdc487023b",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_calibration_wrapper.so",
+        "bytes": 3896,
+        "sha256": "15836b9d3ff7f6d994e51ab5ed3af4188e48790f8389688d57736a20b7ff7a81",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_metrics_wrapper.so",
+        "bytes": 3872,
+        "sha256": "02fa75ee1d1c49bb5adf014487a4a3eebee7a3955a51a20c52ab711671abea67",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tfl_calibration.so",
+        "bytes": 3760,
+        "sha256": "d833b35208fded04eb229ab5770f74c87a4316f75efa8b8ff5332053c381b049",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/format_converter_wrapper_pybind11.so",
+        "bytes": 3872,
+        "sha256": "ec0a8629415c244446da395a6271eb97bca08435069f3883f2ce99d0aa70455f",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/libLiteRt.so",
+        "bytes": 8658680,
+        "sha256": "adb69308d4b2ff5d3116b3b7dd738802de3144f460dae2afb17790f031e24f0e",
+        "needed": [
+          "libdl.so.2",
+          "libm.so.6",
+          "librt.so.1",
+          "libpthread.so.0",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libLiteRt.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libLiteRtWebGpuAccelerator.so",
+        "bytes": 17353968,
+        "sha256": "c4343e7fa26a382432a48add27339f7a4b5d30502b3cca65a474bf6bcfc22d1e",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libdl.so.2",
+          "librt.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": [
+          "libLiteRtWebGpuAccelerator.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libpywrap_litert_common.so",
+        "bytes": 14581608,
+        "sha256": "1703f44c884e5578867954c384751782d746d54ed4f878ec45ccaf096053cd81",
+        "needed": [
+          "libpthread.so.0",
+          "libm.so.6",
+          "libdl.so.2",
+          "librt.so.1",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libpywrap_litert_common.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/pywrap_genai_ops.so",
+        "bytes": 3792,
+        "sha256": "64587e6ef2fb32044e2eba43ceb15c1cadf10bf6f0a8ba6013f1317ad5e592b9",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/google_tensor/compiler/libLiteRtCompilerPlugin_google_tensor.so",
+        "bytes": 2572648,
+        "sha256": "2078d7adbc8384d9e6cfd8d266de28b3a572a57f5aa4f95208edfcb89bfa5953",
+        "needed": [
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libm.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so",
+        "bytes": 783408,
+        "sha256": "a6aa13ae095c8433ad6e1465cec0e4682018a72e5f58d7889a98561a3a5dc47b",
+        "needed": [
+          "libopenvino.so.2650",
+          "libopenvino_tensorflow_lite_frontend.so.2650",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so",
+        "bytes": 329032,
+        "sha256": "77e232b0ac2518d6c4cd989faba4bd4f7aa7d805e1d61bfd32bdffb19d4b2516",
+        "needed": [
+          "libopenvino.so.2650",
+          "libopenvino_tensorflow_lite_frontend.so.2650",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtDispatch_IntelOpenvino.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/vendors/mediatek/compiler/libLiteRtCompilerPlugin_MediaTek.so",
+        "bytes": 503464,
+        "sha256": "a75bda6c36e3b0e93d346056e5a0e80aea7f8acfc3cba343e5134659bbf651fe",
+        "needed": [
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/qualcomm/compiler/libLiteRtCompilerPlugin_Qualcomm.so",
+        "bytes": 1273480,
+        "sha256": "dfbe4d3ee005e4e6f213f982404e03b42d87093763c37db836fcb1cac59c93e6",
+        "needed": [
+          "libQnnHtp.so",
+          "libQnnIr.so",
+          "libQnnLpai.so",
+          "libQnnSaver.so",
+          "libQnnSystem.so",
+          "libdl.so.2",
+          "libstdc++.so.6",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtCompilerPlugin_Qualcomm.so"
+        ]
+      },
+      {
+        "path": "aiohttp/_http_parser.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 3291096,
+        "sha256": "43e0a932991dff75d17f74aa595e39a6f5856965d155db09dd1aa38417d4d97c",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "aiohttp/_http_writer.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 461928,
+        "sha256": "b1917794573d2eb254dc6cfb20ee38a671914bb448568bbefa89349f3b4da87d",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "aiohttp/_websocket/mask.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 247480,
+        "sha256": "bddaf95c761eccf4bd7e51f66ae0d98fb063c1661126d7bffa6f215b96802efd",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "aiohttp/_websocket/reader_c.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 1917256,
+        "sha256": "8337ce90ee1736d292098a2c8f4d7914a3e19072dc784fb69261f4a941d8f47a",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "charset_normalizer/cd.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 169392,
+        "sha256": "b4afb77a913613aff30e2398dd49b5dacd3ed723c94f0045319b13db1b1fa27c",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "charset_normalizer/md.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 321864,
+        "sha256": "5bb3ff98144ed00c184318f43bbb81f8c54e125df133d7622df8b3f35d1a0ba0",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "frozenlist/_frozenlist.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 749088,
+        "sha256": "59e7b44dbf18210a85031319361cd367465b9070123e7fc5361d3c1188301284",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "google/_upb/_message.abi3.so",
+        "bytes": 421992,
+        "sha256": "4ac1622d643ff188f4f355cc89a439f6881c397d766911e1246f9f4a215d051d",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "markupsafe/_speedups.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 44168,
+        "sha256": "42f5ffea884b792945916750154d1f91f94b6a1e72f1c87367379af5e45696c9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ml_dtypes/_ml_dtypes_ext.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 24919024,
+        "sha256": "4478862ed085b0f8fea31acbbd9a830b77ae2fcf181cae2f492a4860868146dd",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "multidict/_multidict.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 1522152,
+        "sha256": "435f42b1ce9f65823bbc7e3653815905f7f1beef43033780245d8895b5d16fa0",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "multidict/_testcapi.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 111472,
+        "sha256": "b68cc01dc4a64620c1f003d7bafd7eb1b529d5731920c1d98ec6ca1cc70f5a13",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 146928,
+        "sha256": "9cbc1a776be88753f0246de3809bae0c2189ef479842ccfa589468d3bbd7ccec",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 10609009,
+        "sha256": "a40ba28cc14cf8a78a8e7059ed448288993f5d00f3f4cbba5e061b0e298ff53c",
+        "needed": [
+          "libscipy_openblas64_-4b78795a.so",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 16800,
+        "sha256": "d85a607996dfc3d9122e744fbaa9158c8599250c62a822ef682b7df546932918",
+        "needed": [],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 65880,
+        "sha256": "1f91e9fc732ea6fed2993dcd2341c171ad2c050197ff94a093bcc156398eb327",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 1506088,
+        "sha256": "960099423675044f8294150315f1c134181c7c6dfc4e6e71c27dbde8e5532fbc",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 16928,
+        "sha256": "d88d9d823659e514409efedd99b84015254368bf0f866618b6f8739ef2e56f9a",
+        "needed": [],
+        "sonames": []
+      },
+      {
+        "path": "numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 50344,
+        "sha256": "7a82aba0d604c531d616669d365c90fdaf1190e16b984608a2b37d86cd11ecfb",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 539312,
+        "sha256": "8532d109d939ca5e9d500f7b0d051728aa3d18266dd14cf925b42ab561da7e20",
+        "needed": [
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 233137,
+        "sha256": "fe062c0e0b2320beadef5903d1b0d1b23f475581a211cd9f4a8824c81f080151",
+        "needed": [
+          "libscipy_openblas64_-4b78795a.so",
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 28225,
+        "sha256": "b00fae1a5ebeea56af9c2b698af016b149b45adfe986e9c070f2a3306dd3c1b1",
+        "needed": [
+          "libscipy_openblas64_-4b78795a.so"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 312704,
+        "sha256": "1b737b953b4f00f9557cf5618c8ef91a06a16cede31e5cbedaad64ae424ae412",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_common.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 263192,
+        "sha256": "d8bf0e7803924d6b988f09794dd86b0a22c317be7f8bab96bd51e6bb3e62b198",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_generator.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 850240,
+        "sha256": "57d701ab96290cd4b444e8be331950ef5e48d9e60590cc28a0e1ff8c274bc22c",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 139480,
+        "sha256": "6c787605a76304d2873cd209422ed1d85be41fc3b9425418fa4536821bf83c44",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 155264,
+        "sha256": "2d9c7a967ec7bbc59c6be87cf14bfdd2f72ffccbfb5194a5705a388dfb45cbeb",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_philox.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 131504,
+        "sha256": "e506e0c8b48a681c71b70896440106a82590dda70910ba16ccbc0660d01bf506",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 96264,
+        "sha256": "d5a6dab329c20913a221c62f06da3c7ef7058984080f4c075e9560b7e127de54",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 245288,
+        "sha256": "97c09a0762d3cc65bba26c07b63bf4d710d5916c897ed9b9daf5fd7ff0034bf0",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 670864,
+        "sha256": "aa11e67a340edd107aece4356dd84d18208858c6838d6c42672df44e481a15b0",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "numpy.libs/libscipy_openblas64_-4b78795a.so",
+        "bytes": 23848649,
+        "sha256": "ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": [
+          "libscipy_openblas64_-4b78795a.so"
+        ]
+      },
+      {
+        "path": "pillow.libs/libXau-154567c4.so.6.0.0",
+        "bytes": 2100545,
+        "sha256": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libXau-154567c4.so.6.0.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libavif-c6062d5f.so.16.4.2",
+        "bytes": 4918457,
+        "sha256": "d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a",
+        "needed": [
+          "libdl.so.2",
+          "libstdc++.so.6",
+          "libm.so.6",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libavif-c6062d5f.so.16.4.2"
+        ]
+      },
+      {
+        "path": "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+        "bytes": 146089,
+        "sha256": "72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe",
+        "needed": [
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libbrotlicommon-53534446.so.1.2.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+        "bytes": 68105,
+        "sha256": "1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c",
+        "needed": [
+          "libm.so.6",
+          "libbrotlicommon-53534446.so.1.2.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libbrotlidec-7e5462ba.so.1.2.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+        "bytes": 1179825,
+        "sha256": "5be086dea47fd1c3fadd431ee79fe0b5e5a0c6c38e78f1db55cf2dad17dea430",
+        "needed": [
+          "libpng16-1d1ba958.so.16.58.0",
+          "libz.so.1",
+          "libm.so.6",
+          "libharfbuzz-fb49c9fc.so.0.61450.0",
+          "libbrotlidec-7e5462ba.so.1.2.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libfreetype-57f805ba.so.6.20.6"
+        ]
+      },
+      {
+        "path": "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+        "bytes": 1529553,
+        "sha256": "4a30b9e3a12a72691b70b14945f3e8adaa8c2bc191bd8b706aae6ed0f0fa9fc0",
+        "needed": [
+          "libm.so.6",
+          "libfreetype-57f805ba.so.6.20.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libharfbuzz-fb49c9fc.so.0.61450.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+        "bytes": 859489,
+        "sha256": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+        "needed": [
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libjpeg-6dc8d115.so.62.4.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+        "bytes": 422689,
+        "sha256": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "liblcms2-88eaba2f.so.2.0.19"
+        ]
+      },
+      {
+        "path": "pillow.libs/liblzma-de26b416.so.5.8.4",
+        "bytes": 202625,
+        "sha256": "ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "liblzma-de26b416.so.5.8.4"
+        ]
+      },
+      {
+        "path": "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+        "bytes": 476905,
+        "sha256": "eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libopenjp2-e530e1bf.so.2.5.4"
+        ]
+      },
+      {
+        "path": "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+        "bytes": 226481,
+        "sha256": "38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f",
+        "needed": [
+          "libz.so.1",
+          "libm.so.6",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libpng16-1d1ba958.so.16.58.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+        "bytes": 47841,
+        "sha256": "8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libsharpyuv-0066295b.so.0.1.2"
+        ]
+      },
+      {
+        "path": "pillow.libs/libtiff-20b7e810.so.6.3.0",
+        "bytes": 617449,
+        "sha256": "729883f61144533eb3215d405e4daad528a68f89e9a1fccf51e9862819f30020",
+        "needed": [
+          "libzstd-40ad5e7e.so.1.5.7",
+          "liblzma-de26b416.so.5.8.4",
+          "libjpeg-6dc8d115.so.62.4.0",
+          "libz.so.1",
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libtiff-20b7e810.so.6.3.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+        "bytes": 745233,
+        "sha256": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259",
+        "needed": [
+          "libsharpyuv-0066295b.so.0.1.2",
+          "libm.so.6",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libwebp-51b0b3f7.so.7.2.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+        "bytes": 35985,
+        "sha256": "5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7",
+        "needed": [
+          "libwebp-51b0b3f7.so.7.2.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libwebpdemux-9fe2abcc.so.2.0.17"
+        ]
+      },
+      {
+        "path": "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+        "bytes": 65921,
+        "sha256": "6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820",
+        "needed": [
+          "libm.so.6",
+          "libwebp-51b0b3f7.so.7.2.0",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libwebpmux-8fb1c9f6.so.3.1.2"
+        ]
+      },
+      {
+        "path": "pillow.libs/libxcb-9065bb12.so.1.1.0",
+        "bytes": 228569,
+        "sha256": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+        "needed": [
+          "libXau-154567c4.so.6.0.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libxcb-9065bb12.so.1.1.0"
+        ]
+      },
+      {
+        "path": "pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+        "bytes": 815025,
+        "sha256": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": [
+          "libzstd-40ad5e7e.so.1.5.7"
+        ]
+      },
+      {
+        "path": "propcache/_helpers_c.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 764432,
+        "sha256": "5597b4d70b86e3d96f0a4791b67b09f4b3cb6c1ddd61e18227f31bcb7aeb39d9",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "pycares/_cares.abi3.so",
+        "bytes": 608048,
+        "sha256": "ee1ee8983ed4d33a8c2763f096e4470e17138398a8875c329b49b7188839bf73",
+        "needed": [
+          "librt.so.1",
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "yaml/_yaml.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 2710216,
+        "sha256": "e7986a5c714204676cc5da24bdcb8de7761370adf704898fd31c84898eea6735",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "yarl/_quoting_c.cpython-314-x86_64-linux-gnu.so",
+        "bytes": 124968,
+        "sha256": "72ed9594427686b8c0aae3c168772255aeb5d28ca85c8688023ffa3a0ba57a6d",
+        "needed": [
+          "libpthread.so.0",
+          "libc.so.6"
+        ],
+        "sonames": []
+      }
+    ],
+    "litert_native_libraries": [
+      {
+        "path": "ai_edge_litert/_pywrap_analyzer_wrapper.so",
+        "bytes": 3808,
+        "sha256": "20691497120071b918921521c121ab3fe1079f09c0e0de3672868ac9a22692b6",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_compiled_model_wrapper.so",
+        "bytes": 3832,
+        "sha256": "2166333b33d34a5c8f0d08f135688f765edf7281acfabce2cb534cdd956ba010",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_converter.so",
+        "bytes": 3792,
+        "sha256": "58e77bee50e68646a366ac46b37b9dd6b1c78f04bd9a71e25e4bd07a409f3898",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_environment_wrapper.so",
+        "bytes": 3832,
+        "sha256": "a44e6deb73b44603790df13c52b4677e961919ba0f0d2d5942e4de6a933f7e23",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_interpreter_wrapper.so",
+        "bytes": 3848,
+        "sha256": "b8436ca29c4c38c551e44624267c072027daef310f2709ea2908c53d8559d953",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_model.so",
+        "bytes": 3768,
+        "sha256": "001e8c41ca1c293f9765a9a78a6bfbd2884cead265377709306fd6120a11115c",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_tensor_buffer_wrapper.so",
+        "bytes": 3832,
+        "sha256": "c58b4cbf399c522a90dd0b7fec214fe9d6191afd6611e5c074649b204fc15a6b",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_modify_model_interface.so",
+        "bytes": 3856,
+        "sha256": "8865f5d4fa8bac0cfcc5d594340ffc00760a037e2ce3cf55a5e0cfdf0dcb0440",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_string_util.so",
+        "bytes": 3784,
+        "sha256": "ae7ca712c85a2fa9f57813e33f4508568d629551cdd70d724af15bbdc487023b",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_calibration_wrapper.so",
+        "bytes": 3896,
+        "sha256": "15836b9d3ff7f6d994e51ab5ed3af4188e48790f8389688d57736a20b7ff7a81",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_metrics_wrapper.so",
+        "bytes": 3872,
+        "sha256": "02fa75ee1d1c49bb5adf014487a4a3eebee7a3955a51a20c52ab711671abea67",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tfl_calibration.so",
+        "bytes": 3760,
+        "sha256": "d833b35208fded04eb229ab5770f74c87a4316f75efa8b8ff5332053c381b049",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/format_converter_wrapper_pybind11.so",
+        "bytes": 3872,
+        "sha256": "ec0a8629415c244446da395a6271eb97bca08435069f3883f2ce99d0aa70455f",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/libLiteRt.so",
+        "bytes": 8658680,
+        "sha256": "adb69308d4b2ff5d3116b3b7dd738802de3144f460dae2afb17790f031e24f0e",
+        "needed": [
+          "libdl.so.2",
+          "libm.so.6",
+          "librt.so.1",
+          "libpthread.so.0",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libLiteRt.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libLiteRtWebGpuAccelerator.so",
+        "bytes": 17353968,
+        "sha256": "c4343e7fa26a382432a48add27339f7a4b5d30502b3cca65a474bf6bcfc22d1e",
+        "needed": [
+          "libm.so.6",
+          "libpthread.so.0",
+          "libdl.so.2",
+          "librt.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": [
+          "libLiteRtWebGpuAccelerator.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/libpywrap_litert_common.so",
+        "bytes": 14581608,
+        "sha256": "1703f44c884e5578867954c384751782d746d54ed4f878ec45ccaf096053cd81",
+        "needed": [
+          "libpthread.so.0",
+          "libm.so.6",
+          "libdl.so.2",
+          "librt.so.1",
+          "libstdc++.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1"
+        ],
+        "sonames": [
+          "libpywrap_litert_common.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/pywrap_genai_ops.so",
+        "bytes": 3792,
+        "sha256": "64587e6ef2fb32044e2eba43ceb15c1cadf10bf6f0a8ba6013f1317ad5e592b9",
+        "needed": [
+          "libpywrap_litert_common.so",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/google_tensor/compiler/libLiteRtCompilerPlugin_google_tensor.so",
+        "bytes": 2572648,
+        "sha256": "2078d7adbc8384d9e6cfd8d266de28b3a572a57f5aa4f95208edfcb89bfa5953",
+        "needed": [
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libm.so.6",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so",
+        "bytes": 783408,
+        "sha256": "a6aa13ae095c8433ad6e1465cec0e4682018a72e5f58d7889a98561a3a5dc47b",
+        "needed": [
+          "libopenvino.so.2650",
+          "libopenvino_tensorflow_lite_frontend.so.2650",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so",
+        "bytes": 329032,
+        "sha256": "77e232b0ac2518d6c4cd989faba4bd4f7aa7d805e1d61bfd32bdffb19d4b2516",
+        "needed": [
+          "libopenvino.so.2650",
+          "libopenvino_tensorflow_lite_frontend.so.2650",
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtDispatch_IntelOpenvino.so"
+        ]
+      },
+      {
+        "path": "ai_edge_litert/vendors/mediatek/compiler/libLiteRtCompilerPlugin_MediaTek.so",
+        "bytes": 503464,
+        "sha256": "a75bda6c36e3b0e93d346056e5a0e80aea7f8acfc3cba343e5134659bbf651fe",
+        "needed": [
+          "libstdc++.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": []
+      },
+      {
+        "path": "ai_edge_litert/vendors/qualcomm/compiler/libLiteRtCompilerPlugin_Qualcomm.so",
+        "bytes": 1273480,
+        "sha256": "dfbe4d3ee005e4e6f213f982404e03b42d87093763c37db836fcb1cac59c93e6",
+        "needed": [
+          "libQnnHtp.so",
+          "libQnnIr.so",
+          "libQnnLpai.so",
+          "libQnnSaver.so",
+          "libQnnSystem.so",
+          "libdl.so.2",
+          "libstdc++.so.6",
+          "libpthread.so.0",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2",
+          "libgcc_s.so.1",
+          "libm.so.6"
+        ],
+        "sonames": [
+          "libLiteRtCompilerPlugin_Qualcomm.so"
+        ]
+      }
+    ],
+    "wheel_members": [
+      {
+        "path": "ai_edge_litert/__init__.py",
+        "uncompressed_bytes": 3359,
+        "compressed_bytes": 1350
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_analyzer_wrapper.so",
+        "uncompressed_bytes": 3808,
+        "compressed_bytes": 1181
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_compiled_model_wrapper.so",
+        "uncompressed_bytes": 3832,
+        "compressed_bytes": 1185
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_converter.so",
+        "uncompressed_bytes": 3792,
+        "compressed_bytes": 1179
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_environment_wrapper.so",
+        "uncompressed_bytes": 3832,
+        "compressed_bytes": 1181
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_interpreter_wrapper.so",
+        "uncompressed_bytes": 3848,
+        "compressed_bytes": 1187
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_model.so",
+        "uncompressed_bytes": 3768,
+        "compressed_bytes": 1171
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_litert_tensor_buffer_wrapper.so",
+        "uncompressed_bytes": 3832,
+        "compressed_bytes": 1183
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_modify_model_interface.so",
+        "uncompressed_bytes": 3856,
+        "compressed_bytes": 1197
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_string_util.so",
+        "uncompressed_bytes": 3784,
+        "compressed_bytes": 1179
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_calibration_wrapper.so",
+        "uncompressed_bytes": 3896,
+        "compressed_bytes": 1193
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tensorflow_lite_metrics_wrapper.so",
+        "uncompressed_bytes": 3872,
+        "compressed_bytes": 1188
+      },
+      {
+        "path": "ai_edge_litert/_pywrap_tfl_calibration.so",
+        "uncompressed_bytes": 3760,
+        "compressed_bytes": 1183
+      },
+      {
+        "path": "ai_edge_litert/any_pb2.py",
+        "uncompressed_bytes": 1703,
+        "compressed_bytes": 716
+      },
+      {
+        "path": "ai_edge_litert/compiled_model.py",
+        "uncompressed_bytes": 15885,
+        "compressed_bytes": 3852
+      },
+      {
+        "path": "ai_edge_litert/cpu_kernel_mode.py",
+        "uncompressed_bytes": 933,
+        "compressed_bytes": 568
+      },
+      {
+        "path": "ai_edge_litert/cpu_options.py",
+        "uncompressed_bytes": 2401,
+        "compressed_bytes": 1071
+      },
+      {
+        "path": "ai_edge_litert/duration_pb2.py",
+        "uncompressed_bytes": 1783,
+        "compressed_bytes": 727
+      },
+      {
+        "path": "ai_edge_litert/empty_pb2.py",
+        "uncompressed_bytes": 1669,
+        "compressed_bytes": 691
+      },
+      {
+        "path": "ai_edge_litert/environment.py",
+        "uncompressed_bytes": 10539,
+        "compressed_bytes": 3134
+      },
+      {
+        "path": "ai_edge_litert/format_converter_wrapper_pybind11.so",
+        "uncompressed_bytes": 3872,
+        "compressed_bytes": 1197
+      },
+      {
+        "path": "ai_edge_litert/gpu_options.py",
+        "uncompressed_bytes": 1633,
+        "compressed_bytes": 715
+      },
+      {
+        "path": "ai_edge_litert/hardware_accelerator.py",
+        "uncompressed_bytes": 2556,
+        "compressed_bytes": 1063
+      },
+      {
+        "path": "ai_edge_litert/intel_openvino_options.py",
+        "uncompressed_bytes": 2509,
+        "compressed_bytes": 1088
+      },
+      {
+        "path": "ai_edge_litert/interpreter.py",
+        "uncompressed_bytes": 42408,
+        "compressed_bytes": 11241
+      },
+      {
+        "path": "ai_edge_litert/libLiteRt.so",
+        "uncompressed_bytes": 8658680,
+        "compressed_bytes": 3477958
+      },
+      {
+        "path": "ai_edge_litert/libLiteRtWebGpuAccelerator.so",
+        "uncompressed_bytes": 17353968,
+        "compressed_bytes": 6495438
+      },
+      {
+        "path": "ai_edge_litert/libpywrap_litert_common.so",
+        "uncompressed_bytes": 14581608,
+        "compressed_bytes": 5167442
+      },
+      {
+        "path": "ai_edge_litert/metrics_interface.py",
+        "uncompressed_bytes": 1542,
+        "compressed_bytes": 604
+      },
+      {
+        "path": "ai_edge_litert/metrics_portable.py",
+        "uncompressed_bytes": 2039,
+        "compressed_bytes": 848
+      },
+      {
+        "path": "ai_edge_litert/model_runtime_info_pb2.py",
+        "uncompressed_bytes": 6490,
+        "compressed_bytes": 1761
+      },
+      {
+        "path": "ai_edge_litert/option_utils.py",
+        "uncompressed_bytes": 1061,
+        "compressed_bytes": 550
+      },
+      {
+        "path": "ai_edge_litert/options.py",
+        "uncompressed_bytes": 7086,
+        "compressed_bytes": 1827
+      },
+      {
+        "path": "ai_edge_litert/profiling_info_pb2.py",
+        "uncompressed_bytes": 3579,
+        "compressed_bytes": 1140
+      },
+      {
+        "path": "ai_edge_litert/pywrap_genai_ops.so",
+        "uncompressed_bytes": 3792,
+        "compressed_bytes": 1179
+      },
+      {
+        "path": "ai_edge_litert/qualcomm_options.py",
+        "uncompressed_bytes": 6141,
+        "compressed_bytes": 1830
+      },
+      {
+        "path": "ai_edge_litert/schema_py_generated.py",
+        "uncompressed_bytes": 687424,
+        "compressed_bytes": 52639
+      },
+      {
+        "path": "ai_edge_litert/struct_pb2.py",
+        "uncompressed_bytes": 2955,
+        "compressed_bytes": 1035
+      },
+      {
+        "path": "ai_edge_litert/tensor_buffer.py",
+        "uncompressed_bytes": 8224,
+        "compressed_bytes": 2759
+      },
+      {
+        "path": "ai_edge_litert/timestamp_pb2.py",
+        "uncompressed_bytes": 1793,
+        "compressed_bytes": 733
+      },
+      {
+        "path": "ai_edge_litert/wrappers_pb2.py",
+        "uncompressed_bytes": 2955,
+        "compressed_bytes": 920
+      },
+      {
+        "path": "ai_edge_litert/aot/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/aot_compile.py",
+        "uncompressed_bytes": 5644,
+        "compressed_bytes": 1952
+      },
+      {
+        "path": "ai_edge_litert/aot/prepare_for_npu.py",
+        "uncompressed_bytes": 5552,
+        "compressed_bytes": 1791
+      },
+      {
+        "path": "ai_edge_litert/aot/ai_pack/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/ai_pack/export_lib.py",
+        "uncompressed_bytes": 12634,
+        "compressed_bytes": 2907
+      },
+      {
+        "path": "ai_edge_litert/aot/core/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/core/aot_types.py",
+        "uncompressed_bytes": 10547,
+        "compressed_bytes": 3259
+      },
+      {
+        "path": "ai_edge_litert/aot/core/apply_plugin.py",
+        "uncompressed_bytes": 10415,
+        "compressed_bytes": 3337
+      },
+      {
+        "path": "ai_edge_litert/aot/core/common.py",
+        "uncompressed_bytes": 3759,
+        "compressed_bytes": 1463
+      },
+      {
+        "path": "ai_edge_litert/aot/core/components.py",
+        "uncompressed_bytes": 2468,
+        "compressed_bytes": 925
+      },
+      {
+        "path": "ai_edge_litert/aot/core/mlir_transforms.py",
+        "uncompressed_bytes": 1301,
+        "compressed_bytes": 611
+      },
+      {
+        "path": "ai_edge_litert/aot/core/tflxx_util.py",
+        "uncompressed_bytes": 1020,
+        "compressed_bytes": 572
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/__init__.py",
+        "uncompressed_bytes": 1104,
+        "compressed_bytes": 513
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/fallback_backend.py",
+        "uncompressed_bytes": 3464,
+        "compressed_bytes": 1187
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/import_vendor.py",
+        "uncompressed_bytes": 3522,
+        "compressed_bytes": 1311
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/example/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/example/example_backend.py",
+        "uncompressed_bytes": 4392,
+        "compressed_bytes": 1361
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/google_tensor/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/google_tensor/google_tensor_backend.py",
+        "uncompressed_bytes": 5378,
+        "compressed_bytes": 1784
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/google_tensor/target.py",
+        "uncompressed_bytes": 2441,
+        "compressed_bytes": 1025
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/intel_openvino/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/intel_openvino/intel_openvino_backend.py",
+        "uncompressed_bytes": 6926,
+        "compressed_bytes": 2180
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/intel_openvino/target.py",
+        "uncompressed_bytes": 2388,
+        "compressed_bytes": 1033
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/mediatek/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/mediatek/mediatek_backend.py",
+        "uncompressed_bytes": 6250,
+        "compressed_bytes": 2021
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/mediatek/target.py",
+        "uncompressed_bytes": 2630,
+        "compressed_bytes": 892
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/qualcomm/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/qualcomm/qualcomm_backend.py",
+        "uncompressed_bytes": 7661,
+        "compressed_bytes": 2564
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/qualcomm/target.py",
+        "uncompressed_bytes": 1908,
+        "compressed_bytes": 701
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/samsung/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/samsung/samsung_backend.py",
+        "uncompressed_bytes": 4850,
+        "compressed_bytes": 1674
+      },
+      {
+        "path": "ai_edge_litert/aot/vendors/samsung/target.py",
+        "uncompressed_bytes": 2330,
+        "compressed_bytes": 952
+      },
+      {
+        "path": "ai_edge_litert/litert_model/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/litert_model/_pywrap_litert_model.py",
+        "uncompressed_bytes": 1692,
+        "compressed_bytes": 816
+      },
+      {
+        "path": "ai_edge_litert/litert_model/litert_model.py",
+        "uncompressed_bytes": 45208,
+        "compressed_bytes": 13126
+      },
+      {
+        "path": "ai_edge_litert/litert_wrapper/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/litert_wrapper/compiled_model_wrapper/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/litert_wrapper/compiled_model_wrapper/_pywrap_litert_compiled_model_wrapper.py",
+        "uncompressed_bytes": 1743,
+        "compressed_bytes": 827
+      },
+      {
+        "path": "ai_edge_litert/litert_wrapper/environment_wrapper/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/litert_wrapper/environment_wrapper/_pywrap_litert_environment_wrapper.py",
+        "uncompressed_bytes": 1734,
+        "compressed_bytes": 826
+      },
+      {
+        "path": "ai_edge_litert/litert_wrapper/tensor_buffer_wrapper/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/litert_wrapper/tensor_buffer_wrapper/_pywrap_litert_tensor_buffer_wrapper.py",
+        "uncompressed_bytes": 1740,
+        "compressed_bytes": 825
+      },
+      {
+        "path": "ai_edge_litert/tflite/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/converter_flags_pb2.py",
+        "uncompressed_bytes": 7053,
+        "compressed_bytes": 2300
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/model_flags_pb2.py",
+        "uncompressed_bytes": 4474,
+        "compressed_bytes": 1516
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/types_pb2.py",
+        "uncompressed_bytes": 1907,
+        "compressed_bytes": 804
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/debug/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tflite/converter/debug/debug_options_pb2.py",
+        "uncompressed_bytes": 1866,
+        "compressed_bytes": 792
+      },
+      {
+        "path": "ai_edge_litert/tools/__init__.py",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2
+      },
+      {
+        "path": "ai_edge_litert/tools/apply_plugin_main",
+        "uncompressed_bytes": 8887232,
+        "compressed_bytes": 3555165
+      },
+      {
+        "path": "ai_edge_litert/tools/benchmark_litert_model.py",
+        "uncompressed_bytes": 19511,
+        "compressed_bytes": 5354
+      },
+      {
+        "path": "ai_edge_litert/tools/flatbuffer_utils.py",
+        "uncompressed_bytes": 23591,
+        "compressed_bytes": 6862
+      },
+      {
+        "path": "ai_edge_litert/tools/mmap_utils.py",
+        "uncompressed_bytes": 8114,
+        "compressed_bytes": 2633
+      },
+      {
+        "path": "ai_edge_litert/vendors/google_tensor/compiler/libLiteRtCompilerPlugin_google_tensor.so",
+        "uncompressed_bytes": 2572648,
+        "compressed_bytes": 1075820
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so",
+        "uncompressed_bytes": 783408,
+        "compressed_bytes": 305164
+      },
+      {
+        "path": "ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so",
+        "uncompressed_bytes": 329032,
+        "compressed_bytes": 144885
+      },
+      {
+        "path": "ai_edge_litert/vendors/mediatek/compiler/libLiteRtCompilerPlugin_MediaTek.so",
+        "uncompressed_bytes": 503464,
+        "compressed_bytes": 211260
+      },
+      {
+        "path": "ai_edge_litert/vendors/qualcomm/compiler/libLiteRtCompilerPlugin_Qualcomm.so",
+        "uncompressed_bytes": 1273480,
+        "compressed_bytes": 486211
+      },
+      {
+        "path": "ai_edge_litert-2.4.1.dist-info/licenses/LICENSE",
+        "uncompressed_bytes": 11357,
+        "compressed_bytes": 3948
+      },
+      {
+        "path": "ai_edge_litert-2.4.1.dist-info/METADATA",
+        "uncompressed_bytes": 2448,
+        "compressed_bytes": 870
+      },
+      {
+        "path": "ai_edge_litert-2.4.1.dist-info/WHEEL",
+        "uncompressed_bytes": 113,
+        "compressed_bytes": 110
+      },
+      {
+        "path": "ai_edge_litert-2.4.1.dist-info/entry_points.txt",
+        "uncompressed_bytes": 86,
+        "compressed_bytes": 71
+      },
+      {
+        "path": "ai_edge_litert-2.4.1.dist-info/top_level.txt",
+        "uncompressed_bytes": 15,
+        "compressed_bytes": 17
+      },
+      {
+        "path": "ai_edge_litert-2.4.1.dist-info/RECORD",
+        "uncompressed_bytes": 10748,
+        "compressed_bytes": 4462
+      }
+    ],
+    "licence_files": [
+      {
+        "path": "ai_edge_litert-2.4.1.dist-info/licenses/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "bytes": 11357,
+        "apache_2_text": true
+      }
+    ],
+    "interpreter_source_sha256": "e52a1fbfaa10a8fd66192f05f5a764b5585de14f7e8d0790fbb61c94a4cac05a",
+    "delegate_source_mentions_external_plugin_entrypoints": true,
+    "compiled_model_source_mentions_gpu": true,
+    "scope": "Static readelf/filesystem/ZIP inspection only; no accelerator imports, loading or devices"
+  },
+  "native_path_changes": {
+    "added": [
+      "ai_edge_litert/_pywrap_litert_model.so"
+    ],
+    "removed": [
+      "ai_edge_litert/vendors/samsung/compiler/libLiteRtCompilerPlugin_Samsung.so"
+    ]
+  },
+  "package_member_changes": {
+    "added": [
+      "_pywrap_litert_model.so",
+      "litert_model/__init__.py",
+      "litert_model/_pywrap_litert_model.py",
+      "litert_model/litert_model.py",
+      "litert_wrapper/__init__.py",
+      "litert_wrapper/compiled_model_wrapper/__init__.py",
+      "litert_wrapper/compiled_model_wrapper/_pywrap_litert_compiled_model_wrapper.py",
+      "litert_wrapper/environment_wrapper/__init__.py",
+      "litert_wrapper/environment_wrapper/_pywrap_litert_environment_wrapper.py",
+      "litert_wrapper/tensor_buffer_wrapper/__init__.py",
+      "litert_wrapper/tensor_buffer_wrapper/_pywrap_litert_tensor_buffer_wrapper.py"
+    ],
+    "removed": [
+      "api_pb2.py",
+      "descriptor_pb2.py",
+      "field_mask_pb2.py",
+      "plugin_pb2.py",
+      "source_context_pb2.py",
+      "type_pb2.py",
+      "vendors/samsung/compiler/libLiteRtCompilerPlugin_Samsung.so"
+    ]
+  },
+  "limitations": [
+    "Logical regular-file sizes, not filesystem allocation or Docker image size",
+    "Native DT_NEEDED inventory is not a complete third-party SBOM/licence audit",
+    "Library/interface presence does not establish accelerator compatibility"
+  ]
+}

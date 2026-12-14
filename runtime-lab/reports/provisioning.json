@@ -1,0 +1,46 @@
+{
+  "uv_version": "0.13.14",
+  "uv_url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-unknown-linux-gnu.tar.gz",
+  "uv_digest": "sha256:7102a7a85acbd33cd847451ead0b1e955ce28029e17ddb6bcc2bbc35f8fa2595",
+  "python_catalogue_sha256": "ceb01bdf95116b8d160e49e7ca9b59b15c3d814c0f4366a1d0896a3d9f6f0418",
+  "python": {
+    "3.13.18": {
+      "key": "cpython-3.13.18-linux-x86_64-gnu",
+      "name": "cpython",
+      "arch": {
+        "family": "x86_64",
+        "variant": null
+      },
+      "os": "linux",
+      "libc": "gnu",
+      "major": 3,
+      "minor": 13,
+      "patch": 18,
+      "prerelease": "",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.13.18%2B20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "sha256": "6b9a3ca15bd1a14613d89ad374d7bd2e020e7a5ac7df2ad0159fd10d8605a182",
+      "variant": null,
+      "build": "20261201"
+    },
+    "3.14.11": {
+      "key": "cpython-3.14.11-linux-x86_64-gnu",
+      "name": "cpython",
+      "arch": {
+        "family": "x86_64",
+        "variant": null
+      },
+      "os": "linux",
+      "libc": "gnu",
+      "major": 3,
+      "minor": 14,
+      "patch": 11,
+      "prerelease": "",
+      "variant": null,
+      "build": "20261211",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.14.11%2B20261211-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "sha256": "aaa35bdf0d0e1319bebdeb87b480c990ad47aecf3d76ac20bcfcb4f482907aaa"
+    }
+  },
+  "uv_binary_version": "uv 0.13.14 (x86_64-unknown-linux-gnu)",
+  "verification": "Official HTTPS release metadata and publisher SHA-256; not independent Sigstore attestation verification."
+}

@@ -1,0 +1,92 @@
+{
+  "protected_hashes_match": true,
+  "protected_counts": {
+    "dev_source": 299,
+    "dev_environment": 5629,
+    "mediamtx_component": 20,
+    "earlier_local_files": 33515,
+    "earlier_reviewable_evidence": 84,
+    "source_videos": 5
+  },
+  "frozen_file_membership_unchanged": [
+    "venvs/baseline-py312",
+    "venvs/candidate-a-py312",
+    "venvs/candidate-b-py313",
+    "venvs/candidate-b1-py313",
+    "venvs/candidate-c-py314",
+    "python/cpython-3.13.18-linux-x86_64-gnu",
+    "python/cpython-3.14.11-linux-x86_64-gnu"
+  ],
+  "service_identities_unchanged": true,
+  "feeds_stopped": true,
+  "aiy_source_model_unchanged": true,
+  "dependency_changes_vs_c": {
+    "ai-edge-litert": [
+      "2.3.0",
+      "2.4.1"
+    ]
+  },
+  "native_imports_passed": 16,
+  "original_model_classification_all_exact": true,
+  "aiy_classification_all_exact": true,
+  "numerical_all_exact": true,
+  "api_fields_equal": {
+    "signatures": true,
+    "input": true,
+    "output": true,
+    "quantization": true,
+    "source_sha256": true,
+    "invalid_tensor_errors": true,
+    "op_names": true,
+    "delegated_nodes": true,
+    "raw_sha256": true,
+    "load_delegate_available": true,
+    "warnings": true
+  },
+  "failure_behaviour_equal": true,
+  "unexpected_native_terminations": 0,
+  "sustained_invocations_per_environment": 4500,
+  "construction_cycles_per_environment": 30,
+  "q1_open": true,
+  "no_accelerator_delegate_loaded": true,
+  "no_compiled_model_execution": true,
+  "security_summary": {
+    "d": {
+      "tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+      "resolved_tool": "/home/ian/tools/security-audit-venv/bin/pip-audit",
+      "version": "pip-audit 2.10.1",
+      "checked_utc": "2026-12-11T19:27:16.349186+00:00",
+      "returncode": 0,
+      "inventory_count": 39,
+      "covered_count": 39,
+      "exact_inventory_coverage": true,
+      "skipped": [],
+      "advisories": []
+    },
+    "limitations": [
+      "Published Python-package advisories only",
+      "Interpreter/OS/bundled native libraries not audited",
+      "Unknown vulnerabilities not detected"
+    ]
+  },
+  "source_sha256": {
+    "runtime-lab/stage4_prepare.py": "650654d989d241e478b0799593796903c754a20040b4fcfcf5f7302c2aaf2277",
+    "runtime-lab/footprint_stage4.py": "ab53a1a67af0d46e41a2713e11f81f59c3c3a5f0944f7db62cf03a46898e86a4",
+    "runtime-lab/audit_stage4.py": "4807c5f94278e471be3e121c24b47bcf8f6f74de82e232fd018a9a41882ff223",
+    "runtime-lab/summarize_stage4.py": "d1dc9ba0d838507760465d9ae284d766368f2a2937129870d8692e795c4551c9",
+    "inference-lab/compare_stage4.py": "ee2b3c1ded481b751f88c60fe992949c7b60a3b67ae3da88759df1c27a89ab70",
+    "inference-lab/litert_stage4.py": "0806ff8937963a91bbd00b4169beb34e96ffe8e25f319a2a1f3edeb5f3e843c6",
+    "inference-lab/prepare_stage4_aiy.py": "8502d5ce36a5adf5c6273da848785ffe7f2ae59fbaa86937e28aaf279fd21c3f",
+    "inference-lab/cpu_baseline.py": "d984a2d9b7d13de69e54684d35a52c3431a0955be8aaa6d0632b21e467ff81f6"
+  },
+  "checks": {
+    "ast_sources": 8,
+    "controller_unit_checks": 2,
+    "git_scope_and_exclusions": true,
+    "whitespace_files_checked": 14,
+    "ruff_version": "0.17.3",
+    "ruff_scope": "F",
+    "all_passed": true
+  },
+  "measurement_note": "RSS interfaces differ and are approximate; short test does not establish absence of native leaks"
+}

@@ -1,0 +1,9 @@
+{
+  "changes_vs_c": {
+    "ai-edge-litert": {
+      "control": "2.3.0",
+      "candidate": "2.4.1"
+    }
+  },
+  "bootstrap_pip_files_matching": 452
+}

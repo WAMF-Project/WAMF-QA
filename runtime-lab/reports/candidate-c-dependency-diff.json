@@ -1,0 +1,9 @@
+{
+  "changes_vs_b": {
+    "PyYAML": {
+      "control": "6.0.2",
+      "candidate": "6.0.4"
+    }
+  },
+  "bootstrap_pip_files_matching": 452
+}

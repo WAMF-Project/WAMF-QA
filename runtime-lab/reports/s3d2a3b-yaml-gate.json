@@ -1,0 +1,18 @@
+{
+  "semantic_equal": true,
+  "all_expectations_passed": true,
+  "cases": 41,
+  "dump_bytes_equal": true,
+  "compared_fields": [
+    "cases",
+    "source_function_sha256",
+    "compiled_extension",
+    "all_expectations_passed"
+  ],
+  "changes": {
+    "PyYAML": [
+      "6.0.2",
+      "6.0.4"
+    ]
+  }
+}

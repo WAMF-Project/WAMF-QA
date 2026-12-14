@@ -1,0 +1,15 @@
+{
+  "production_versions_identical": true,
+  "qa_only": {},
+  "dev_only": {
+    "pygments": "2.21.0",
+    "pluggy": "1.6.0",
+    "pytest": "9.1.1",
+    "iniconfig": "2.3.0",
+    "coverage": "7.16.1",
+    "ruff": "0.17.1",
+    "packaging": "26.3",
+    "pytest-cov": "6.0.0"
+  },
+  "version_differences": {}
+}
